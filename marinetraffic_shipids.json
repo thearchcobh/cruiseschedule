@@ -98,7 +98,7 @@
     "9188037": {
       "details_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9188037",
       "imo": "9188037",
-      "last_attempt_at": "2026-10-26T13:34:32Z",
+      "last_attempt_at": "2026-11-30T19:43:41Z",
       "shipid": null,
       "vessel": "Bolette"
     },
@@ -340,6 +340,6 @@
       "vessel": "Douglas Mawson"
     }
   },
-  "updated_at": "2026-11-02T16:32:32Z",
+  "updated_at": "2026-11-30T19:43:41Z",
   "version": 1
 }
