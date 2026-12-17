@@ -32,6 +32,7 @@ import re
 from datetime import datetime, timedelta, date
 from io import StringIO
 from typing import Any, Dict, List, Optional, Union
+from urllib.parse import urljoin, urlsplit, urlunsplit
 
 import pytz
 import requests
@@ -41,7 +42,7 @@ from icalendar import Calendar, Event
 
 TZ = pytz.timezone("Europe/Dublin")
 
-INCOBH_PAGE1 = "https://incobh.com/events/?etype=upcoming"
+INCOBH_PAGE1 = "https://incobh.com/events/"
 INCOBH_PAGED = "https://incobh.com/events/page/{page}/?etype=upcoming"
 
 SHEET_ID = "1pYxu33TbILiM6KCfM1hFRjiqSYvQIWvDjULdq7iFkhI"
@@ -324,11 +325,13 @@ def parse_sheet_events() -> List[Dict[str, Any]]:
     body = safe_get(url)
 
     if looks_like_html(body):
-        print("[WARN] Google Sheet did not return CSV (looks like HTML). Check sharing/publish-to-web.")
-        return []
+        raise RuntimeError("Google Sheet did not return CSV; check sharing/publish-to-web")
 
     f = StringIO(body)
     reader = csv.DictReader(f)
+    headings = {norm_key(k) for k in (reader.fieldnames or [])}
+    if "date" not in headings or not headings.intersection({"event_name", "event"}):
+        raise RuntimeError("Google Sheet event headings not recognised")
 
     out: List[Dict[str, Any]] = []
     row_count = 0
@@ -394,7 +397,7 @@ def parse_sheet_events() -> List[Dict[str, Any]]:
 # -------------------------
 # InCobh listing crawl + enrich
 # -------------------------
-def parse_incobh_events() -> List[Dict[str, Any]]:
+def _parse_legacy_incobh_events() -> List[Dict[str, Any]]:
     """
     Crawl InCobh upcoming events pages and extract Cobh events.
     Strategy:
@@ -547,6 +550,99 @@ def parse_incobh_events() -> List[Dict[str, Any]]:
 
 
 # -------------------------
+# Current InCobh listing (December 2026 redesign)
+# -------------------------
+def _embedded_listing(soup):
+    """The public page renders its event cards from this JSON object in JavaScript."""
+    script = soup.select_one("script#incobh-evl-js")
+    if script is None:
+        return None
+    body = script.string or script.get_text()
+    match = re.search(r"\bvar C\s*=\s*", body)
+    if not match:
+        raise RuntimeError("InCobh listing script no longer contains event data")
+    data, _ = json.JSONDecoder().raw_decode(body[match.end():].lstrip())
+    if not isinstance(data, dict) or not isinstance(data.get("items"), list):
+        raise RuntimeError("InCobh listing data has an unexpected schema")
+    return data["items"]
+
+
+def _parse_embedded_items(items, today=None):
+    today = today or datetime.now(TZ).date()
+    rows = []
+    seen = set()
+    for item in items:
+        if not isinstance(item, dict) or not {"t", "u", "v", "vc", "d"}.issubset(item):
+            raise RuntimeError("InCobh listing item has an unexpected schema")
+        title, venue, locality = (clean(str(item[key] or "")) for key in ("t", "v", "vc"))
+        url = urljoin(INCOBH_PAGE1, str(item["u"]))
+        parts = urlsplit(url)
+        if not title or parts.scheme != "https" or parts.hostname not in {"incobh.com", "www.incobh.com"} or not re.fullmatch(r"/events/[^/]+/?", parts.path):
+            raise RuntimeError("InCobh listing item has an invalid title or URL")
+        base = urlunsplit((parts.scheme, parts.netloc, parts.path, "", ""))
+        # InCobh marks outlying venues with vc (its own away-venue filter).
+        # Nearby localities such as Ballymore can still have a Cobh postal
+        # address, so confirm those using the detail page's structured address.
+        if locality and locality.casefold() != "cobh":
+            if locality.casefold() in {"cork", "cork city"}:
+                continue
+            detail = extract_event_jsonld(BeautifulSoup(safe_get(base), "html.parser"))
+            if not detail or not detail.get("locality"):
+                raise RuntimeError(f"InCobh locality could not be verified: {base}")
+            if detail["locality"].casefold() != "cobh":
+                continue
+        dates = item["d"]
+        if not isinstance(dates, list) or not dates:
+            raise RuntimeError(f"InCobh event has no published dates: {base}")
+        tags = [clean(str(t)) for t in (item.get("tg") or [])]
+        if item.get("cm"):
+            tags.append(clean(str(item["cm"])))
+        for occurrence in dates:
+            if not isinstance(occurrence, list) or len(occurrence) < 3 or occurrence[2] not in (0, 1):
+                raise RuntimeError(f"InCobh occurrence has an unexpected schema: {base}")
+            # The listing contains local Irish ISO datetimes and an all-day flag.
+            start_dt = datetime.fromisoformat(occurrence[0])
+            end_dt = datetime.fromisoformat(occurrence[1])
+            start_dt = TZ.localize(start_dt, is_dst=None) if start_dt.tzinfo is None else start_dt.astimezone(TZ)
+            end_dt = TZ.localize(end_dt, is_dst=None) if end_dt.tzinfo is None else end_dt.astimezone(TZ)
+            if end_dt < start_dt:
+                raise RuntimeError(f"InCobh event end precedes start: {base}")
+            if end_dt.date() < today:
+                continue
+            if occurrence[2]:
+                start = start_dt.date()
+                end = end_dt.date() + timedelta(days=1)
+            else:
+                if end_dt == start_dt:
+                    raise RuntimeError(f"InCobh timed event has zero duration: {base}")
+                start, end = start_dt, end_dt
+            key = (title.casefold(), start)
+            if key in seen:
+                continue
+            seen.add(key)
+            rows.append({"title": title, "start": start, "end": end, "location": venue or "Cobh",
+                         "url": f"{base}?gde={start_dt.date().isoformat()}", "notes": "",
+                         "source": "InCobh", "tags": tags})
+    return sorted(rows, key=lambda e: (e["start"].isoformat(), e["title"].casefold()))
+
+
+def parse_incobh_events() -> List[Dict[str, Any]]:
+    soup = BeautifulSoup(safe_get(INCOBH_PAGE1), "html.parser")
+    items = _embedded_listing(soup)
+    if items is not None:
+        result = _parse_embedded_items(items)
+        print(f"[DEBUG] InCobh: {len(items)} distinct event listings; {len(result)} upcoming/ongoing Cobh occurrences")
+        if not result:
+            raise RuntimeError("InCobh listing has zero valid Cobh occurrences")
+        return result
+    if soup.select("h3 a[href*='/events/']"):
+        rows = _parse_legacy_incobh_events()
+        if rows:
+            return rows
+    raise RuntimeError("InCobh listing has no recognised structured event data or legacy events")
+
+
+# -------------------------
 # Main: create ICS
 # -------------------------
 def main() -> None:
@@ -554,11 +650,7 @@ def main() -> None:
 
     sheet_events = parse_sheet_events()
 
-    try:
-        incobh_events = parse_incobh_events()
-    except Exception as e:
-        print(f"[WARN] InCobh fetch/parse failed: {e}")
-        incobh_events = []
+    incobh_events = parse_incobh_events()
 
     all_events = sheet_events + incobh_events
     if not all_events:

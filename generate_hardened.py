@@ -16,6 +16,8 @@ import html as html_lib
 import json
 import os
 import re
+import sys
+import traceback
 from copy import deepcopy
 from datetime import date, datetime, timezone
 from typing import Iterable
@@ -24,6 +26,7 @@ from icalendar import Calendar
 
 import generate_cobh_events as events
 import generate_cobh_ics as cruises
+import apply_marinetraffic_links as marine
 
 CRUISE_FILES = (cruises.OUTPUT_ALL, cruises.OUTPUT_COBH)
 EVENT_FILE = events.OUTPUT_EVENTS
@@ -291,38 +294,59 @@ def _write_calendar(path: str, cal: Calendar) -> None:
         f.write(cal.to_ical())
 
 
-def main() -> None:
-    backups = {path: _read_bytes(path) for path in ALL_FILES}
+def _refresh_cruises() -> None:
+    backups = {path: _read_bytes(path) for path in CRUISE_FILES}
     old = {path: _load_calendar(payload) for path, payload in backups.items()}
-
-    _patch_cruise_spend_marker()
-    _patch_event_helpers()
-
     try:
+        _patch_cruise_spend_marker()
         cruises.main()
-        events.main()
-
-        generated = {path: Calendar.from_ical(_read_bytes(path) or b"") for path in ALL_FILES}
-
+        generated = {path: Calendar.from_ical(_read_bytes(path) or b"") for path in CRUISE_FILES}
         _assert_not_collapsed("All-port cruise feed", _events(generated[cruises.OUTPUT_ALL]), old[cruises.OUTPUT_ALL])
         _assert_not_collapsed("Cobh cruise feed", _events(generated[cruises.OUTPUT_COBH]), old[cruises.OUTPUT_COBH])
-        _assert_not_collapsed("Cobh events feed", _events(generated[EVENT_FILE]), old[EVENT_FILE], ratio=0.4)
-
-        preserved_all = _preserve_historical_cruises(generated[cruises.OUTPUT_ALL], old[cruises.OUTPUT_ALL])
-        preserved_cobh = _preserve_historical_cruises(generated[cruises.OUTPUT_COBH], old[cruises.OUTPUT_COBH])
-        removed_duplicates = _dedupe_events(generated[EVENT_FILE])
-
-        for path in ALL_FILES:
+        for path in CRUISE_FILES:
+            preserved = _preserve_historical_cruises(generated[path], old[path])
             _stabilize_dtstamps(generated[path], old[path])
             _write_calendar(path, generated[path])
-
-        print(f"Preserved historical cruise calls: all ports={preserved_all}, Cobh={preserved_cobh}")
-        print(f"Removed duplicate Cobh events: {removed_duplicates}")
-
+            print(f"{path}: preserved {preserved} historical cruise calls")
+        marine.main()
     except Exception:
         _restore(backups)
         raise
 
 
+def _refresh_events() -> None:
+    backups = {EVENT_FILE: _read_bytes(EVENT_FILE)}
+    old = _load_calendar(backups[EVENT_FILE])
+    try:
+        _patch_event_helpers()
+        events.main()
+        generated = Calendar.from_ical(_read_bytes(EVENT_FILE) or b"")
+        _assert_not_collapsed("Cobh events feed", _events(generated), old, ratio=0.4)
+        removed = _dedupe_events(generated)
+        _stabilize_dtstamps(generated, old)
+        _write_calendar(EVENT_FILE, generated)
+        print(f"Removed duplicate Cobh events: {removed}")
+    except Exception:
+        _restore(backups)
+        raise
+
+
+def main() -> int:
+    """0 = full success, 2 = partial success, 1 = both groups failed."""
+    failed = []
+    for name, refresh in (("cruise", _refresh_cruises), ("community events", _refresh_events)):
+        try:
+            refresh()
+            print(f"{name} feeds validated successfully")
+        except Exception:
+            failed.append(name)
+            print(f"WARNING: {name} refresh failed; retained the previous feed(s)", file=sys.stderr)
+            traceback.print_exc()
+    if failed:
+        print(f"Calendar refresh incomplete: {', '.join(failed)}", file=sys.stderr)
+        return 2 if len(failed) == 1 else 1
+    return 0
+
+
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

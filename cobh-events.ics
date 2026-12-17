@@ -13,1098 +13,14 @@ DESCRIPTION:\nCreated by The Arch\, Cobh\nData from The Arch
 LOCATION:Cobh
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎫 Florin Nolan: A World in Bloom
-DTSTART;TZID=Europe/Dublin:20261029T110000
-DTEND;TZID=Europe/Dublin:20261029T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-florin-nolan-a-world-in-bloom-20261029T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/florin-nolan-a-world-in-bloom/?
- gde=2026-10-29\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Eslam Abd El Salam: Hiraeth
-DTSTART;TZID=Europe/Dublin:20261029T110000
-DTEND;TZID=Europe/Dublin:20261029T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-eslam-abd-el-salam-hiraeth-20261029T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/eslam-abd-el-salam-hiraeth/?gde
- =2026-10-29\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Halloween Storytelling
-DTSTART;TZID=Europe/Dublin:20261029T150000
-DTEND;TZID=Europe/Dublin:20261029T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-halloween-storytelling-20261029T1500-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/halloween-storytelling/?gde=202
- 6-10-29\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cobh Heritage Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Cobh Trad Learning Session
-DTSTART;TZID=Europe/Dublin:20261029T184500
-DTEND;TZID=Europe/Dublin:20261029T201500
-DTSTAMP:20261025T044521Z
-UID:cobh-events-cobh-trad-learning-session-20261029T1845-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-trad-learning-session/?gde
- =2026-10-29\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cobh Community Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Quiz Night Fundraiser
-DTSTART;TZID=Europe/Dublin:20261029T193000
-DTEND;TZID=Europe/Dublin:20261029T223000
-DTSTAMP:20261028T125948Z
-UID:cobh-events-quiz-night-fundraiser-20261029T1930-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/quiz-night-fundraiser/\n\nCreat
- ed by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Roaring Donkey
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20261029T200000
-DTEND;TZID=Europe/Dublin:20261029T233000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-mad-for-trad-at-kellys-20261029T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 6-10-29\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Kellys Bar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20261029T210000
-DTEND;TZID=Europe/Dublin:20261029T233000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20261029T2100
- -thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
- high-chaperal/?gde=2026-10-29\n\nCreated by The Arch\, Cobh\nData from InC
- obh.com
-LOCATION:The High Chaperal Bar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Florin Nolan: A World in Bloom
-DTSTART;TZID=Europe/Dublin:20261030T110000
-DTEND;TZID=Europe/Dublin:20261030T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-florin-nolan-a-world-in-bloom-20261030T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/florin-nolan-a-world-in-bloom/?
- gde=2026-10-30\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Eslam Abd El Salam: Hiraeth
-DTSTART;TZID=Europe/Dublin:20261030T110000
-DTEND;TZID=Europe/Dublin:20261030T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-eslam-abd-el-salam-hiraeth-20261030T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/eslam-abd-el-salam-hiraeth/?gde
- =2026-10-30\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Halloween Storytelling
-DTSTART;TZID=Europe/Dublin:20261030T150000
-DTEND;TZID=Europe/Dublin:20261030T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-halloween-storytelling-20261030T1500-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/halloween-storytelling/?gde=202
- 6-10-30\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cobh Heritage Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Brendan McCarthy
-DTSTART;TZID=Europe/Dublin:20261030T220000
-DTEND;TZID=Europe/Dublin:20261030T000000
-DTSTAMP:20261027T003107Z
-UID:cobh-events-brendan-mccarthy-20261030T2200-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/brendan-mccarthy-6/\n\nCreated 
- by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Kellys Bar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Boxcar Waiting
-DTSTART;TZID=Europe/Dublin:20261030T220000
-DTEND;TZID=Europe/Dublin:20261030T000000
-DTSTAMP:20261028T125948Z
-UID:cobh-events-boxcar-waiting-20261030T2200-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/boxcar-waiting/\n\nCreated by T
- he Arch\, Cobh\nData from InCobh.com
-LOCATION:The Rob Roy
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:👨‍🌾 Cobh Farmers Market
-DTSTART;TZID=Europe/Dublin:20261031T100000
-DTEND;TZID=Europe/Dublin:20261031T140000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-cobh-farmers-market-20261031T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2026-1
- 0-31\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Promenade
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Florin Nolan: A World in Bloom
-DTSTART;TZID=Europe/Dublin:20261031T110000
-DTEND;TZID=Europe/Dublin:20261031T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-florin-nolan-a-world-in-bloom-20261031T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/florin-nolan-a-world-in-bloom/?
- gde=2026-10-31\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Eslam Abd El Salam: Hiraeth
-DTSTART;TZID=Europe/Dublin:20261031T110000
-DTEND;TZID=Europe/Dublin:20261031T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-eslam-abd-el-salam-hiraeth-20261031T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/eslam-abd-el-salam-hiraeth/?gde
- =2026-10-31\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 SIRIUS Halloween Camp
-DTSTART;TZID=Europe/Dublin:20261031T140000
-DTEND;TZID=Europe/Dublin:20261031T170000
-DTSTAMP:20261026T130638Z
-UID:cobh-events-sirius-halloween-camp-20261031T1400-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/sirius-halloween-camp/\n\nCreat
- ed by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Halloween Party
-DTSTART;TZID=Europe/Dublin:20261031T210000
-DTEND;TZID=Europe/Dublin:20261031T003000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-halloween-party-20261031T2100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/halloween-party/\n\nCreated by 
- The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Crow’s Nest
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Dermot O’Rourke
-DTSTART;TZID=Europe/Dublin:20261031T220000
-DTEND;TZID=Europe/Dublin:20261031T000000
-DTSTAMP:20261027T003107Z
-UID:cobh-events-dermot-o-rourke-20261031T2200-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/dermot-orourke-7/\n\nCreated by
-  The Arch\, Cobh\nData from InCobh.com
-LOCATION:Kellys Bar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Ronan O’Driscoll
-DTSTART;TZID=Europe/Dublin:20261031T220000
-DTEND;TZID=Europe/Dublin:20261031T000000
-DTSTAMP:20261028T125948Z
-UID:cobh-events-ronan-o-driscoll-20261031T2200-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/ronan-odriscoll-5/\n\nCreated b
- y The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Rob Roy
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 DJ’s Adam & Cian
-DTSTART;TZID=Europe/Dublin:20261031T220000
-DTEND;TZID=Europe/Dublin:20261031T010000
-DTSTAMP:20261029T100202Z
-UID:cobh-events-dj-s-adam-cian-20261031T2200-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/djs-adam-cian/\n\nCreated by Th
- e Arch\, Cobh\nData from InCobh.com
-LOCATION:Titanic Bar & Grill
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Copper Kettle Club
-DTSTART;TZID=Europe/Dublin:20261101T170000
-DTEND;TZID=Europe/Dublin:20261101T190000
-DTSTAMP:20261028T125948Z
-UID:cobh-events-copper-kettle-club-20261101T1700-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/copper-kettle-club/\n\nCreated 
- by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Rob Roy
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 The Hollyz
-DTSTART;TZID=Europe/Dublin:20261101T173000
-DTEND;TZID=Europe/Dublin:20261101T200000
-DTSTAMP:20261026T203429Z
-UID:cobh-events-the-hollyz-20261101T1730-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/the-hollyz-6/\n\nCreated by The
-  Arch\, Cobh\nData from InCobh.com
-LOCATION:The Roaring Donkey
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Andrew Foley
-DTSTART;TZID=Europe/Dublin:20261101T210000
-DTEND;TZID=Europe/Dublin:20261101T230000
-DTSTAMP:20261027T003107Z
-UID:cobh-events-andrew-foley-20261101T2100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/andrew-foley-3/\n\nCreated by T
- he Arch\, Cobh\nData from InCobh.com
-LOCATION:Kellys Bar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Irish Set Dancing Lessons
-DTSTART;TZID=Europe/Dublin:20261103T193000
-DTEND;TZID=Europe/Dublin:20261103T213000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-irish-set-dancing-lessons-20261103T1930-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/irish-set-dancing-lessons/?gde=
- 2026-11-03\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Rob Roy
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Florin Nolan: A World in Bloom
-DTSTART;TZID=Europe/Dublin:20261104T110000
-DTEND;TZID=Europe/Dublin:20261104T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-florin-nolan-a-world-in-bloom-20261104T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/florin-nolan-a-world-in-bloom/?
- gde=2026-11-04\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Eslam Abd El Salam: Hiraeth
-DTSTART;TZID=Europe/Dublin:20261104T110000
-DTEND;TZID=Europe/Dublin:20261104T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-eslam-abd-el-salam-hiraeth-20261104T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/eslam-abd-el-salam-hiraeth/?gde
- =2026-11-04\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20261104T210000
-DTEND;TZID=Europe/Dublin:20261104T233000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20261104T2100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
- 26-11-04\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Roaring Donkey
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Florin Nolan: A World in Bloom
-DTSTART;TZID=Europe/Dublin:20261105T110000
-DTEND;TZID=Europe/Dublin:20261105T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-florin-nolan-a-world-in-bloom-20261105T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/florin-nolan-a-world-in-bloom/?
- gde=2026-11-05\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Eslam Abd El Salam: Hiraeth
-DTSTART;TZID=Europe/Dublin:20261105T110000
-DTEND;TZID=Europe/Dublin:20261105T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-eslam-abd-el-salam-hiraeth-20261105T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/eslam-abd-el-salam-hiraeth/?gde
- =2026-11-05\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Cobh Trad Learning Session
-DTSTART;TZID=Europe/Dublin:20261105T184500
-DTEND;TZID=Europe/Dublin:20261105T201500
-DTSTAMP:20261025T044521Z
-UID:cobh-events-cobh-trad-learning-session-20261105T1845-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-trad-learning-session/?gde
- =2026-11-05\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cobh Community Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20261105T200000
-DTEND;TZID=Europe/Dublin:20261105T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20261105T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 6-11-05\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Kellys Bar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20261105T210000
-DTEND;TZID=Europe/Dublin:20261105T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20261105T2100
- -thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
- high-chaperal/?gde=2026-11-05\n\nCreated by The Arch\, Cobh\nData from InC
- obh.com
-LOCATION:The High Chaperal Bar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Florin Nolan: A World in Bloom
-DTSTART;TZID=Europe/Dublin:20261106T110000
-DTEND;TZID=Europe/Dublin:20261106T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-florin-nolan-a-world-in-bloom-20261106T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/florin-nolan-a-world-in-bloom/?
- gde=2026-11-06\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Eslam Abd El Salam: Hiraeth
-DTSTART;TZID=Europe/Dublin:20261106T110000
-DTEND;TZID=Europe/Dublin:20261106T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-eslam-abd-el-salam-hiraeth-20261106T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/eslam-abd-el-salam-hiraeth/?gde
- =2026-11-06\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:👨‍🌾 Cobh Farmers Market
-DTSTART;TZID=Europe/Dublin:20261107T100000
-DTEND;TZID=Europe/Dublin:20261107T140000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-cobh-farmers-market-20261107T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2026-1
- 1-07\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Promenade
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Florin Nolan: A World in Bloom
-DTSTART;TZID=Europe/Dublin:20261107T110000
-DTEND;TZID=Europe/Dublin:20261107T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-florin-nolan-a-world-in-bloom-20261107T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/florin-nolan-a-world-in-bloom/?
- gde=2026-11-07\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Eslam Abd El Salam: Hiraeth
-DTSTART;TZID=Europe/Dublin:20261107T110000
-DTEND;TZID=Europe/Dublin:20261107T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-eslam-abd-el-salam-hiraeth-20261107T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/eslam-abd-el-salam-hiraeth/?gde
- =2026-11-07\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Irish Set Dancing Lessons
-DTSTART;TZID=Europe/Dublin:20261110T193000
-DTEND;TZID=Europe/Dublin:20261110T213000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-irish-set-dancing-lessons-20261110T1930-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/irish-set-dancing-lessons/?gde=
- 2026-11-10\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Rob Roy
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Florin Nolan: A World in Bloom
-DTSTART;TZID=Europe/Dublin:20261111T110000
-DTEND;TZID=Europe/Dublin:20261111T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-florin-nolan-a-world-in-bloom-20261111T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/florin-nolan-a-world-in-bloom/?
- gde=2026-11-11\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Eslam Abd El Salam: Hiraeth
-DTSTART;TZID=Europe/Dublin:20261111T110000
-DTEND;TZID=Europe/Dublin:20261111T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-eslam-abd-el-salam-hiraeth-20261111T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/eslam-abd-el-salam-hiraeth/?gde
- =2026-11-11\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20261111T210000
-DTEND;TZID=Europe/Dublin:20261111T233000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20261111T2100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
- 26-11-11\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Roaring Donkey
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Florin Nolan: A World in Bloom
-DTSTART;TZID=Europe/Dublin:20261112T110000
-DTEND;TZID=Europe/Dublin:20261112T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-florin-nolan-a-world-in-bloom-20261112T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/florin-nolan-a-world-in-bloom/?
- gde=2026-11-12\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Eslam Abd El Salam: Hiraeth
-DTSTART;TZID=Europe/Dublin:20261112T110000
-DTEND;TZID=Europe/Dublin:20261112T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-eslam-abd-el-salam-hiraeth-20261112T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/eslam-abd-el-salam-hiraeth/?gde
- =2026-11-12\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Cobh Trad Learning Session
-DTSTART;TZID=Europe/Dublin:20261112T184500
-DTEND;TZID=Europe/Dublin:20261112T201500
-DTSTAMP:20261025T044521Z
-UID:cobh-events-cobh-trad-learning-session-20261112T1845-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-trad-learning-session/?gde
- =2026-11-12\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cobh Community Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20261112T200000
-DTEND;TZID=Europe/Dublin:20261112T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20261112T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 6-11-12\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Kellys Bar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20261112T210000
-DTEND;TZID=Europe/Dublin:20261112T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20261112T2100
- -thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
- high-chaperal/?gde=2026-11-12\n\nCreated by The Arch\, Cobh\nData from InC
- obh.com
-LOCATION:The High Chaperal Bar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Florin Nolan: A World in Bloom
-DTSTART;TZID=Europe/Dublin:20261113T110000
-DTEND;TZID=Europe/Dublin:20261113T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-florin-nolan-a-world-in-bloom-20261113T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/florin-nolan-a-world-in-bloom/?
- gde=2026-11-13\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Eslam Abd El Salam: Hiraeth
-DTSTART;TZID=Europe/Dublin:20261113T110000
-DTEND;TZID=Europe/Dublin:20261113T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-eslam-abd-el-salam-hiraeth-20261113T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/eslam-abd-el-salam-hiraeth/?gde
- =2026-11-13\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:👨‍🌾 Cobh Farmers Market
-DTSTART;TZID=Europe/Dublin:20261114T100000
-DTEND;TZID=Europe/Dublin:20261114T140000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-cobh-farmers-market-20261114T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2026-1
- 1-14\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Promenade
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Florin Nolan: A World in Bloom
-DTSTART;TZID=Europe/Dublin:20261114T110000
-DTEND;TZID=Europe/Dublin:20261114T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-florin-nolan-a-world-in-bloom-20261114T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/florin-nolan-a-world-in-bloom/?
- gde=2026-11-14\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Eslam Abd El Salam: Hiraeth
-DTSTART;TZID=Europe/Dublin:20261114T110000
-DTEND;TZID=Europe/Dublin:20261114T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-eslam-abd-el-salam-hiraeth-20261114T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/eslam-abd-el-salam-hiraeth/?gde
- =2026-11-14\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Singles Night
-DTSTART;TZID=Europe/Dublin:20261114T200000
-DTEND;TZID=Europe/Dublin:20261114T003000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-singles-night-20261114T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/singles-night/\n\nCreated by Th
- e Arch\, Cobh\nData from InCobh.com
-LOCATION:Titanic Bar & Grill
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Irish Set Dancing Lessons
-DTSTART;TZID=Europe/Dublin:20261117T193000
-DTEND;TZID=Europe/Dublin:20261117T213000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-irish-set-dancing-lessons-20261117T1930-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/irish-set-dancing-lessons/?gde=
- 2026-11-17\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Rob Roy
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Florin Nolan: A World in Bloom
-DTSTART;TZID=Europe/Dublin:20261118T110000
-DTEND;TZID=Europe/Dublin:20261118T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-florin-nolan-a-world-in-bloom-20261118T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/florin-nolan-a-world-in-bloom/?
- gde=2026-11-18\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Eslam Abd El Salam: Hiraeth
-DTSTART;TZID=Europe/Dublin:20261118T110000
-DTEND;TZID=Europe/Dublin:20261118T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-eslam-abd-el-salam-hiraeth-20261118T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/eslam-abd-el-salam-hiraeth/?gde
- =2026-11-18\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20261118T210000
-DTEND;TZID=Europe/Dublin:20261118T233000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20261118T2100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
- 26-11-18\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Roaring Donkey
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Florin Nolan: A World in Bloom
-DTSTART;TZID=Europe/Dublin:20261119T110000
-DTEND;TZID=Europe/Dublin:20261119T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-florin-nolan-a-world-in-bloom-20261119T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/florin-nolan-a-world-in-bloom/?
- gde=2026-11-19\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Eslam Abd El Salam: Hiraeth
-DTSTART;TZID=Europe/Dublin:20261119T110000
-DTEND;TZID=Europe/Dublin:20261119T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-eslam-abd-el-salam-hiraeth-20261119T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/eslam-abd-el-salam-hiraeth/?gde
- =2026-11-19\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Cobh Trad Learning Session
-DTSTART;TZID=Europe/Dublin:20261119T184500
-DTEND;TZID=Europe/Dublin:20261119T201500
-DTSTAMP:20261025T044521Z
-UID:cobh-events-cobh-trad-learning-session-20261119T1845-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-trad-learning-session/?gde
- =2026-11-19\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cobh Community Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20261119T200000
-DTEND;TZID=Europe/Dublin:20261119T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20261119T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 6-11-19\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Kellys Bar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20261119T210000
-DTEND;TZID=Europe/Dublin:20261119T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20261119T2100
- -thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
- high-chaperal/?gde=2026-11-19\n\nCreated by The Arch\, Cobh\nData from InC
- obh.com
-LOCATION:The High Chaperal Bar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Florin Nolan: A World in Bloom
-DTSTART;TZID=Europe/Dublin:20261120T110000
-DTEND;TZID=Europe/Dublin:20261120T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-florin-nolan-a-world-in-bloom-20261120T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/florin-nolan-a-world-in-bloom/?
- gde=2026-11-20\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Eslam Abd El Salam: Hiraeth
-DTSTART;TZID=Europe/Dublin:20261120T110000
-DTEND;TZID=Europe/Dublin:20261120T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-eslam-abd-el-salam-hiraeth-20261120T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/eslam-abd-el-salam-hiraeth/?gde
- =2026-11-20\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Diveboy at SIRIUS
-DTSTART;TZID=Europe/Dublin:20261120T190000
-DTEND;TZID=Europe/Dublin:20261120T210000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-diveboy-at-sirius-20261120T1900-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/diveboy-at-sirius/\n\nCreated b
- y The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:👨‍🌾 Cobh Farmers Market
-DTSTART;TZID=Europe/Dublin:20261121T100000
-DTEND;TZID=Europe/Dublin:20261121T140000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-cobh-farmers-market-20261121T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2026-1
- 1-21\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Promenade
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Florin Nolan: A World in Bloom
-DTSTART;TZID=Europe/Dublin:20261121T110000
-DTEND;TZID=Europe/Dublin:20261121T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-florin-nolan-a-world-in-bloom-20261121T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/florin-nolan-a-world-in-bloom/?
- gde=2026-11-21\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Eslam Abd El Salam: Hiraeth
-DTSTART;TZID=Europe/Dublin:20261121T110000
-DTEND;TZID=Europe/Dublin:20261121T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-eslam-abd-el-salam-hiraeth-20261121T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/eslam-abd-el-salam-hiraeth/?gde
- =2026-11-21\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Irish Set Dancing Lessons
-DTSTART;TZID=Europe/Dublin:20261124T193000
-DTEND;TZID=Europe/Dublin:20261124T213000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-irish-set-dancing-lessons-20261124T1930-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/irish-set-dancing-lessons/?gde=
- 2026-11-24\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Rob Roy
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Eslam Abd El Salam: Hiraeth
-DTSTART;TZID=Europe/Dublin:20261125T110000
-DTEND;TZID=Europe/Dublin:20261125T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-eslam-abd-el-salam-hiraeth-20261125T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/eslam-abd-el-salam-hiraeth/?gde
- =2026-11-25\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20261125T210000
-DTEND;TZID=Europe/Dublin:20261125T233000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20261125T2100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
- 26-11-25\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Roaring Donkey
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Eslam Abd El Salam: Hiraeth
-DTSTART;TZID=Europe/Dublin:20261126T110000
-DTEND;TZID=Europe/Dublin:20261126T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-eslam-abd-el-salam-hiraeth-20261126T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/eslam-abd-el-salam-hiraeth/?gde
- =2026-11-26\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Cobh Trad Learning Session
-DTSTART;TZID=Europe/Dublin:20261126T184500
-DTEND;TZID=Europe/Dublin:20261126T201500
-DTSTAMP:20261025T044521Z
-UID:cobh-events-cobh-trad-learning-session-20261126T1845-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-trad-learning-session/?gde
- =2026-11-26\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cobh Community Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 The Irresistible Call
-DTSTART;TZID=Europe/Dublin:20261126T193000
-DTEND;TZID=Europe/Dublin:20261126T204500
-DTSTAMP:20261025T044521Z
-UID:cobh-events-the-irresistible-call-20261126T1930-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/the-irresistible-call/\n\nCreat
- ed by The Arch\, Cobh\nData from InCobh.com
-LOCATION:St Colman’s Cathedral
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20261126T200000
-DTEND;TZID=Europe/Dublin:20261126T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20261126T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 6-11-26\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Kellys Bar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20261126T210000
-DTEND;TZID=Europe/Dublin:20261126T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20261126T2100
- -thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
- high-chaperal/?gde=2026-11-26\n\nCreated by The Arch\, Cobh\nData from InC
- obh.com
-LOCATION:The High Chaperal Bar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Eslam Abd El Salam: Hiraeth
-DTSTART;TZID=Europe/Dublin:20261127T110000
-DTEND;TZID=Europe/Dublin:20261127T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-eslam-abd-el-salam-hiraeth-20261127T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/eslam-abd-el-salam-hiraeth/?gde
- =2026-11-27\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:👨‍🌾 Cobh Farmers Market
-DTSTART;TZID=Europe/Dublin:20261128T100000
-DTEND;TZID=Europe/Dublin:20261128T140000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-cobh-farmers-market-20261128T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2026-1
- 1-28\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Promenade
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Cobh Santa Express
-DTSTART;TZID=Europe/Dublin:20261128T100000
-DTEND;TZID=Europe/Dublin:20261128T180000
-DTSTAMP:20261026T130638Z
-UID:cobh-events-cobh-santa-express-20261128T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-santa-express/?gde=2026-11
- -28\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cobh Heritage Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Eslam Abd El Salam: Hiraeth
-DTSTART;TZID=Europe/Dublin:20261128T110000
-DTEND;TZID=Europe/Dublin:20261128T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-eslam-abd-el-salam-hiraeth-20261128T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/eslam-abd-el-salam-hiraeth/?gde
- =2026-11-28\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Cobh Santa Express
-DTSTART;TZID=Europe/Dublin:20261129T100000
-DTEND;TZID=Europe/Dublin:20261129T180000
-DTSTAMP:20261026T130638Z
-UID:cobh-events-cobh-santa-express-20261129T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-santa-express/?gde=2026-11
- -29\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cobh Heritage Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 The Hollyz
-DTSTART;TZID=Europe/Dublin:20261129T180000
-DTEND;TZID=Europe/Dublin:20261129T200000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-the-hollyz-20261129T1800-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/the-hollyz-7/\n\nCreated by The
-  Arch\, Cobh\nData from InCobh.com
-LOCATION:The Roaring Donkey
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Irish Set Dancing Lessons
-DTSTART;TZID=Europe/Dublin:20261201T193000
-DTEND;TZID=Europe/Dublin:20261201T213000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-irish-set-dancing-lessons-20261201T1930-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/irish-set-dancing-lessons/?gde=
- 2026-12-01\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Rob Roy
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Cobh Santa Express
-DTSTART;TZID=Europe/Dublin:20261202T100000
-DTEND;TZID=Europe/Dublin:20261202T180000
-DTSTAMP:20261026T130638Z
-UID:cobh-events-cobh-santa-express-20261202T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-santa-express/?gde=2026-12
- -02\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cobh Heritage Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Eslam Abd El Salam: Hiraeth
-DTSTART;TZID=Europe/Dublin:20261202T110000
-DTEND;TZID=Europe/Dublin:20261202T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-eslam-abd-el-salam-hiraeth-20261202T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/eslam-abd-el-salam-hiraeth/?gde
- =2026-12-02\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20261202T210000
-DTEND;TZID=Europe/Dublin:20261202T233000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20261202T2100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
- 26-12-02\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Roaring Donkey
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Cobh Santa Express
-DTSTART;TZID=Europe/Dublin:20261203T100000
-DTEND;TZID=Europe/Dublin:20261203T180000
-DTSTAMP:20261026T130638Z
-UID:cobh-events-cobh-santa-express-20261203T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-santa-express/?gde=2026-12
- -03\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cobh Heritage Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Eslam Abd El Salam: Hiraeth
-DTSTART;TZID=Europe/Dublin:20261203T110000
-DTEND;TZID=Europe/Dublin:20261203T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-eslam-abd-el-salam-hiraeth-20261203T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/eslam-abd-el-salam-hiraeth/?gde
- =2026-12-03\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Cobh Trad Learning Session
-DTSTART;TZID=Europe/Dublin:20261203T184500
-DTEND;TZID=Europe/Dublin:20261203T201500
-DTSTAMP:20261025T044521Z
-UID:cobh-events-cobh-trad-learning-session-20261203T1845-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-trad-learning-session/?gde
- =2026-12-03\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cobh Community Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20261203T200000
-DTEND;TZID=Europe/Dublin:20261203T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20261203T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 6-12-03\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Kellys Bar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20261203T210000
-DTEND;TZID=Europe/Dublin:20261203T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20261203T2100
- -thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
- high-chaperal/?gde=2026-12-03\n\nCreated by The Arch\, Cobh\nData from InC
- obh.com
-LOCATION:The High Chaperal Bar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Cobh Santa Express
-DTSTART;TZID=Europe/Dublin:20261204T100000
-DTEND;TZID=Europe/Dublin:20261204T180000
-DTSTAMP:20261026T130638Z
-UID:cobh-events-cobh-santa-express-20261204T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-santa-express/?gde=2026-12
- -04\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cobh Heritage Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Eslam Abd El Salam: Hiraeth
-DTSTART;TZID=Europe/Dublin:20261204T110000
-DTEND;TZID=Europe/Dublin:20261204T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-eslam-abd-el-salam-hiraeth-20261204T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/eslam-abd-el-salam-hiraeth/?gde
- =2026-12-04\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:👨‍🌾 Cobh Farmers Market
-DTSTART;TZID=Europe/Dublin:20261205T100000
-DTEND;TZID=Europe/Dublin:20261205T140000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-cobh-farmers-market-20261205T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2026-1
- 2-05\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Promenade
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Eslam Abd El Salam: Hiraeth
-DTSTART;TZID=Europe/Dublin:20261205T110000
-DTEND;TZID=Europe/Dublin:20261205T170000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-eslam-abd-el-salam-hiraeth-20261205T1100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/eslam-abd-el-salam-hiraeth/?gde
- =2026-12-05\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Cobh Santa Express
-DTSTART;TZID=Europe/Dublin:20261206T100000
-DTEND;TZID=Europe/Dublin:20261206T180000
-DTSTAMP:20261026T130638Z
-UID:cobh-events-cobh-santa-express-20261206T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-santa-express/?gde=2026-12
- -06\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cobh Heritage Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Irish Set Dancing Lessons
-DTSTART;TZID=Europe/Dublin:20261208T193000
-DTEND;TZID=Europe/Dublin:20261208T213000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-irish-set-dancing-lessons-20261208T1930-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/irish-set-dancing-lessons/?gde=
- 2026-12-08\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Rob Roy
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Cobh Santa Express
-DTSTART;TZID=Europe/Dublin:20261209T100000
-DTEND;TZID=Europe/Dublin:20261209T180000
-DTSTAMP:20261026T130638Z
-UID:cobh-events-cobh-santa-express-20261209T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-santa-express/?gde=2026-12
- -09\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cobh Heritage Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20261209T210000
-DTEND;TZID=Europe/Dublin:20261209T233000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20261209T2100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
- 26-12-09\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Roaring Donkey
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Cobh Santa Express
-DTSTART;TZID=Europe/Dublin:20261210T100000
-DTEND;TZID=Europe/Dublin:20261210T180000
-DTSTAMP:20261026T130638Z
-UID:cobh-events-cobh-santa-express-20261210T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-santa-express/?gde=2026-12
- -10\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cobh Heritage Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Cobh Trad Learning Session
-DTSTART;TZID=Europe/Dublin:20261210T184500
-DTEND;TZID=Europe/Dublin:20261210T201500
-DTSTAMP:20261025T044521Z
-UID:cobh-events-cobh-trad-learning-session-20261210T1845-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-trad-learning-session/?gde
- =2026-12-10\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cobh Community Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Carols by Candlelight
-DTSTART;TZID=Europe/Dublin:20261210T193000
-DTEND;TZID=Europe/Dublin:20261210T213000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-carols-by-candlelight-20261210T1930-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/carols-by-candlelight/\n\nCreat
- ed by The Arch\, Cobh\nData from InCobh.com
-LOCATION:St Colman’s Cathedral
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20261210T200000
-DTEND;TZID=Europe/Dublin:20261210T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20261210T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 6-12-10\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Kellys Bar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20261210T210000
-DTEND;TZID=Europe/Dublin:20261210T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20261210T2100
- -thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
- high-chaperal/?gde=2026-12-10\n\nCreated by The Arch\, Cobh\nData from InC
- obh.com
-LOCATION:The High Chaperal Bar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:👨‍🌾 Cobh Farmers Market
-DTSTART;TZID=Europe/Dublin:20261212T100000
-DTEND;TZID=Europe/Dublin:20261212T140000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-cobh-farmers-market-20261212T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2026-1
- 2-12\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Promenade
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Cobh Santa Express
-DTSTART;TZID=Europe/Dublin:20261212T100000
-DTEND;TZID=Europe/Dublin:20261212T180000
-DTSTAMP:20261026T130638Z
-UID:cobh-events-cobh-santa-express-20261212T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-santa-express/?gde=2026-12
- -12\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cobh Heritage Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Cobh Santa Express
-DTSTART;TZID=Europe/Dublin:20261213T100000
-DTEND;TZID=Europe/Dublin:20261213T180000
-DTSTAMP:20261026T130638Z
-UID:cobh-events-cobh-santa-express-20261213T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-santa-express/?gde=2026-12
- -13\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cobh Heritage Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Cobh Santa Express
-DTSTART;TZID=Europe/Dublin:20261216T100000
-DTEND;TZID=Europe/Dublin:20261216T180000
-DTSTAMP:20261026T130638Z
-UID:cobh-events-cobh-santa-express-20261216T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-santa-express/?gde=2026-12
- -16\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cobh Heritage Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20261216T210000
-DTEND;TZID=Europe/Dublin:20261216T233000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20261216T2100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
- 26-12-16\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Roaring Donkey
+SUMMARY:🎫 24 Hour Spin & Swim
+DTSTART;TZID=Europe/Dublin:20261217T060000
+DTEND;TZID=Europe/Dublin:20261218T060000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-24-hour-spin-swim-20261217T0600-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/24-hour-spin-swim/?gde=2026-12-
+ 17\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Coral Leisure
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎫 Cobh Santa Express
@@ -1117,6 +33,28 @@ DESCRIPTION:🔗 https://incobh.com/events/cobh-santa-express/?gde=2026-12
 LOCATION:Cobh Heritage Centre
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20261217T110000
+DTEND;TZID=Europe/Dublin:20261217T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20261217T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2026-12-17\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20261217T110000
+DTEND;TZID=Europe/Dublin:20261217T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20261217T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2026-12-17\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Cobh Trad Learning Session
 DTSTART;TZID=Europe/Dublin:20261217T184500
 DTEND;TZID=Europe/Dublin:20261217T201500
@@ -1127,11 +65,11 @@ DESCRIPTION:🔗 https://incobh.com/events/cobh-trad-learning-session/?gde
 LOCATION:Cobh Community Centre
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
+SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20261217T200000
 DTEND;TZID=Europe/Dublin:20261217T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20261217T2000-thearchcobh
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20261217T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  6-12-17\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
@@ -1159,14 +97,56 @@ DESCRIPTION:🔗 https://incobh.com/events/cobh-santa-express/?gde=2026-12
 LOCATION:Cobh Heritage Centre
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:👨‍🌾 Cobh Farmers Market
-DTSTART;TZID=Europe/Dublin:20261219T100000
-DTEND;TZID=Europe/Dublin:20261219T140000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-cobh-farmers-market-20261219T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2026-1
- 2-19\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Promenade
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20261218T110000
+DTEND;TZID=Europe/Dublin:20261218T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20261218T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2026-12-18\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20261218T110000
+DTEND;TZID=Europe/Dublin:20261218T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20261218T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2026-12-18\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Christmas Storytimes
+DTSTART;TZID=Europe/Dublin:20261218T153000
+DTEND;TZID=Europe/Dublin:20261218T163000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-christmas-storytimes-20261218T1530-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/christmas-storytimes/?gde=2026-
+ 12-18\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Cobh Library
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Aidan O’Driscoll
+DTSTART;TZID=Europe/Dublin:20261218T220000
+DTEND;TZID=Europe/Dublin:20261219T000000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-aidan-o-driscoll-20261218T2200-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/aidan-odriscoll/?gde=2026-12-18
+ \n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Kellys Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Monticelli
+DTSTART;TZID=Europe/Dublin:20261218T220000
+DTEND;TZID=Europe/Dublin:20261219T000000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-monticelli-20261218T2200-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/monticelli-3/?gde=2026-12-18\n\
+ nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Rob Roy
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎫 Cobh Santa Express
@@ -1179,6 +159,60 @@ DESCRIPTION:🔗 https://incobh.com/events/cobh-santa-express/?gde=2026-12
 LOCATION:Cobh Heritage Centre
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20261219T110000
+DTEND;TZID=Europe/Dublin:20261219T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20261219T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2026-12-19\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20261219T110000
+DTEND;TZID=Europe/Dublin:20261219T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20261219T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2026-12-19\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Cobh Christmas Book Fair
+DTSTART;TZID=Europe/Dublin:20261219T130000
+DTEND;TZID=Europe/Dublin:20261219T150000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-christmas-book-fair-20261219T1300-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-christmas-book-fair/?gde=2
+ 026-12-19\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Caroline Fraher & Dominic Finn at SIRIUS
+DTSTART;TZID=Europe/Dublin:20261219T200000
+DTEND;TZID=Europe/Dublin:20261219T220000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-caroline-fraher-dominic-finn-at-sirius-20261219T2000-thear
+ chcobh
+DESCRIPTION:🔗 https://incobh.com/events/caroline-fraher-dominic-finn-at
+ -sirius/?gde=2026-12-19\n\nCreated by The Arch\, Cobh\nData from InCobh.co
+ m
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Spideog
+DTSTART;TZID=Europe/Dublin:20261219T210000
+DTEND;TZID=Europe/Dublin:20261219T230000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-spideog-20261219T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/spideog/?gde=2026-12-19\n\nCrea
+ ted by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Crow’s Nest
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎫 Cobh Santa Express
 DTSTART;TZID=Europe/Dublin:20261220T100000
 DTEND;TZID=Europe/Dublin:20261220T180000
@@ -1187,6 +221,48 @@ UID:cobh-events-cobh-santa-express-20261220T1000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/cobh-santa-express/?gde=2026-12
  -20\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Cobh Heritage Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Share the Light – Friends of the Old Church Graveyard
+DTSTART;TZID=Europe/Dublin:20261220T153000
+DTEND;TZID=Europe/Dublin:20261220T163000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-share-the-light-friends-of-the-old-church-graveyard-202612
+ 20T1530-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/share-the-light-friends-of-the-
+ old-church-graveyard/?gde=2026-12-20\n\nCreated by The Arch\, Cobh\nData f
+ rom InCobh.com
+LOCATION:Old Church Cemetery
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Dermie Orourke
+DTSTART;TZID=Europe/Dublin:20261220T173000
+DTEND;TZID=Europe/Dublin:20261220T193000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-dermie-orourke-20261220T1730-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/dermie-orourke-6/?gde=2026-12-2
+ 0\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Leesiders
+DTSTART;TZID=Europe/Dublin:20261220T190000
+DTEND;TZID=Europe/Dublin:20261220T210000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-leesiders-20261220T1900-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/leesiders/?gde=2026-12-20\n\nCr
+ eated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Crow’s Nest
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Jamie Shine
+DTSTART;TZID=Europe/Dublin:20261220T210000
+DTEND;TZID=Europe/Dublin:20261220T230000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-jamie-shine-20261220T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/jamie-shine-2/?gde=2026-12-20\n
+ \nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎫 Cobh Santa Express
@@ -1199,6 +275,16 @@ DESCRIPTION:🔗 https://incobh.com/events/cobh-santa-express/?gde=2026-12
 LOCATION:Cobh Heritage Centre
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎵 Cathal Fitz
+DTSTART;TZID=Europe/Dublin:20261221T213000
+DTEND;TZID=Europe/Dublin:20261221T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cathal-fitz-20261221T2130-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cathal-fitz-10/?gde=2026-12-21\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎫 Cobh Santa Express
 DTSTART;TZID=Europe/Dublin:20261222T100000
 DTEND;TZID=Europe/Dublin:20261222T180000
@@ -1207,6 +293,49 @@ UID:cobh-events-cobh-santa-express-20261222T1000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/cobh-santa-express/?gde=2026-12
  -22\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Cobh Heritage Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Shane Keane
+DTSTART;TZID=Europe/Dublin:20261222T210000
+DTEND;TZID=Europe/Dublin:20261222T230000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-shane-keane-20261222T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/shane-keane-13/?gde=2026-12-22\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20261223T110000
+DTEND;TZID=Europe/Dublin:20261223T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20261223T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2026-12-23\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20261223T110000
+DTEND;TZID=Europe/Dublin:20261223T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20261223T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2026-12-23\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Christmas Concert with Darragh McGann
+DTSTART;TZID=Europe/Dublin:20261223T120000
+DTEND;TZID=Europe/Dublin:20261223T130000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-christmas-concert-with-darragh-mcgann-20261223T1200-thearc
+ hcobh
+DESCRIPTION:🔗 https://incobh.com/events/christmas-concert/?gde=2026-12-
+ 23\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Cobh Heritage Centre Cafe
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
@@ -1219,11 +348,63 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
+SUMMARY:🎫 Christmas Masses 2026
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261226
+DTSTAMP:20261217T002752Z
+UID:cobh-events-christmas-masses-2026-20261224T0000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/christmas-masses-2026/?gde=2026
+ -12-24\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:St Colman’s Cathedral
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20261224T110000
+DTEND;TZID=Europe/Dublin:20261224T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20261224T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2026-12-24\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20261224T110000
+DTEND;TZID=Europe/Dublin:20261224T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20261224T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2026-12-24\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Caroling on the Carillon
+DTSTART;TZID=Europe/Dublin:20261224T153000
+DTEND;TZID=Europe/Dublin:20261224T163000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-caroling-on-the-carillon-20261224T1530-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/caroling-on-the-carillon/?gde=2
+ 026-12-24\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:St Colman’s Cathedral
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Christmas Eve at Ramblers Bar
+DTSTART;TZID=Europe/Dublin:20261224T160000
+DTEND;TZID=Europe/Dublin:20261224T190000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-christmas-eve-at-ramblers-bar-20261224T1600-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/christmas-eve-at-ramblers-bar/?
+ gde=2026-12-24\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Ramblers Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20261224T200000
 DTEND;TZID=Europe/Dublin:20261224T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20261224T2000-thearchcobh
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20261224T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  6-12-24\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
@@ -1241,14 +422,140 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎫 The Hollyz
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20261225T110000
+DTEND;TZID=Europe/Dublin:20261225T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20261225T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2026-12-25\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20261225T110000
+DTEND;TZID=Europe/Dublin:20261225T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20261225T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2026-12-25\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Cobh Pirates Sponsored Swim
+DTSTART;TZID=Europe/Dublin:20261226T103000
+DTEND;TZID=Europe/Dublin:20261226T113000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-pirates-sponsored-swim-20261226T1030-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-pirates-sponsored-swim/?gd
+ e=2026-12-26\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Cuskinny Beach
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20261226T110000
+DTEND;TZID=Europe/Dublin:20261226T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20261226T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2026-12-26\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20261226T110000
+DTEND;TZID=Europe/Dublin:20261226T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20261226T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2026-12-26\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Aidan The Balladeer
+DTSTART;TZID=Europe/Dublin:20261226T220000
+DTEND;TZID=Europe/Dublin:20261227T000000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-aidan-the-balladeer-20261226T2200-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/aidan-the-balladeer/?gde=2026-1
+ 2-26\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Crow’s Nest
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 The Hollyz
 DTSTART;TZID=Europe/Dublin:20261227T180000
 DTEND;TZID=Europe/Dublin:20261227T200000
-DTSTAMP:20261025T044521Z
+DTSTAMP:20261217T002752Z
 UID:cobh-events-the-hollyz-20261227T1800-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/the-hollyz-8/\n\nCreated by The
-  Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/the-hollyz-8/?gde=2026-12-27\n\
+ nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 James Keegan
+DTSTART;TZID=Europe/Dublin:20261227T190000
+DTEND;TZID=Europe/Dublin:20261227T210000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-james-keegan-20261227T1900-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/james-keegan-2/?gde=2026-12-27\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Legal Trouble
+DTSTART;TZID=Europe/Dublin:20261227T210000
+DTEND;TZID=Europe/Dublin:20261227T230000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-legal-trouble-20261227T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/legal-trouble-2/?gde=2026-12-27
+ \n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Crow’s Nest
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Shell & The Groove
+DTSTART;TZID=Europe/Dublin:20261228T210000
+DTEND;TZID=Europe/Dublin:20261228T230000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-shell-the-groove-20261228T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/shell-the-groove-3/?gde=2026-12
+ -28\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20261230T110000
+DTEND;TZID=Europe/Dublin:20261230T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20261230T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2026-12-30\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20261230T110000
+DTEND;TZID=Europe/Dublin:20261230T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20261230T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2026-12-30\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Dermie Orourke
+DTSTART;TZID=Europe/Dublin:20261230T210000
+DTEND;TZID=Europe/Dublin:20261230T230000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-dermie-orourke-20261230T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/dermie-orourke-6-2/?gde=2026-12
+ -30\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Rob Roy
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
@@ -1261,11 +568,33 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20261231T110000
+DTEND;TZID=Europe/Dublin:20261231T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20261231T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2026-12-31\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20261231T110000
+DTEND;TZID=Europe/Dublin:20261231T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20261231T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2026-12-31\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20261231T200000
 DTEND;TZID=Europe/Dublin:20261231T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20261231T2000-thearchcobh
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20261231T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  6-12-31\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
@@ -1283,6 +612,92 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎵 Micky O’Mahony
+DTSTART;TZID=Europe/Dublin:20261231T220000
+DTEND;TZID=Europe/Dublin:20270101T000000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-micky-o-mahony-20261231T2200-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/micky-omahony-2/?gde=2026-12-31
+ \n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Crow’s Nest
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270101T110000
+DTEND;TZID=Europe/Dublin:20270101T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270101T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-01-01\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20270101T110000
+DTEND;TZID=Europe/Dublin:20270101T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270101T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2027-01-01\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270102T110000
+DTEND;TZID=Europe/Dublin:20270102T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270102T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-01-02\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20270102T110000
+DTEND;TZID=Europe/Dublin:20270102T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270102T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2027-01-02\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Irish Set Dancing Lessons
+DTSTART;TZID=Europe/Dublin:20270105T193000
+DTEND;TZID=Europe/Dublin:20270105T213000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-irish-set-dancing-lessons-20270105T1930-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/irish-set-dancing-lessons/?gde=
+ 2027-01-05\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270106T110000
+DTEND;TZID=Europe/Dublin:20270106T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270106T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-01-06\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20270106T110000
+DTEND;TZID=Europe/Dublin:20270106T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270106T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2027-01-06\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
 DTSTART;TZID=Europe/Dublin:20270106T210000
 DTEND;TZID=Europe/Dublin:20270106T233000
@@ -1293,11 +708,33 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270107T110000
+DTEND;TZID=Europe/Dublin:20270107T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270107T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-01-07\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20270107T110000
+DTEND;TZID=Europe/Dublin:20270107T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270107T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2027-01-07\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270107T200000
 DTEND;TZID=Europe/Dublin:20270107T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270107T2000-thearchcobh
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270107T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-01-07\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
@@ -1315,6 +752,92 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270108T110000
+DTEND;TZID=Europe/Dublin:20270108T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270108T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-01-08\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20270108T110000
+DTEND;TZID=Europe/Dublin:20270108T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270108T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2027-01-08\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270109T110000
+DTEND;TZID=Europe/Dublin:20270109T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270109T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-01-09\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20270109T110000
+DTEND;TZID=Europe/Dublin:20270109T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270109T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2027-01-09\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Screening – Primavera
+DTSTART;TZID=Europe/Dublin:20270111T194500
+DTEND;TZID=Europe/Dublin:20270111T220000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-screening-primavera-20270111T1945-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/primavera/?gde=2027-01-11\n\nCr
+ eated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Cobh Community Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Irish Set Dancing Lessons
+DTSTART;TZID=Europe/Dublin:20270112T193000
+DTEND;TZID=Europe/Dublin:20270112T213000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-irish-set-dancing-lessons-20270112T1930-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/irish-set-dancing-lessons/?gde=
+ 2027-01-12\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270113T110000
+DTEND;TZID=Europe/Dublin:20270113T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270113T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-01-13\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20270113T110000
+DTEND;TZID=Europe/Dublin:20270113T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270113T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2027-01-13\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
 DTSTART;TZID=Europe/Dublin:20270113T210000
 DTEND;TZID=Europe/Dublin:20270113T233000
@@ -1325,11 +848,33 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270114T110000
+DTEND;TZID=Europe/Dublin:20270114T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270114T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-01-14\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20270114T110000
+DTEND;TZID=Europe/Dublin:20270114T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270114T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2027-01-14\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270114T200000
 DTEND;TZID=Europe/Dublin:20270114T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270114T2000-thearchcobh
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270114T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-01-14\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
@@ -1347,6 +892,102 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270115T110000
+DTEND;TZID=Europe/Dublin:20270115T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270115T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-01-15\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20270115T110000
+DTEND;TZID=Europe/Dublin:20270115T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270115T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2027-01-15\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270116T100000
+DTEND;TZID=Europe/Dublin:20270116T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270116T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 1-16\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270116T110000
+DTEND;TZID=Europe/Dublin:20270116T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270116T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-01-16\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20270116T110000
+DTEND;TZID=Europe/Dublin:20270116T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270116T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2027-01-16\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Irish Set Dancing Lessons
+DTSTART;TZID=Europe/Dublin:20270119T193000
+DTEND;TZID=Europe/Dublin:20270119T213000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-irish-set-dancing-lessons-20270119T1930-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/irish-set-dancing-lessons/?gde=
+ 2027-01-19\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 World Ship Society Meeting
+DTSTART;TZID=Europe/Dublin:20270119T193000
+DTEND;TZID=Europe/Dublin:20270119T213000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-world-ship-society-meeting-20270119T1930-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/world-ship-society-meeting/?gde
+ =2027-01-19\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Commodore Hotel
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270120T110000
+DTEND;TZID=Europe/Dublin:20270120T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270120T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-01-20\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20270120T110000
+DTEND;TZID=Europe/Dublin:20270120T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270120T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2027-01-20\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
 DTSTART;TZID=Europe/Dublin:20270120T210000
 DTEND;TZID=Europe/Dublin:20270120T233000
@@ -1357,11 +998,33 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270121T110000
+DTEND;TZID=Europe/Dublin:20270121T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270121T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-01-21\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20270121T110000
+DTEND;TZID=Europe/Dublin:20270121T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270121T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2027-01-21\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270121T200000
 DTEND;TZID=Europe/Dublin:20270121T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270121T2000-thearchcobh
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270121T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-01-21\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
@@ -1379,6 +1042,102 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270122T110000
+DTEND;TZID=Europe/Dublin:20270122T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270122T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-01-22\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20270122T110000
+DTEND;TZID=Europe/Dublin:20270122T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270122T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2027-01-22\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270123T100000
+DTEND;TZID=Europe/Dublin:20270123T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270123T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 1-23\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270123T110000
+DTEND;TZID=Europe/Dublin:20270123T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270123T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-01-23\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20270123T110000
+DTEND;TZID=Europe/Dublin:20270123T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270123T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2027-01-23\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Annie – The Musical
+DTSTART;TZID=Europe/Dublin:20270125T193000
+DTEND;TZID=Europe/Dublin:20270129T213000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-annie-the-musical-20270125T1930-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/annie-the-musical/?gde=2027-01-
+ 25\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Coláiste Muire
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Irish Set Dancing Lessons
+DTSTART;TZID=Europe/Dublin:20270126T193000
+DTEND;TZID=Europe/Dublin:20270126T213000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-irish-set-dancing-lessons-20270126T1930-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/irish-set-dancing-lessons/?gde=
+ 2027-01-26\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270127T110000
+DTEND;TZID=Europe/Dublin:20270127T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270127T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-01-27\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20270127T110000
+DTEND;TZID=Europe/Dublin:20270127T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270127T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2027-01-27\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
 DTSTART;TZID=Europe/Dublin:20270127T210000
 DTEND;TZID=Europe/Dublin:20270127T233000
@@ -1389,11 +1148,33 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270128T110000
+DTEND;TZID=Europe/Dublin:20270128T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270128T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-01-28\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20270128T110000
+DTEND;TZID=Europe/Dublin:20270128T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270128T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2027-01-28\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270128T200000
 DTEND;TZID=Europe/Dublin:20270128T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270128T2000-thearchcobh
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270128T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-01-28\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
@@ -1411,6 +1192,92 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270129T110000
+DTEND;TZID=Europe/Dublin:20270129T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270129T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-01-29\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20270129T110000
+DTEND;TZID=Europe/Dublin:20270129T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270129T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2027-01-29\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270130T100000
+DTEND;TZID=Europe/Dublin:20270130T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270130T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 1-30\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270130T110000
+DTEND;TZID=Europe/Dublin:20270130T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270130T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-01-30\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20270130T110000
+DTEND;TZID=Europe/Dublin:20270130T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270130T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2027-01-30\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Irish Set Dancing Lessons
+DTSTART;TZID=Europe/Dublin:20270202T193000
+DTEND;TZID=Europe/Dublin:20270202T213000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-irish-set-dancing-lessons-20270202T1930-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/irish-set-dancing-lessons/?gde=
+ 2027-02-02\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270203T110000
+DTEND;TZID=Europe/Dublin:20270203T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270203T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-02-03\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20270203T110000
+DTEND;TZID=Europe/Dublin:20270203T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270203T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2027-02-03\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
 DTSTART;TZID=Europe/Dublin:20270203T210000
 DTEND;TZID=Europe/Dublin:20270203T233000
@@ -1421,11 +1288,33 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270204T110000
+DTEND;TZID=Europe/Dublin:20270204T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270204T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-02-04\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20270204T110000
+DTEND;TZID=Europe/Dublin:20270204T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270204T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2027-02-04\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270204T200000
 DTEND;TZID=Europe/Dublin:20270204T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270204T2000-thearchcobh
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270204T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-02-04\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
@@ -1443,6 +1332,92 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270205T110000
+DTEND;TZID=Europe/Dublin:20270205T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270205T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-02-05\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20270205T110000
+DTEND;TZID=Europe/Dublin:20270205T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270205T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2027-02-05\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270206T100000
+DTEND;TZID=Europe/Dublin:20270206T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270206T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 2-06\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270206T110000
+DTEND;TZID=Europe/Dublin:20270206T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270206T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-02-06\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20270206T110000
+DTEND;TZID=Europe/Dublin:20270206T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270206T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2027-02-06\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Irish Set Dancing Lessons
+DTSTART;TZID=Europe/Dublin:20270209T193000
+DTEND;TZID=Europe/Dublin:20270209T213000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-irish-set-dancing-lessons-20270209T1930-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/irish-set-dancing-lessons/?gde=
+ 2027-02-09\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270210T110000
+DTEND;TZID=Europe/Dublin:20270210T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270210T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-02-10\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20270210T110000
+DTEND;TZID=Europe/Dublin:20270210T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270210T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2027-02-10\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
 DTSTART;TZID=Europe/Dublin:20270210T210000
 DTEND;TZID=Europe/Dublin:20270210T233000
@@ -1453,11 +1428,33 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270211T110000
+DTEND;TZID=Europe/Dublin:20270211T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270211T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-02-11\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20270211T110000
+DTEND;TZID=Europe/Dublin:20270211T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270211T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2027-02-11\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270211T200000
 DTEND;TZID=Europe/Dublin:20270211T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270211T2000-thearchcobh
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270211T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-02-11\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
@@ -1475,6 +1472,91 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270212T110000
+DTEND;TZID=Europe/Dublin:20270212T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270212T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-02-12\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20270212T110000
+DTEND;TZID=Europe/Dublin:20270212T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270212T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2027-02-12\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270213T100000
+DTEND;TZID=Europe/Dublin:20270213T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270213T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 2-13\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270213T110000
+DTEND;TZID=Europe/Dublin:20270213T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270213T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-02-13\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
+DTSTART;TZID=Europe/Dublin:20270213T110000
+DTEND;TZID=Europe/Dublin:20270213T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270213T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
+ way/?gde=2027-02-13\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Irish Set Dancing Lessons
+DTSTART;TZID=Europe/Dublin:20270216T193000
+DTEND;TZID=Europe/Dublin:20270216T213000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-irish-set-dancing-lessons-20270216T1930-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/irish-set-dancing-lessons/?gde=
+ 2027-02-16\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 World Ship Society Meeting
+DTSTART;TZID=Europe/Dublin:20270216T193000
+DTEND;TZID=Europe/Dublin:20270216T213000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-world-ship-society-meeting-20270216T1930-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/world-ship-society-meeting/?gde
+ =2027-02-16\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Commodore Hotel
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270217T110000
+DTEND;TZID=Europe/Dublin:20270217T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270217T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-02-17\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
 DTSTART;TZID=Europe/Dublin:20270217T210000
 DTEND;TZID=Europe/Dublin:20270217T233000
@@ -1485,11 +1567,22 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270218T110000
+DTEND;TZID=Europe/Dublin:20270218T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270218T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-02-18\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270218T200000
 DTEND;TZID=Europe/Dublin:20270218T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270218T2000-thearchcobh
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270218T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-02-18\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
@@ -1507,6 +1600,59 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270219T110000
+DTEND;TZID=Europe/Dublin:20270219T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270219T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-02-19\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270220T100000
+DTEND;TZID=Europe/Dublin:20270220T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270220T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 2-20\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270220T110000
+DTEND;TZID=Europe/Dublin:20270220T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270220T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-02-20\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Irish Set Dancing Lessons
+DTSTART;TZID=Europe/Dublin:20270223T193000
+DTEND;TZID=Europe/Dublin:20270223T213000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-irish-set-dancing-lessons-20270223T1930-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/irish-set-dancing-lessons/?gde=
+ 2027-02-23\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270224T110000
+DTEND;TZID=Europe/Dublin:20270224T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270224T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-02-24\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
 DTSTART;TZID=Europe/Dublin:20270224T210000
 DTEND;TZID=Europe/Dublin:20270224T233000
@@ -1517,11 +1663,22 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270225T110000
+DTEND;TZID=Europe/Dublin:20270225T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270225T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-02-25\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270225T200000
 DTEND;TZID=Europe/Dublin:20270225T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270225T2000-thearchcobh
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270225T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-02-25\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
@@ -1539,6 +1696,48 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270226T110000
+DTEND;TZID=Europe/Dublin:20270226T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270226T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-02-26\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270227T100000
+DTEND;TZID=Europe/Dublin:20270227T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270227T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 2-27\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
+DTSTART;TZID=Europe/Dublin:20270227T110000
+DTEND;TZID=Europe/Dublin:20270227T170000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270227T1100-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
+ rto/?gde=2027-02-27\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Irish Set Dancing Lessons
+DTSTART;TZID=Europe/Dublin:20270302T193000
+DTEND;TZID=Europe/Dublin:20270302T213000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-irish-set-dancing-lessons-20270302T1930-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/irish-set-dancing-lessons/?gde=
+ 2027-03-02\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
 DTSTART;TZID=Europe/Dublin:20270303T210000
 DTEND;TZID=Europe/Dublin:20270303T233000
@@ -1549,11 +1748,11 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
+SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270304T200000
 DTEND;TZID=Europe/Dublin:20270304T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270304T2000-thearchcobh
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270304T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-03-04\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
@@ -1571,6 +1770,26 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270306T100000
+DTEND;TZID=Europe/Dublin:20270306T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270306T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 3-06\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Irish Set Dancing Lessons
+DTSTART;TZID=Europe/Dublin:20270309T193000
+DTEND;TZID=Europe/Dublin:20270309T213000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-irish-set-dancing-lessons-20270309T1930-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/irish-set-dancing-lessons/?gde=
+ 2027-03-09\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
 DTSTART;TZID=Europe/Dublin:20270310T210000
 DTEND;TZID=Europe/Dublin:20270310T233000
@@ -1581,11 +1800,11 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
+SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270311T200000
 DTEND;TZID=Europe/Dublin:20270311T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270311T2000-thearchcobh
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270311T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-03-11\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
@@ -1603,6 +1822,36 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270313T100000
+DTEND;TZID=Europe/Dublin:20270313T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270313T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 3-13\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Irish Set Dancing Lessons
+DTSTART;TZID=Europe/Dublin:20270316T193000
+DTEND;TZID=Europe/Dublin:20270316T213000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-irish-set-dancing-lessons-20270316T1930-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/irish-set-dancing-lessons/?gde=
+ 2027-03-16\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 World Ship Society Meeting
+DTSTART;TZID=Europe/Dublin:20270316T193000
+DTEND;TZID=Europe/Dublin:20270316T213000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-world-ship-society-meeting-20270316T1930-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/world-ship-society-meeting/?gde
+ =2027-03-16\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Commodore Hotel
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
 DTSTART;TZID=Europe/Dublin:20270317T210000
 DTEND;TZID=Europe/Dublin:20270317T233000
@@ -1613,11 +1862,11 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
+SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270318T200000
 DTEND;TZID=Europe/Dublin:20270318T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270318T2000-thearchcobh
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270318T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-03-18\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
@@ -1635,6 +1884,26 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270320T100000
+DTEND;TZID=Europe/Dublin:20270320T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270320T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 3-20\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Irish Set Dancing Lessons
+DTSTART;TZID=Europe/Dublin:20270323T193000
+DTEND;TZID=Europe/Dublin:20270323T213000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-irish-set-dancing-lessons-20270323T1930-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/irish-set-dancing-lessons/?gde=
+ 2027-03-23\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
 DTSTART;TZID=Europe/Dublin:20270324T210000
 DTEND;TZID=Europe/Dublin:20270324T233000
@@ -1645,11 +1914,11 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
+SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270325T200000
 DTEND;TZID=Europe/Dublin:20270325T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270325T2000-thearchcobh
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270325T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-03-25\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
@@ -1667,31 +1936,51 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270327T100000
+DTEND;TZID=Europe/Dublin:20270327T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270327T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 3-27\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Irish Set Dancing Lessons
+DTSTART;TZID=Europe/Dublin:20270330T193000
+DTEND;TZID=Europe/Dublin:20270330T213000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-irish-set-dancing-lessons-20270330T1930-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/irish-set-dancing-lessons/?gde=
+ 2027-03-30\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20270331T220000
-DTEND;TZID=Europe/Dublin:20270401T003000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20270331T2200-thearchcobh
+DTSTART;TZID=Europe/Dublin:20270331T210000
+DTEND;TZID=Europe/Dublin:20270331T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20270331T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  27-03-31\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20270401T210000
-DTEND;TZID=Europe/Dublin:20270402T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270401T2100-thearchcobh
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20270401T200000
+DTEND;TZID=Europe/Dublin:20270401T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270401T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-04-01\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20270401T220000
-DTEND;TZID=Europe/Dublin:20270402T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270401T2200
+DTSTART;TZID=Europe/Dublin:20270401T210000
+DTEND;TZID=Europe/Dublin:20270401T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270401T2100
  -thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
  high-chaperal/?gde=2027-04-01\n\nCreated by The Arch\, Cobh\nData from InC
@@ -1699,31 +1988,61 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270403T100000
+DTEND;TZID=Europe/Dublin:20270403T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270403T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 4-03\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Sonia O’Sullivan Cobh 10
+DTSTART;TZID=Europe/Dublin:20270404T103000
+DTEND;TZID=Europe/Dublin:20270404T123000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-sonia-o-sullivan-cobh-10-20270404T1030-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/sonia-osullivan-cobh-10/?gde=20
+ 27-04-04\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Casement Square
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Irish Set Dancing Lessons
+DTSTART;TZID=Europe/Dublin:20270406T193000
+DTEND;TZID=Europe/Dublin:20270406T213000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-irish-set-dancing-lessons-20270406T1930-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/irish-set-dancing-lessons/?gde=
+ 2027-04-06\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20270407T220000
-DTEND;TZID=Europe/Dublin:20270408T003000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20270407T2200-thearchcobh
+DTSTART;TZID=Europe/Dublin:20270407T210000
+DTEND;TZID=Europe/Dublin:20270407T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20270407T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  27-04-07\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20270408T210000
-DTEND;TZID=Europe/Dublin:20270409T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270408T2100-thearchcobh
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20270408T200000
+DTEND;TZID=Europe/Dublin:20270408T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270408T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-04-08\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20270408T220000
-DTEND;TZID=Europe/Dublin:20270409T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270408T2200
+DTSTART;TZID=Europe/Dublin:20270408T210000
+DTEND;TZID=Europe/Dublin:20270408T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270408T2100
  -thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
  high-chaperal/?gde=2027-04-08\n\nCreated by The Arch\, Cobh\nData from InC
@@ -1731,31 +2050,51 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270410T100000
+DTEND;TZID=Europe/Dublin:20270410T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270410T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 4-10\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Irish Set Dancing Lessons
+DTSTART;TZID=Europe/Dublin:20270413T193000
+DTEND;TZID=Europe/Dublin:20270413T213000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-irish-set-dancing-lessons-20270413T1930-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/irish-set-dancing-lessons/?gde=
+ 2027-04-13\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20270414T220000
-DTEND;TZID=Europe/Dublin:20270415T003000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20270414T2200-thearchcobh
+DTSTART;TZID=Europe/Dublin:20270414T210000
+DTEND;TZID=Europe/Dublin:20270414T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20270414T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  27-04-14\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20270415T210000
-DTEND;TZID=Europe/Dublin:20270416T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270415T2100-thearchcobh
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20270415T200000
+DTEND;TZID=Europe/Dublin:20270415T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270415T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-04-15\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20270415T220000
-DTEND;TZID=Europe/Dublin:20270416T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270415T2200
+DTSTART;TZID=Europe/Dublin:20270415T210000
+DTEND;TZID=Europe/Dublin:20270415T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270415T2100
  -thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
  high-chaperal/?gde=2027-04-15\n\nCreated by The Arch\, Cobh\nData from InC
@@ -1763,31 +2102,61 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270417T100000
+DTEND;TZID=Europe/Dublin:20270417T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270417T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 4-17\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Irish Set Dancing Lessons
+DTSTART;TZID=Europe/Dublin:20270420T193000
+DTEND;TZID=Europe/Dublin:20270420T213000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-irish-set-dancing-lessons-20270420T1930-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/irish-set-dancing-lessons/?gde=
+ 2027-04-20\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 World Ship Society Meeting
+DTSTART;TZID=Europe/Dublin:20270420T193000
+DTEND;TZID=Europe/Dublin:20270420T213000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-world-ship-society-meeting-20270420T1930-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/world-ship-society-meeting/?gde
+ =2027-04-20\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Commodore Hotel
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20270421T220000
-DTEND;TZID=Europe/Dublin:20270422T003000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20270421T2200-thearchcobh
+DTSTART;TZID=Europe/Dublin:20270421T210000
+DTEND;TZID=Europe/Dublin:20270421T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20270421T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  27-04-21\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20270422T210000
-DTEND;TZID=Europe/Dublin:20270423T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270422T2100-thearchcobh
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20270422T200000
+DTEND;TZID=Europe/Dublin:20270422T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270422T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-04-22\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20270422T220000
-DTEND;TZID=Europe/Dublin:20270423T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270422T2200
+DTSTART;TZID=Europe/Dublin:20270422T210000
+DTEND;TZID=Europe/Dublin:20270422T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270422T2100
  -thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
  high-chaperal/?gde=2027-04-22\n\nCreated by The Arch\, Cobh\nData from InC
@@ -1795,31 +2164,51 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270424T100000
+DTEND;TZID=Europe/Dublin:20270424T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270424T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 4-24\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Irish Set Dancing Lessons
+DTSTART;TZID=Europe/Dublin:20270427T193000
+DTEND;TZID=Europe/Dublin:20270427T213000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-irish-set-dancing-lessons-20270427T1930-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/irish-set-dancing-lessons/?gde=
+ 2027-04-27\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20270428T220000
-DTEND;TZID=Europe/Dublin:20270429T003000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20270428T2200-thearchcobh
+DTSTART;TZID=Europe/Dublin:20270428T210000
+DTEND;TZID=Europe/Dublin:20270428T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20270428T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  27-04-28\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20270429T210000
-DTEND;TZID=Europe/Dublin:20270430T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270429T2100-thearchcobh
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20270429T200000
+DTEND;TZID=Europe/Dublin:20270429T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270429T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-04-29\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20270429T220000
-DTEND;TZID=Europe/Dublin:20270430T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270429T2200
+DTSTART;TZID=Europe/Dublin:20270429T210000
+DTEND;TZID=Europe/Dublin:20270429T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270429T2100
  -thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
  high-chaperal/?gde=2027-04-29\n\nCreated by The Arch\, Cobh\nData from InC
@@ -1827,31 +2216,51 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270501T100000
+DTEND;TZID=Europe/Dublin:20270501T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270501T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 5-01\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Irish Set Dancing Lessons
+DTSTART;TZID=Europe/Dublin:20270504T193000
+DTEND;TZID=Europe/Dublin:20270504T213000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-irish-set-dancing-lessons-20270504T1930-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/irish-set-dancing-lessons/?gde=
+ 2027-05-04\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20270505T220000
-DTEND;TZID=Europe/Dublin:20270506T003000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20270505T2200-thearchcobh
+DTSTART;TZID=Europe/Dublin:20270505T210000
+DTEND;TZID=Europe/Dublin:20270505T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20270505T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  27-05-05\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20270506T210000
-DTEND;TZID=Europe/Dublin:20270507T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270506T2100-thearchcobh
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20270506T200000
+DTEND;TZID=Europe/Dublin:20270506T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270506T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-05-06\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20270506T220000
-DTEND;TZID=Europe/Dublin:20270507T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270506T2200
+DTSTART;TZID=Europe/Dublin:20270506T210000
+DTEND;TZID=Europe/Dublin:20270506T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270506T2100
  -thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
  high-chaperal/?gde=2027-05-06\n\nCreated by The Arch\, Cobh\nData from InC
@@ -1859,31 +2268,51 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270508T100000
+DTEND;TZID=Europe/Dublin:20270508T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270508T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 5-08\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Irish Set Dancing Lessons
+DTSTART;TZID=Europe/Dublin:20270511T193000
+DTEND;TZID=Europe/Dublin:20270511T213000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-irish-set-dancing-lessons-20270511T1930-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/irish-set-dancing-lessons/?gde=
+ 2027-05-11\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20270512T220000
-DTEND;TZID=Europe/Dublin:20270513T003000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20270512T2200-thearchcobh
+DTSTART;TZID=Europe/Dublin:20270512T210000
+DTEND;TZID=Europe/Dublin:20270512T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20270512T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  27-05-12\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20270513T210000
-DTEND;TZID=Europe/Dublin:20270514T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270513T2100-thearchcobh
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20270513T200000
+DTEND;TZID=Europe/Dublin:20270513T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270513T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-05-13\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20270513T220000
-DTEND;TZID=Europe/Dublin:20270514T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270513T2200
+DTSTART;TZID=Europe/Dublin:20270513T210000
+DTEND;TZID=Europe/Dublin:20270513T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270513T2100
  -thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
  high-chaperal/?gde=2027-05-13\n\nCreated by The Arch\, Cobh\nData from InC
@@ -1891,31 +2320,61 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270515T100000
+DTEND;TZID=Europe/Dublin:20270515T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270515T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 5-15\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Irish Set Dancing Lessons
+DTSTART;TZID=Europe/Dublin:20270518T193000
+DTEND;TZID=Europe/Dublin:20270518T213000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-irish-set-dancing-lessons-20270518T1930-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/irish-set-dancing-lessons/?gde=
+ 2027-05-18\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 World Ship Society Meeting
+DTSTART;TZID=Europe/Dublin:20270518T193000
+DTEND;TZID=Europe/Dublin:20270518T213000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-world-ship-society-meeting-20270518T1930-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/world-ship-society-meeting/?gde
+ =2027-05-18\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Commodore Hotel
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20270519T220000
-DTEND;TZID=Europe/Dublin:20270520T003000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20270519T2200-thearchcobh
+DTSTART;TZID=Europe/Dublin:20270519T210000
+DTEND;TZID=Europe/Dublin:20270519T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20270519T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  27-05-19\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20270520T210000
-DTEND;TZID=Europe/Dublin:20270521T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270520T2100-thearchcobh
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20270520T200000
+DTEND;TZID=Europe/Dublin:20270520T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270520T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-05-20\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20270520T220000
-DTEND;TZID=Europe/Dublin:20270521T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270520T2200
+DTSTART;TZID=Europe/Dublin:20270520T210000
+DTEND;TZID=Europe/Dublin:20270520T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270520T2100
  -thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
  high-chaperal/?gde=2027-05-20\n\nCreated by The Arch\, Cobh\nData from InC
@@ -1923,31 +2382,51 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270522T100000
+DTEND;TZID=Europe/Dublin:20270522T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270522T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 5-22\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎫 Irish Set Dancing Lessons
+DTSTART;TZID=Europe/Dublin:20270525T193000
+DTEND;TZID=Europe/Dublin:20270525T213000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-irish-set-dancing-lessons-20270525T1930-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/irish-set-dancing-lessons/?gde=
+ 2027-05-25\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20270526T220000
-DTEND;TZID=Europe/Dublin:20270527T003000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20270526T2200-thearchcobh
+DTSTART;TZID=Europe/Dublin:20270526T210000
+DTEND;TZID=Europe/Dublin:20270526T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20270526T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  27-05-26\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20270527T210000
-DTEND;TZID=Europe/Dublin:20270528T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270527T2100-thearchcobh
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20270527T200000
+DTEND;TZID=Europe/Dublin:20270527T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270527T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-05-27\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20270527T220000
-DTEND;TZID=Europe/Dublin:20270528T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270527T2200
+DTSTART;TZID=Europe/Dublin:20270527T210000
+DTEND;TZID=Europe/Dublin:20270527T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270527T2100
  -thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
  high-chaperal/?gde=2027-05-27\n\nCreated by The Arch\, Cobh\nData from InC
@@ -1955,31 +2434,41 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270529T100000
+DTEND;TZID=Europe/Dublin:20270529T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270529T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 5-29\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20270602T220000
-DTEND;TZID=Europe/Dublin:20270603T003000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20270602T2200-thearchcobh
+DTSTART;TZID=Europe/Dublin:20270602T210000
+DTEND;TZID=Europe/Dublin:20270602T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20270602T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  27-06-02\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20270603T210000
-DTEND;TZID=Europe/Dublin:20270604T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270603T2100-thearchcobh
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20270603T200000
+DTEND;TZID=Europe/Dublin:20270603T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270603T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-06-03\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20270603T220000
-DTEND;TZID=Europe/Dublin:20270604T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270603T2200
+DTSTART;TZID=Europe/Dublin:20270603T210000
+DTEND;TZID=Europe/Dublin:20270603T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270603T2100
  -thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
  high-chaperal/?gde=2027-06-03\n\nCreated by The Arch\, Cobh\nData from InC
@@ -1987,31 +2476,41 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270605T100000
+DTEND;TZID=Europe/Dublin:20270605T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270605T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 6-05\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20270609T220000
-DTEND;TZID=Europe/Dublin:20270610T003000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20270609T2200-thearchcobh
+DTSTART;TZID=Europe/Dublin:20270609T210000
+DTEND;TZID=Europe/Dublin:20270609T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20270609T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  27-06-09\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20270610T210000
-DTEND;TZID=Europe/Dublin:20270611T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270610T2100-thearchcobh
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20270610T200000
+DTEND;TZID=Europe/Dublin:20270610T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270610T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-06-10\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20270610T220000
-DTEND;TZID=Europe/Dublin:20270611T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270610T2200
+DTSTART;TZID=Europe/Dublin:20270610T210000
+DTEND;TZID=Europe/Dublin:20270610T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270610T2100
  -thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
  high-chaperal/?gde=2027-06-10\n\nCreated by The Arch\, Cobh\nData from InC
@@ -2019,31 +2518,41 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270612T100000
+DTEND;TZID=Europe/Dublin:20270612T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270612T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 6-12\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20270616T220000
-DTEND;TZID=Europe/Dublin:20270617T003000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20270616T2200-thearchcobh
+DTSTART;TZID=Europe/Dublin:20270616T210000
+DTEND;TZID=Europe/Dublin:20270616T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20270616T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  27-06-16\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20270617T210000
-DTEND;TZID=Europe/Dublin:20270618T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270617T2100-thearchcobh
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20270617T200000
+DTEND;TZID=Europe/Dublin:20270617T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270617T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-06-17\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20270617T220000
-DTEND;TZID=Europe/Dublin:20270618T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270617T2200
+DTSTART;TZID=Europe/Dublin:20270617T210000
+DTEND;TZID=Europe/Dublin:20270617T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270617T2100
  -thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
  high-chaperal/?gde=2027-06-17\n\nCreated by The Arch\, Cobh\nData from InC
@@ -2051,31 +2560,41 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270619T100000
+DTEND;TZID=Europe/Dublin:20270619T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270619T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 6-19\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20270623T220000
-DTEND;TZID=Europe/Dublin:20270624T003000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20270623T2200-thearchcobh
+DTSTART;TZID=Europe/Dublin:20270623T210000
+DTEND;TZID=Europe/Dublin:20270623T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20270623T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  27-06-23\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20270624T210000
-DTEND;TZID=Europe/Dublin:20270625T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270624T2100-thearchcobh
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20270624T200000
+DTEND;TZID=Europe/Dublin:20270624T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270624T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-06-24\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20270624T220000
-DTEND;TZID=Europe/Dublin:20270625T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270624T2200
+DTSTART;TZID=Europe/Dublin:20270624T210000
+DTEND;TZID=Europe/Dublin:20270624T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270624T2100
  -thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
  high-chaperal/?gde=2027-06-24\n\nCreated by The Arch\, Cobh\nData from InC
@@ -2083,31 +2602,41 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270626T100000
+DTEND;TZID=Europe/Dublin:20270626T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270626T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 6-26\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20270630T220000
-DTEND;TZID=Europe/Dublin:20270701T003000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20270630T2200-thearchcobh
+DTSTART;TZID=Europe/Dublin:20270630T210000
+DTEND;TZID=Europe/Dublin:20270630T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20270630T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  27-06-30\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20270701T210000
-DTEND;TZID=Europe/Dublin:20270702T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270701T2100-thearchcobh
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20270701T200000
+DTEND;TZID=Europe/Dublin:20270701T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270701T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-07-01\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20270701T220000
-DTEND;TZID=Europe/Dublin:20270702T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270701T2200
+DTSTART;TZID=Europe/Dublin:20270701T210000
+DTEND;TZID=Europe/Dublin:20270701T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270701T2100
  -thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
  high-chaperal/?gde=2027-07-01\n\nCreated by The Arch\, Cobh\nData from InC
@@ -2115,31 +2644,41 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270703T100000
+DTEND;TZID=Europe/Dublin:20270703T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270703T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 7-03\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20270707T220000
-DTEND;TZID=Europe/Dublin:20270708T003000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20270707T2200-thearchcobh
+DTSTART;TZID=Europe/Dublin:20270707T210000
+DTEND;TZID=Europe/Dublin:20270707T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20270707T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  27-07-07\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20270708T210000
-DTEND;TZID=Europe/Dublin:20270709T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270708T2100-thearchcobh
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20270708T200000
+DTEND;TZID=Europe/Dublin:20270708T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270708T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-07-08\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20270708T220000
-DTEND;TZID=Europe/Dublin:20270709T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270708T2200
+DTSTART;TZID=Europe/Dublin:20270708T210000
+DTEND;TZID=Europe/Dublin:20270708T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270708T2100
  -thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
  high-chaperal/?gde=2027-07-08\n\nCreated by The Arch\, Cobh\nData from InC
@@ -2147,31 +2686,41 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270710T100000
+DTEND;TZID=Europe/Dublin:20270710T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270710T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 7-10\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20270714T220000
-DTEND;TZID=Europe/Dublin:20270715T003000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20270714T2200-thearchcobh
+DTSTART;TZID=Europe/Dublin:20270714T210000
+DTEND;TZID=Europe/Dublin:20270714T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20270714T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  27-07-14\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20270715T210000
-DTEND;TZID=Europe/Dublin:20270716T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270715T2100-thearchcobh
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20270715T200000
+DTEND;TZID=Europe/Dublin:20270715T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270715T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-07-15\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20270715T220000
-DTEND;TZID=Europe/Dublin:20270716T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270715T2200
+DTSTART;TZID=Europe/Dublin:20270715T210000
+DTEND;TZID=Europe/Dublin:20270715T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270715T2100
  -thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
  high-chaperal/?gde=2027-07-15\n\nCreated by The Arch\, Cobh\nData from InC
@@ -2179,31 +2728,41 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270717T100000
+DTEND;TZID=Europe/Dublin:20270717T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270717T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 7-17\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20270721T220000
-DTEND;TZID=Europe/Dublin:20270722T003000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20270721T2200-thearchcobh
+DTSTART;TZID=Europe/Dublin:20270721T210000
+DTEND;TZID=Europe/Dublin:20270721T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20270721T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  27-07-21\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20270722T210000
-DTEND;TZID=Europe/Dublin:20270723T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270722T2100-thearchcobh
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20270722T200000
+DTEND;TZID=Europe/Dublin:20270722T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270722T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-07-22\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20270722T220000
-DTEND;TZID=Europe/Dublin:20270723T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270722T2200
+DTSTART;TZID=Europe/Dublin:20270722T210000
+DTEND;TZID=Europe/Dublin:20270722T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270722T2100
  -thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
  high-chaperal/?gde=2027-07-22\n\nCreated by The Arch\, Cobh\nData from InC
@@ -2211,31 +2770,41 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270724T100000
+DTEND;TZID=Europe/Dublin:20270724T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270724T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 7-24\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20270728T220000
-DTEND;TZID=Europe/Dublin:20270729T003000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20270728T2200-thearchcobh
+DTSTART;TZID=Europe/Dublin:20270728T210000
+DTEND;TZID=Europe/Dublin:20270728T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20270728T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  27-07-28\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20270729T210000
-DTEND;TZID=Europe/Dublin:20270730T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270729T2100-thearchcobh
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20270729T200000
+DTEND;TZID=Europe/Dublin:20270729T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270729T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-07-29\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20270729T220000
-DTEND;TZID=Europe/Dublin:20270730T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270729T2200
+DTSTART;TZID=Europe/Dublin:20270729T210000
+DTEND;TZID=Europe/Dublin:20270729T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270729T2100
  -thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
  high-chaperal/?gde=2027-07-29\n\nCreated by The Arch\, Cobh\nData from InC
@@ -2243,31 +2812,41 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270731T100000
+DTEND;TZID=Europe/Dublin:20270731T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270731T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 7-31\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20270804T220000
-DTEND;TZID=Europe/Dublin:20270805T003000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20270804T2200-thearchcobh
+DTSTART;TZID=Europe/Dublin:20270804T210000
+DTEND;TZID=Europe/Dublin:20270804T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20270804T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  27-08-04\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20270805T210000
-DTEND;TZID=Europe/Dublin:20270806T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270805T2100-thearchcobh
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20270805T200000
+DTEND;TZID=Europe/Dublin:20270805T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270805T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-08-05\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20270805T220000
-DTEND;TZID=Europe/Dublin:20270806T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270805T2200
+DTSTART;TZID=Europe/Dublin:20270805T210000
+DTEND;TZID=Europe/Dublin:20270805T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270805T2100
  -thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
  high-chaperal/?gde=2027-08-05\n\nCreated by The Arch\, Cobh\nData from InC
@@ -2275,31 +2854,41 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270807T100000
+DTEND;TZID=Europe/Dublin:20270807T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270807T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 8-07\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20270811T220000
-DTEND;TZID=Europe/Dublin:20270812T003000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20270811T2200-thearchcobh
+DTSTART;TZID=Europe/Dublin:20270811T210000
+DTEND;TZID=Europe/Dublin:20270811T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20270811T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  27-08-11\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20270812T210000
-DTEND;TZID=Europe/Dublin:20270813T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270812T2100-thearchcobh
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20270812T200000
+DTEND;TZID=Europe/Dublin:20270812T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270812T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-08-12\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20270812T220000
-DTEND;TZID=Europe/Dublin:20270813T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270812T2200
+DTSTART;TZID=Europe/Dublin:20270812T210000
+DTEND;TZID=Europe/Dublin:20270812T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270812T2100
  -thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
  high-chaperal/?gde=2027-08-12\n\nCreated by The Arch\, Cobh\nData from InC
@@ -2307,31 +2896,41 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270814T100000
+DTEND;TZID=Europe/Dublin:20270814T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270814T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 8-14\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20270818T220000
-DTEND;TZID=Europe/Dublin:20270819T003000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20270818T2200-thearchcobh
+DTSTART;TZID=Europe/Dublin:20270818T210000
+DTEND;TZID=Europe/Dublin:20270818T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20270818T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  27-08-18\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20270819T210000
-DTEND;TZID=Europe/Dublin:20270820T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270819T2100-thearchcobh
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20270819T200000
+DTEND;TZID=Europe/Dublin:20270819T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270819T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-08-19\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20270819T220000
-DTEND;TZID=Europe/Dublin:20270820T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270819T2200
+DTSTART;TZID=Europe/Dublin:20270819T210000
+DTEND;TZID=Europe/Dublin:20270819T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270819T2100
  -thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
  high-chaperal/?gde=2027-08-19\n\nCreated by The Arch\, Cobh\nData from InC
@@ -2339,23 +2938,643 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270821T100000
+DTEND;TZID=Europe/Dublin:20270821T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270821T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 8-21\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20270825T220000
-DTEND;TZID=Europe/Dublin:20270826T003000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20270825T2200-thearchcobh
+DTSTART;TZID=Europe/Dublin:20270825T210000
+DTEND;TZID=Europe/Dublin:20270825T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20270825T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  27-08-25\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Mad for Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20270826T210000
-DTEND;TZID=Europe/Dublin:20270827T003000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-mad-for-trad-at-kellys-20270826T2100-thearchcobh
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20270826T200000
+DTEND;TZID=Europe/Dublin:20270826T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270826T2000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
  7-08-26\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music at The High Chaperal
+DTSTART;TZID=Europe/Dublin:20270826T210000
+DTEND;TZID=Europe/Dublin:20270826T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270826T2100
+ -thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
+ high-chaperal/?gde=2027-08-26\n\nCreated by The Arch\, Cobh\nData from InC
+ obh.com
+LOCATION:The High Chaperal Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270828T100000
+DTEND;TZID=Europe/Dublin:20270828T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270828T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 8-28\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music
+DTSTART;TZID=Europe/Dublin:20270901T210000
+DTEND;TZID=Europe/Dublin:20270901T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20270901T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
+ 27-09-01\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20270902T200000
+DTEND;TZID=Europe/Dublin:20270902T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270902T2000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
+ 7-09-02\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Kellys Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music at The High Chaperal
+DTSTART;TZID=Europe/Dublin:20270902T210000
+DTEND;TZID=Europe/Dublin:20270902T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270902T2100
+ -thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
+ high-chaperal/?gde=2027-09-02\n\nCreated by The Arch\, Cobh\nData from InC
+ obh.com
+LOCATION:The High Chaperal Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270904T100000
+DTEND;TZID=Europe/Dublin:20270904T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270904T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 9-04\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music
+DTSTART;TZID=Europe/Dublin:20270908T210000
+DTEND;TZID=Europe/Dublin:20270908T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20270908T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
+ 27-09-08\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20270909T200000
+DTEND;TZID=Europe/Dublin:20270909T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270909T2000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
+ 7-09-09\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Kellys Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music at The High Chaperal
+DTSTART;TZID=Europe/Dublin:20270909T210000
+DTEND;TZID=Europe/Dublin:20270909T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270909T2100
+ -thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
+ high-chaperal/?gde=2027-09-09\n\nCreated by The Arch\, Cobh\nData from InC
+ obh.com
+LOCATION:The High Chaperal Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270911T100000
+DTEND;TZID=Europe/Dublin:20270911T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270911T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 9-11\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music
+DTSTART;TZID=Europe/Dublin:20270915T210000
+DTEND;TZID=Europe/Dublin:20270915T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20270915T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
+ 27-09-15\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20270916T200000
+DTEND;TZID=Europe/Dublin:20270916T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270916T2000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
+ 7-09-16\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Kellys Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music at The High Chaperal
+DTSTART;TZID=Europe/Dublin:20270916T210000
+DTEND;TZID=Europe/Dublin:20270916T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270916T2100
+ -thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
+ high-chaperal/?gde=2027-09-16\n\nCreated by The Arch\, Cobh\nData from InC
+ obh.com
+LOCATION:The High Chaperal Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270918T100000
+DTEND;TZID=Europe/Dublin:20270918T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270918T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 9-18\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music
+DTSTART;TZID=Europe/Dublin:20270922T210000
+DTEND;TZID=Europe/Dublin:20270922T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20270922T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
+ 27-09-22\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20270923T200000
+DTEND;TZID=Europe/Dublin:20270923T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270923T2000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
+ 7-09-23\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Kellys Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music at The High Chaperal
+DTSTART;TZID=Europe/Dublin:20270923T210000
+DTEND;TZID=Europe/Dublin:20270923T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270923T2100
+ -thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
+ high-chaperal/?gde=2027-09-23\n\nCreated by The Arch\, Cobh\nData from InC
+ obh.com
+LOCATION:The High Chaperal Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270925T100000
+DTEND;TZID=Europe/Dublin:20270925T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20270925T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
+ 9-25\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music
+DTSTART;TZID=Europe/Dublin:20270929T210000
+DTEND;TZID=Europe/Dublin:20270929T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20270929T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
+ 27-09-29\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20270930T200000
+DTEND;TZID=Europe/Dublin:20270930T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20270930T2000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
+ 7-09-30\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Kellys Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music at The High Chaperal
+DTSTART;TZID=Europe/Dublin:20270930T210000
+DTEND;TZID=Europe/Dublin:20270930T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20270930T2100
+ -thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
+ high-chaperal/?gde=2027-09-30\n\nCreated by The Arch\, Cobh\nData from InC
+ obh.com
+LOCATION:The High Chaperal Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20271002T100000
+DTEND;TZID=Europe/Dublin:20271002T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20271002T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-1
+ 0-02\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music
+DTSTART;TZID=Europe/Dublin:20271006T210000
+DTEND;TZID=Europe/Dublin:20271006T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20271006T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
+ 27-10-06\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20271007T200000
+DTEND;TZID=Europe/Dublin:20271007T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20271007T2000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
+ 7-10-07\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Kellys Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music at The High Chaperal
+DTSTART;TZID=Europe/Dublin:20271007T210000
+DTEND;TZID=Europe/Dublin:20271007T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20271007T2100
+ -thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
+ high-chaperal/?gde=2027-10-07\n\nCreated by The Arch\, Cobh\nData from InC
+ obh.com
+LOCATION:The High Chaperal Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20271009T100000
+DTEND;TZID=Europe/Dublin:20271009T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20271009T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-1
+ 0-09\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music
+DTSTART;TZID=Europe/Dublin:20271013T210000
+DTEND;TZID=Europe/Dublin:20271013T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20271013T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
+ 27-10-13\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20271014T200000
+DTEND;TZID=Europe/Dublin:20271014T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20271014T2000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
+ 7-10-14\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Kellys Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music at The High Chaperal
+DTSTART;TZID=Europe/Dublin:20271014T210000
+DTEND;TZID=Europe/Dublin:20271014T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20271014T2100
+ -thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
+ high-chaperal/?gde=2027-10-14\n\nCreated by The Arch\, Cobh\nData from InC
+ obh.com
+LOCATION:The High Chaperal Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20271016T100000
+DTEND;TZID=Europe/Dublin:20271016T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20271016T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-1
+ 0-16\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music
+DTSTART;TZID=Europe/Dublin:20271020T210000
+DTEND;TZID=Europe/Dublin:20271020T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20271020T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
+ 27-10-20\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20271021T200000
+DTEND;TZID=Europe/Dublin:20271021T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20271021T2000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
+ 7-10-21\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Kellys Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music at The High Chaperal
+DTSTART;TZID=Europe/Dublin:20271021T210000
+DTEND;TZID=Europe/Dublin:20271021T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20271021T2100
+ -thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
+ high-chaperal/?gde=2027-10-21\n\nCreated by The Arch\, Cobh\nData from InC
+ obh.com
+LOCATION:The High Chaperal Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20271023T100000
+DTEND;TZID=Europe/Dublin:20271023T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20271023T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-1
+ 0-23\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music
+DTSTART;TZID=Europe/Dublin:20271027T210000
+DTEND;TZID=Europe/Dublin:20271027T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20271027T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
+ 27-10-27\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20271028T200000
+DTEND;TZID=Europe/Dublin:20271028T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-trad-at-kellys-20271028T2000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
+ 7-10-28\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Kellys Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music at The High Chaperal
+DTSTART;TZID=Europe/Dublin:20271028T210000
+DTEND;TZID=Europe/Dublin:20271028T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20271028T2100
+ -thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
+ high-chaperal/?gde=2027-10-28\n\nCreated by The Arch\, Cobh\nData from InC
+ obh.com
+LOCATION:The High Chaperal Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20271030T100000
+DTEND;TZID=Europe/Dublin:20271030T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20271030T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-1
+ 0-30\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music
+DTSTART;TZID=Europe/Dublin:20271103T210000
+DTEND;TZID=Europe/Dublin:20271103T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20271103T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
+ 27-11-03\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20271106T100000
+DTEND;TZID=Europe/Dublin:20271106T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20271106T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-1
+ 1-06\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music
+DTSTART;TZID=Europe/Dublin:20271110T210000
+DTEND;TZID=Europe/Dublin:20271110T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20271110T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
+ 27-11-10\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20271113T100000
+DTEND;TZID=Europe/Dublin:20271113T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20271113T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-1
+ 1-13\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music
+DTSTART;TZID=Europe/Dublin:20271117T210000
+DTEND;TZID=Europe/Dublin:20271117T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20271117T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
+ 27-11-17\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20271120T100000
+DTEND;TZID=Europe/Dublin:20271120T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20271120T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-1
+ 1-20\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music
+DTSTART;TZID=Europe/Dublin:20271124T210000
+DTEND;TZID=Europe/Dublin:20271124T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20271124T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
+ 27-11-24\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20271127T100000
+DTEND;TZID=Europe/Dublin:20271127T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20271127T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-1
+ 1-27\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music
+DTSTART;TZID=Europe/Dublin:20271201T210000
+DTEND;TZID=Europe/Dublin:20271201T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20271201T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
+ 27-12-01\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20271204T100000
+DTEND;TZID=Europe/Dublin:20271204T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20271204T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-1
+ 2-04\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music
+DTSTART;TZID=Europe/Dublin:20271208T210000
+DTEND;TZID=Europe/Dublin:20271208T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20271208T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
+ 27-12-08\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20271211T100000
+DTEND;TZID=Europe/Dublin:20271211T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20271211T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-1
+ 2-11\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music
+DTSTART;TZID=Europe/Dublin:20271215T210000
+DTEND;TZID=Europe/Dublin:20271215T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20271215T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
+ 27-12-15\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20271218T100000
+DTEND;TZID=Europe/Dublin:20271218T140000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-cobh-farmers-market-20271218T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-1
+ 2-18\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music
+DTSTART;TZID=Europe/Dublin:20271222T210000
+DTEND;TZID=Europe/Dublin:20271222T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20271222T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
+ 27-12-22\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music
+DTSTART;TZID=Europe/Dublin:20271229T210000
+DTEND;TZID=Europe/Dublin:20271229T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20271229T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
+ 27-12-29\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music
+DTSTART;TZID=Europe/Dublin:20280105T210000
+DTEND;TZID=Europe/Dublin:20280105T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20280105T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
+ 28-01-05\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music
+DTSTART;TZID=Europe/Dublin:20280112T210000
+DTEND;TZID=Europe/Dublin:20280112T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20280112T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
+ 28-01-12\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music
+DTSTART;TZID=Europe/Dublin:20280119T210000
+DTEND;TZID=Europe/Dublin:20280119T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20280119T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
+ 28-01-19\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music
+DTSTART;TZID=Europe/Dublin:20280126T210000
+DTEND;TZID=Europe/Dublin:20280126T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20280126T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
+ 28-01-26\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music
+DTSTART;TZID=Europe/Dublin:20280202T210000
+DTEND;TZID=Europe/Dublin:20280202T233000
+DTSTAMP:20261217T002752Z
+UID:cobh-events-traditional-irish-music-20280202T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
+ 28-02-02\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Roaring Donkey
 END:VEVENT
 END:VCALENDAR

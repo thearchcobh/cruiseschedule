@@ -12,6 +12,7 @@ on:
       - apply_marinetraffic_links.py
       - marinetraffic_shipids.json
       - requirements.txt
+      - tests/**
       - .github/workflows/update.yml
   schedule:
     - cron: "17 */3 * * *" # every 3 hours (UTC)
@@ -43,17 +44,22 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
+      - name: Test calendar safeguards
+        run: python -m unittest discover -s tests
+
       - name: Generate and validate calendars
         run: |
           for attempt in 1 2 3; do
-            if python generate_hardened.py && python apply_marinetraffic_links.py; then
-              exit 0
-            fi
+            status=0
+            python generate_hardened.py || status=$?
+            case "$status" in
+              0) exit 0 ;;
+              2) echo "::warning::One calendar group failed; publishing only the independently validated group."; exit 0 ;;
+            esac
             if [ "$attempt" -eq 3 ]; then
               echo "Calendar generation failed after 3 attempts."
               exit 1
             fi
-            echo "Calendar generation attempt $attempt failed; retrying."
             sleep 15
           done
 
