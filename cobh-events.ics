@@ -149,6 +149,16 @@ DESCRIPTION:🔗 https://incobh.com/events/monticelli-3/?gde=2026-12-18\n\
 LOCATION:The Rob Roy
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20261219T100000
+DTEND;TZID=Europe/Dublin:20261219T140000
+DTSTAMP:20261217T194425Z
+UID:cobh-events-cobh-farmers-market-20261219T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2026-1
+ 2-19\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎫 Cobh Santa Express
 DTSTART;TZID=Europe/Dublin:20261219T100000
 DTEND;TZID=Europe/Dublin:20261219T180000
@@ -774,6 +784,16 @@ DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
 LOCATION:Sirius Arts Centre
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:👨‍🌾 Cobh Farmers Market
+DTSTART;TZID=Europe/Dublin:20270109T100000
+DTEND;TZID=Europe/Dublin:20270109T140000
+DTSTAMP:20261217T194425Z
+UID:cobh-events-cobh-farmers-market-20270109T1000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -01-09\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Promenade
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
 DTSTART;TZID=Europe/Dublin:20270109T110000
 DTEND;TZID=Europe/Dublin:20270109T170000
@@ -917,10 +937,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270116T100000
 DTEND;TZID=Europe/Dublin:20270116T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270116T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 1-16\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -01-16\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -1067,10 +1087,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270123T100000
 DTEND;TZID=Europe/Dublin:20270123T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270123T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 1-23\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -01-23\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -1217,10 +1237,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270130T100000
 DTEND;TZID=Europe/Dublin:20270130T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270130T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 1-30\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -01-30\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -1357,10 +1377,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270206T100000
 DTEND;TZID=Europe/Dublin:20270206T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270206T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 2-06\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -02-06\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -1497,10 +1517,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270213T100000
 DTEND;TZID=Europe/Dublin:20270213T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270213T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 2-13\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -02-13\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -1614,10 +1634,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270220T100000
 DTEND;TZID=Europe/Dublin:20270220T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270220T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 2-20\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -02-20\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -1710,10 +1730,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270227T100000
 DTEND;TZID=Europe/Dublin:20270227T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270227T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 2-27\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -02-27\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -1773,10 +1793,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270306T100000
 DTEND;TZID=Europe/Dublin:20270306T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270306T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 3-06\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -03-06\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -1825,10 +1845,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270313T100000
 DTEND;TZID=Europe/Dublin:20270313T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270313T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 3-13\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -03-13\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -1887,10 +1907,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270320T100000
 DTEND;TZID=Europe/Dublin:20270320T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270320T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 3-20\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -03-20\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -1939,10 +1959,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270327T100000
 DTEND;TZID=Europe/Dublin:20270327T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270327T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 3-27\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -03-27\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -1991,10 +2011,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270403T100000
 DTEND;TZID=Europe/Dublin:20270403T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270403T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 4-03\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -04-03\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -2053,10 +2073,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270410T100000
 DTEND;TZID=Europe/Dublin:20270410T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270410T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 4-10\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -04-10\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -2105,10 +2125,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270417T100000
 DTEND;TZID=Europe/Dublin:20270417T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270417T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 4-17\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -04-17\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -2167,10 +2187,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270424T100000
 DTEND;TZID=Europe/Dublin:20270424T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270424T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 4-24\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -04-24\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -2219,10 +2239,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270501T100000
 DTEND;TZID=Europe/Dublin:20270501T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270501T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 5-01\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -05-01\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -2271,10 +2291,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270508T100000
 DTEND;TZID=Europe/Dublin:20270508T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270508T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 5-08\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -05-08\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -2323,10 +2343,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270515T100000
 DTEND;TZID=Europe/Dublin:20270515T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270515T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 5-15\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -05-15\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -2385,10 +2405,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270522T100000
 DTEND;TZID=Europe/Dublin:20270522T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270522T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 5-22\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -05-22\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -2437,10 +2457,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270529T100000
 DTEND;TZID=Europe/Dublin:20270529T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270529T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 5-29\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -05-29\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -2479,10 +2499,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270605T100000
 DTEND;TZID=Europe/Dublin:20270605T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270605T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 6-05\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -06-05\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -2521,10 +2541,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270612T100000
 DTEND;TZID=Europe/Dublin:20270612T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270612T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 6-12\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -06-12\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -2563,10 +2583,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270619T100000
 DTEND;TZID=Europe/Dublin:20270619T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270619T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 6-19\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -06-19\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -2605,10 +2625,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270626T100000
 DTEND;TZID=Europe/Dublin:20270626T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270626T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 6-26\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -06-26\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -2647,10 +2667,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270703T100000
 DTEND;TZID=Europe/Dublin:20270703T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270703T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 7-03\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -07-03\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -2689,10 +2709,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270710T100000
 DTEND;TZID=Europe/Dublin:20270710T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270710T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 7-10\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -07-10\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -2731,10 +2751,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270717T100000
 DTEND;TZID=Europe/Dublin:20270717T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270717T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 7-17\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -07-17\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -2773,10 +2793,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270724T100000
 DTEND;TZID=Europe/Dublin:20270724T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270724T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 7-24\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -07-24\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -2815,10 +2835,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270731T100000
 DTEND;TZID=Europe/Dublin:20270731T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270731T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 7-31\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -07-31\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -2857,10 +2877,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270807T100000
 DTEND;TZID=Europe/Dublin:20270807T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270807T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 8-07\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -08-07\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -2899,10 +2919,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270814T100000
 DTEND;TZID=Europe/Dublin:20270814T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270814T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 8-14\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -08-14\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -2941,10 +2961,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270821T100000
 DTEND;TZID=Europe/Dublin:20270821T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270821T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 8-21\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -08-21\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -2983,10 +3003,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270828T100000
 DTEND;TZID=Europe/Dublin:20270828T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270828T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 8-28\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -08-28\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -3025,10 +3045,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270904T100000
 DTEND;TZID=Europe/Dublin:20270904T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270904T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 9-04\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -09-04\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -3067,10 +3087,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270911T100000
 DTEND;TZID=Europe/Dublin:20270911T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270911T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 9-11\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -09-11\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -3109,10 +3129,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270918T100000
 DTEND;TZID=Europe/Dublin:20270918T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270918T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 9-18\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -09-18\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -3151,10 +3171,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20270925T100000
 DTEND;TZID=Europe/Dublin:20270925T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20270925T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-0
- 9-25\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -09-25\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -3193,10 +3213,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20271002T100000
 DTEND;TZID=Europe/Dublin:20271002T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20271002T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-1
- 0-02\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -10-02\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -3235,10 +3255,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20271009T100000
 DTEND;TZID=Europe/Dublin:20271009T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20271009T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-1
- 0-09\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -10-09\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -3277,10 +3297,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20271016T100000
 DTEND;TZID=Europe/Dublin:20271016T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20271016T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-1
- 0-16\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -10-16\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -3319,10 +3339,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20271023T100000
 DTEND;TZID=Europe/Dublin:20271023T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20271023T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-1
- 0-23\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -10-23\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -3361,10 +3381,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20271030T100000
 DTEND;TZID=Europe/Dublin:20271030T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20271030T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-1
- 0-30\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -10-30\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -3381,10 +3401,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20271106T100000
 DTEND;TZID=Europe/Dublin:20271106T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20271106T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-1
- 1-06\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -11-06\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -3401,10 +3421,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20271113T100000
 DTEND;TZID=Europe/Dublin:20271113T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20271113T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-1
- 1-13\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -11-13\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -3421,10 +3441,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20271120T100000
 DTEND;TZID=Europe/Dublin:20271120T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20271120T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-1
- 1-20\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -11-20\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -3441,10 +3461,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20271127T100000
 DTEND;TZID=Europe/Dublin:20271127T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20271127T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-1
- 1-27\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -11-27\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -3461,10 +3481,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20271204T100000
 DTEND;TZID=Europe/Dublin:20271204T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20271204T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-1
- 2-04\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -12-04\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -3481,10 +3501,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20271211T100000
 DTEND;TZID=Europe/Dublin:20271211T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20271211T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-1
- 2-11\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -12-11\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
@@ -3501,10 +3521,10 @@ BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20271218T100000
 DTEND;TZID=Europe/Dublin:20271218T140000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261217T194425Z
 UID:cobh-events-cobh-farmers-market-20271218T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2027-1
- 2-18\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market-3/?gde=2027
+ -12-18\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Promenade
 END:VEVENT
 BEGIN:VEVENT
