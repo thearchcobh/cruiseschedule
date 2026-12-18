@@ -24,70 +24,6 @@ LOCATION:Coral Leisure
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎫 Cobh Santa Express
-DTSTART;TZID=Europe/Dublin:20261217T100000
-DTEND;TZID=Europe/Dublin:20261217T180000
-DTSTAMP:20261026T130638Z
-UID:cobh-events-cobh-santa-express-20261217T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-santa-express/?gde=2026-12
- -17\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cobh Heritage Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
-DTSTART;TZID=Europe/Dublin:20261217T110000
-DTEND;TZID=Europe/Dublin:20261217T170000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-gabrielle-de-la-puente-comer-harto-20261217T1100-thearchco
- bh
-DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
- rto/?gde=2026-12-17\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
-DTSTART;TZID=Europe/Dublin:20261217T110000
-DTEND;TZID=Europe/Dublin:20261217T170000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20261217T1100-thearchco
- bh
-DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
- way/?gde=2026-12-17\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Cobh Trad Learning Session
-DTSTART;TZID=Europe/Dublin:20261217T184500
-DTEND;TZID=Europe/Dublin:20261217T201500
-DTSTAMP:20261025T044521Z
-UID:cobh-events-cobh-trad-learning-session-20261217T1845-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-trad-learning-session/?gde
- =2026-12-17\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cobh Community Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20261217T200000
-DTEND;TZID=Europe/Dublin:20261217T233000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-trad-at-kellys-20261217T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 6-12-17\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Kellys Bar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20261217T210000
-DTEND;TZID=Europe/Dublin:20261217T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20261217T2100
- -thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
- high-chaperal/?gde=2026-12-17\n\nCreated by The Arch\, Cobh\nData from InC
- obh.com
-LOCATION:The High Chaperal Bar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Cobh Santa Express
 DTSTART;TZID=Europe/Dublin:20261218T100000
 DTEND;TZID=Europe/Dublin:20261218T180000
 DTSTAMP:20261026T130638Z
@@ -3595,6 +3531,16 @@ DTSTAMP:20261217T002752Z
 UID:cobh-events-traditional-irish-music-20280202T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  28-02-02\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music
+DTSTART;TZID=Europe/Dublin:20280209T210000
+DTEND;TZID=Europe/Dublin:20280209T233000
+DTSTAMP:20261218T093329Z
+UID:cobh-events-traditional-irish-music-20280209T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
+ 28-02-09\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
 END:VEVENT
 END:VCALENDAR
