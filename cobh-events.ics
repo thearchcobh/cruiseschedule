@@ -65,6 +65,16 @@ DESCRIPTION:🔗 https://incobh.com/events/christmas-storytimes/?gde=2026-
 LOCATION:Cobh Library
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎵 Kevin Moore
+DTSTART;TZID=Europe/Dublin:20261218T214500
+DTEND;TZID=Europe/Dublin:20261218T234500
+DTSTAMP:20261218T174228Z
+UID:cobh-events-kevin-moore-20261218T2145-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/kevin-moore-23/?gde=2026-12-18\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Connie Doolans
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Aidan O’Driscoll
 DTSTART;TZID=Europe/Dublin:20261218T220000
 DTEND;TZID=Europe/Dublin:20261219T000000
@@ -159,6 +169,16 @@ DESCRIPTION:🔗 https://incobh.com/events/spideog/?gde=2026-12-19\n\nCrea
 LOCATION:The Crow’s Nest
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎵 Ben Hurley
+DTSTART;TZID=Europe/Dublin:20261219T213000
+DTEND;TZID=Europe/Dublin:20261219T233000
+DTSTAMP:20261218T174228Z
+UID:cobh-events-ben-hurley-20261219T2130-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/ben-hurley-6/?gde=2026-12-19\n\
+ nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Connie Doolans
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎫 Cobh Santa Express
 DTSTART;TZID=Europe/Dublin:20261220T100000
 DTEND;TZID=Europe/Dublin:20261220T180000
@@ -189,6 +209,16 @@ UID:cobh-events-dermie-orourke-20261220T1730-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/dermie-orourke-6/?gde=2026-12-2
  0\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Shane Keane
+DTSTART;TZID=Europe/Dublin:20261220T180000
+DTEND;TZID=Europe/Dublin:20261220T200000
+DTSTAMP:20261218T174228Z
+UID:cobh-events-shane-keane-20261220T1800-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/shane-keane-14/?gde=2026-12-20\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Connie Doolans
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Leesiders
