@@ -33,28 +33,6 @@ DESCRIPTION:🔗 https://incobh.com/events/cobh-santa-express/?gde=2026-12
 LOCATION:Cobh Heritage Centre
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
-DTSTART;TZID=Europe/Dublin:20261219T110000
-DTEND;TZID=Europe/Dublin:20261219T170000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-gabrielle-de-la-puente-comer-harto-20261219T1100-thearchco
- bh
-DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
- rto/?gde=2026-12-19\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
-DTSTART;TZID=Europe/Dublin:20261219T110000
-DTEND;TZID=Europe/Dublin:20261219T170000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20261219T1100-thearchco
- bh
-DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
- way/?gde=2026-12-19\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎫 Cobh Christmas Book Fair
 DTSTART;TZID=Europe/Dublin:20261219T130000
 DTEND;TZID=Europe/Dublin:20261219T150000
@@ -199,28 +177,6 @@ DESCRIPTION:🔗 https://incobh.com/events/shane-keane-13/?gde=2026-12-22\
 LOCATION:The Rob Roy
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
-DTSTART;TZID=Europe/Dublin:20261223T110000
-DTEND;TZID=Europe/Dublin:20261223T170000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-gabrielle-de-la-puente-comer-harto-20261223T1100-thearchco
- bh
-DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
- rto/?gde=2026-12-23\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
-DTSTART;TZID=Europe/Dublin:20261223T110000
-DTEND;TZID=Europe/Dublin:20261223T170000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20261223T1100-thearchco
- bh
-DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
- way/?gde=2026-12-23\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎵 Christmas Concert with Darragh McGann
 DTSTART;TZID=Europe/Dublin:20261223T120000
 DTEND;TZID=Europe/Dublin:20261223T130000
@@ -250,28 +206,6 @@ UID:cobh-events-christmas-masses-2026-20261224T0000-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/christmas-masses-2026/?gde=2026
  -12-24\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:St Colman’s Cathedral
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
-DTSTART;TZID=Europe/Dublin:20261224T110000
-DTEND;TZID=Europe/Dublin:20261224T170000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-gabrielle-de-la-puente-comer-harto-20261224T1100-thearchco
- bh
-DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
- rto/?gde=2026-12-24\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
-DTSTART;TZID=Europe/Dublin:20261224T110000
-DTEND;TZID=Europe/Dublin:20261224T170000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20261224T1100-thearchco
- bh
-DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
- way/?gde=2026-12-24\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Caroling on the Carillon
@@ -316,28 +250,6 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
 LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
-DTSTART;TZID=Europe/Dublin:20261225T110000
-DTEND;TZID=Europe/Dublin:20261225T170000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-gabrielle-de-la-puente-comer-harto-20261225T1100-thearchco
- bh
-DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
- rto/?gde=2026-12-25\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
-DTSTART;TZID=Europe/Dublin:20261225T110000
-DTEND;TZID=Europe/Dublin:20261225T170000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20261225T1100-thearchco
- bh
-DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
- way/?gde=2026-12-25\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎫 Cobh Pirates Sponsored Swim
 DTSTART;TZID=Europe/Dublin:20261226T103000
 DTEND;TZID=Europe/Dublin:20261226T113000
@@ -346,28 +258,6 @@ UID:cobh-events-cobh-pirates-sponsored-swim-20261226T1030-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/cobh-pirates-sponsored-swim/?gd
  e=2026-12-26\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Cuskinny Beach
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
-DTSTART;TZID=Europe/Dublin:20261226T110000
-DTEND;TZID=Europe/Dublin:20261226T170000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-gabrielle-de-la-puente-comer-harto-20261226T1100-thearchco
- bh
-DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
- rto/?gde=2026-12-26\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
-DTSTART;TZID=Europe/Dublin:20261226T110000
-DTEND;TZID=Europe/Dublin:20261226T170000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20261226T1100-thearchco
- bh
-DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
- way/?gde=2026-12-26\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Aidan The Balladeer
@@ -420,28 +310,6 @@ DESCRIPTION:🔗 https://incobh.com/events/shell-the-groove-3/?gde=2026-12
 LOCATION:The Rob Roy
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
-DTSTART;TZID=Europe/Dublin:20261230T110000
-DTEND;TZID=Europe/Dublin:20261230T170000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-gabrielle-de-la-puente-comer-harto-20261230T1100-thearchco
- bh
-DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
- rto/?gde=2026-12-30\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
-DTSTART;TZID=Europe/Dublin:20261230T110000
-DTEND;TZID=Europe/Dublin:20261230T170000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20261230T1100-thearchco
- bh
-DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
- way/?gde=2026-12-30\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎵 Dermie Orourke
 DTSTART;TZID=Europe/Dublin:20261230T210000
 DTEND;TZID=Europe/Dublin:20261230T230000
@@ -460,28 +328,6 @@ UID:cobh-events-traditional-irish-music-20261230T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  26-12-30\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
-DTSTART;TZID=Europe/Dublin:20261231T110000
-DTEND;TZID=Europe/Dublin:20261231T170000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-gabrielle-de-la-puente-comer-harto-20261231T1100-thearchco
- bh
-DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
- rto/?gde=2026-12-31\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
-DTSTART;TZID=Europe/Dublin:20261231T110000
-DTEND;TZID=Europe/Dublin:20261231T170000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20261231T1100-thearchco
- bh
-DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
- way/?gde=2026-12-31\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
@@ -516,50 +362,6 @@ DESCRIPTION:🔗 https://incobh.com/events/micky-omahony-2/?gde=2026-12-31
 LOCATION:The Crow’s Nest
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
-DTSTART;TZID=Europe/Dublin:20270101T110000
-DTEND;TZID=Europe/Dublin:20270101T170000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270101T1100-thearchco
- bh
-DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
- rto/?gde=2027-01-01\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
-DTSTART;TZID=Europe/Dublin:20270101T110000
-DTEND;TZID=Europe/Dublin:20270101T170000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270101T1100-thearchco
- bh
-DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
- way/?gde=2027-01-01\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
-DTSTART;TZID=Europe/Dublin:20270102T110000
-DTEND;TZID=Europe/Dublin:20270102T170000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270102T1100-thearchco
- bh
-DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
- rto/?gde=2027-01-02\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
-DTSTART;TZID=Europe/Dublin:20270102T110000
-DTEND;TZID=Europe/Dublin:20270102T170000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270102T1100-thearchco
- bh
-DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
- way/?gde=2027-01-02\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎫 Irish Set Dancing Lessons
 DTSTART;TZID=Europe/Dublin:20270105T193000
 DTEND;TZID=Europe/Dublin:20270105T213000
@@ -570,28 +372,6 @@ DESCRIPTION:🔗 https://incobh.com/events/irish-set-dancing-lessons/?gde=
 LOCATION:The Rob Roy
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
-DTSTART;TZID=Europe/Dublin:20270106T110000
-DTEND;TZID=Europe/Dublin:20270106T170000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270106T1100-thearchco
- bh
-DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
- rto/?gde=2027-01-06\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
-DTSTART;TZID=Europe/Dublin:20270106T110000
-DTEND;TZID=Europe/Dublin:20270106T170000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270106T1100-thearchco
- bh
-DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
- way/?gde=2027-01-06\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
 DTSTART;TZID=Europe/Dublin:20270106T210000
 DTEND;TZID=Europe/Dublin:20270106T233000
@@ -600,28 +380,6 @@ UID:cobh-events-traditional-irish-music-20270106T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  27-01-06\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
-DTSTART;TZID=Europe/Dublin:20270107T110000
-DTEND;TZID=Europe/Dublin:20270107T170000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270107T1100-thearchco
- bh
-DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
- rto/?gde=2027-01-07\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
-DTSTART;TZID=Europe/Dublin:20270107T110000
-DTEND;TZID=Europe/Dublin:20270107T170000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270107T1100-thearchco
- bh
-DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
- way/?gde=2027-01-07\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
@@ -644,28 +402,6 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
  high-chaperal/?gde=2027-01-07\n\nCreated by The Arch\, Cobh\nData from InC
  obh.com
 LOCATION:The High Chaperal Bar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Gabrielle de la Puente: Comer Harto
-DTSTART;TZID=Europe/Dublin:20270108T110000
-DTEND;TZID=Europe/Dublin:20270108T170000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-gabrielle-de-la-puente-comer-harto-20270108T1100-thearchco
- bh
-DESCRIPTION:🔗 https://incobh.com/events/gabrielle-de-la-puenta-comer-ha
- rto/?gde=2027-01-08\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Levack/Lewandowska: Cobh Rocks & Sway
-DTSTART;TZID=Europe/Dublin:20270108T110000
-DTEND;TZID=Europe/Dublin:20270108T170000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270108T1100-thearchco
- bh
-DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
- way/?gde=2027-01-08\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
