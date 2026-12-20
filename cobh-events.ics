@@ -13,68 +13,6 @@ DESCRIPTION:\nCreated by The Arch\, Cobh\nData from The Arch
 LOCATION:Cobh
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:👨‍🌾 Cobh Farmers Market
-DTSTART;TZID=Europe/Dublin:20261219T100000
-DTEND;TZID=Europe/Dublin:20261219T140000
-DTSTAMP:20261217T194425Z
-UID:cobh-events-cobh-farmers-market-20261219T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-farmers-market/?gde=2026-1
- 2-19\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Promenade
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Cobh Santa Express
-DTSTART;TZID=Europe/Dublin:20261219T100000
-DTEND;TZID=Europe/Dublin:20261219T180000
-DTSTAMP:20261026T130638Z
-UID:cobh-events-cobh-santa-express-20261219T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-santa-express/?gde=2026-12
- -19\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cobh Heritage Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Cobh Christmas Book Fair
-DTSTART;TZID=Europe/Dublin:20261219T130000
-DTEND;TZID=Europe/Dublin:20261219T150000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-cobh-christmas-book-fair-20261219T1300-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-christmas-book-fair/?gde=2
- 026-12-19\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Caroline Fraher & Dominic Finn at SIRIUS
-DTSTART;TZID=Europe/Dublin:20261219T200000
-DTEND;TZID=Europe/Dublin:20261219T220000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-caroline-fraher-dominic-finn-at-sirius-20261219T2000-thear
- chcobh
-DESCRIPTION:🔗 https://incobh.com/events/caroline-fraher-dominic-finn-at
- -sirius/?gde=2026-12-19\n\nCreated by The Arch\, Cobh\nData from InCobh.co
- m
-LOCATION:Sirius Arts Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Spideog
-DTSTART;TZID=Europe/Dublin:20261219T210000
-DTEND;TZID=Europe/Dublin:20261219T230000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-spideog-20261219T2100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/spideog/?gde=2026-12-19\n\nCrea
- ted by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Crow’s Nest
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Ben Hurley
-DTSTART;TZID=Europe/Dublin:20261219T213000
-DTEND;TZID=Europe/Dublin:20261219T233000
-DTSTAMP:20261218T174228Z
-UID:cobh-events-ben-hurley-20261219T2130-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/ben-hurley-6/?gde=2026-12-19\n\
- nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Connie Doolans
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎫 Cobh Santa Express
 DTSTART;TZID=Europe/Dublin:20261220T100000
 DTEND;TZID=Europe/Dublin:20261220T180000
@@ -308,6 +246,16 @@ UID:cobh-events-shell-the-groove-20261228T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/shell-the-groove-3/?gde=2026-12
  -28\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 The Collective
+DTSTART;TZID=Europe/Dublin:20261230T170000
+DTEND;TZID=Europe/Dublin:20261230T193000
+DTSTAMP:20261220T121157Z
+UID:cobh-events-the-collective-20261230T1700-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/the-collective/?gde=2026-12-30\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Dermie Orourke
