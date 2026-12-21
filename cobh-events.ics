@@ -14,68 +14,6 @@ LOCATION:Cobh
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎫 Cobh Santa Express
-DTSTART;TZID=Europe/Dublin:20261220T100000
-DTEND;TZID=Europe/Dublin:20261220T180000
-DTSTAMP:20261026T130638Z
-UID:cobh-events-cobh-santa-express-20261220T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-santa-express/?gde=2026-12
- -20\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cobh Heritage Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Share the Light – Friends of the Old Church Graveyard
-DTSTART;TZID=Europe/Dublin:20261220T153000
-DTEND;TZID=Europe/Dublin:20261220T163000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-share-the-light-friends-of-the-old-church-graveyard-202612
- 20T1530-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/share-the-light-friends-of-the-
- old-church-graveyard/?gde=2026-12-20\n\nCreated by The Arch\, Cobh\nData f
- rom InCobh.com
-LOCATION:Old Church Cemetery
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Dermie Orourke
-DTSTART;TZID=Europe/Dublin:20261220T173000
-DTEND;TZID=Europe/Dublin:20261220T193000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-dermie-orourke-20261220T1730-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/dermie-orourke-6/?gde=2026-12-2
- 0\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Rob Roy
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Shane Keane
-DTSTART;TZID=Europe/Dublin:20261220T180000
-DTEND;TZID=Europe/Dublin:20261220T200000
-DTSTAMP:20261218T174228Z
-UID:cobh-events-shane-keane-20261220T1800-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/shane-keane-14/?gde=2026-12-20\
- n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Connie Doolans
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Leesiders
-DTSTART;TZID=Europe/Dublin:20261220T190000
-DTEND;TZID=Europe/Dublin:20261220T210000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-leesiders-20261220T1900-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/leesiders/?gde=2026-12-20\n\nCr
- eated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Crow’s Nest
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Jamie Shine
-DTSTART;TZID=Europe/Dublin:20261220T210000
-DTEND;TZID=Europe/Dublin:20261220T230000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-jamie-shine-20261220T2100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/jamie-shine-2/?gde=2026-12-20\n
- \nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Kellys Bar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Cobh Santa Express
 DTSTART;TZID=Europe/Dublin:20261221T100000
 DTEND;TZID=Europe/Dublin:20261221T180000
 DTSTAMP:20261026T130638Z
