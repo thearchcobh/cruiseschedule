@@ -114,28 +114,6 @@ DESCRIPTION:🔗 https://incobh.com/events/brian-oglanby-24/?gde=2026-12-2
 LOCATION:The Ballynoe Inn
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20261224T200000
-DTEND;TZID=Europe/Dublin:20261224T233000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-trad-at-kellys-20261224T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 6-12-24\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Kellys Bar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20261224T210000
-DTEND;TZID=Europe/Dublin:20261224T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20261224T2100
- -thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
- high-chaperal/?gde=2026-12-24\n\nCreated by The Arch\, Cobh\nData from InC
- obh.com
-LOCATION:The High Chaperal Bar
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎫 Cobh Hospital Christmas Day Swim
 DTSTART;TZID=Europe/Dublin:20261225T113000
 DTEND;TZID=Europe/Dublin:20261225T123000
@@ -266,28 +244,6 @@ UID:cobh-events-traditional-irish-music-20261230T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  26-12-30\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Trad at Kellys
-DTSTART;TZID=Europe/Dublin:20261231T200000
-DTEND;TZID=Europe/Dublin:20261231T233000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-trad-at-kellys-20261231T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 6-12-31\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Kellys Bar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Traditional Irish Music at The High Chaperal
-DTSTART;TZID=Europe/Dublin:20261231T210000
-DTEND;TZID=Europe/Dublin:20261231T233000
-DTSTAMP:20261029T010147Z
-UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20261231T2100
- -thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
- high-chaperal/?gde=2026-12-31\n\nCreated by The Arch\, Cobh\nData from InC
- obh.com
-LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Micky O’Mahony
@@ -2968,6 +2924,28 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20271104T200000
+DTEND;TZID=Europe/Dublin:20271104T233000
+DTSTAMP:20261222T230400Z
+UID:cobh-events-trad-at-kellys-20271104T2000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
+ 7-11-04\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Kellys Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music at The High Chaperal
+DTSTART;TZID=Europe/Dublin:20271104T210000
+DTEND;TZID=Europe/Dublin:20271104T233000
+DTSTAMP:20261222T230400Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20271104T2100
+ -thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
+ high-chaperal/?gde=2027-11-04\n\nCreated by The Arch\, Cobh\nData from InC
+ obh.com
+LOCATION:The High Chaperal Bar
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20271106T100000
 DTEND;TZID=Europe/Dublin:20271106T140000
@@ -2986,6 +2964,28 @@ UID:cobh-events-traditional-irish-music-20271110T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  27-11-10\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20271111T200000
+DTEND;TZID=Europe/Dublin:20271111T233000
+DTSTAMP:20261222T230400Z
+UID:cobh-events-trad-at-kellys-20271111T2000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
+ 7-11-11\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Kellys Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music at The High Chaperal
+DTSTART;TZID=Europe/Dublin:20271111T210000
+DTEND;TZID=Europe/Dublin:20271111T233000
+DTSTAMP:20261222T230400Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20271111T2100
+ -thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
+ high-chaperal/?gde=2027-11-11\n\nCreated by The Arch\, Cobh\nData from InC
+ obh.com
+LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
@@ -3008,6 +3008,28 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20271118T200000
+DTEND;TZID=Europe/Dublin:20271118T233000
+DTSTAMP:20261222T230400Z
+UID:cobh-events-trad-at-kellys-20271118T2000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
+ 7-11-18\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Kellys Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music at The High Chaperal
+DTSTART;TZID=Europe/Dublin:20271118T210000
+DTEND;TZID=Europe/Dublin:20271118T233000
+DTSTAMP:20261222T230400Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20271118T2100
+ -thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
+ high-chaperal/?gde=2027-11-18\n\nCreated by The Arch\, Cobh\nData from InC
+ obh.com
+LOCATION:The High Chaperal Bar
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20271120T100000
 DTEND;TZID=Europe/Dublin:20271120T140000
@@ -3026,6 +3048,28 @@ UID:cobh-events-traditional-irish-music-20271124T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  27-11-24\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20271125T200000
+DTEND;TZID=Europe/Dublin:20271125T233000
+DTSTAMP:20261222T230400Z
+UID:cobh-events-trad-at-kellys-20271125T2000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
+ 7-11-25\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Kellys Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music at The High Chaperal
+DTSTART;TZID=Europe/Dublin:20271125T210000
+DTEND;TZID=Europe/Dublin:20271125T233000
+DTSTAMP:20261222T230400Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20271125T2100
+ -thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
+ high-chaperal/?gde=2027-11-25\n\nCreated by The Arch\, Cobh\nData from InC
+ obh.com
+LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
@@ -3048,6 +3092,28 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20271202T200000
+DTEND;TZID=Europe/Dublin:20271202T233000
+DTSTAMP:20261222T230400Z
+UID:cobh-events-trad-at-kellys-20271202T2000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
+ 7-12-02\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Kellys Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music at The High Chaperal
+DTSTART;TZID=Europe/Dublin:20271202T210000
+DTEND;TZID=Europe/Dublin:20271202T233000
+DTSTAMP:20261222T230400Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20271202T2100
+ -thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
+ high-chaperal/?gde=2027-12-02\n\nCreated by The Arch\, Cobh\nData from InC
+ obh.com
+LOCATION:The High Chaperal Bar
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20271204T100000
 DTEND;TZID=Europe/Dublin:20271204T140000
@@ -3066,6 +3132,28 @@ UID:cobh-events-traditional-irish-music-20271208T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  27-12-08\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20271209T200000
+DTEND;TZID=Europe/Dublin:20271209T233000
+DTSTAMP:20261222T230400Z
+UID:cobh-events-trad-at-kellys-20271209T2000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
+ 7-12-09\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Kellys Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music at The High Chaperal
+DTSTART;TZID=Europe/Dublin:20271209T210000
+DTEND;TZID=Europe/Dublin:20271209T233000
+DTSTAMP:20261222T230400Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20271209T2100
+ -thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
+ high-chaperal/?gde=2027-12-09\n\nCreated by The Arch\, Cobh\nData from InC
+ obh.com
+LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
@@ -3088,6 +3176,28 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20271216T200000
+DTEND;TZID=Europe/Dublin:20271216T233000
+DTSTAMP:20261222T230400Z
+UID:cobh-events-trad-at-kellys-20271216T2000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
+ 7-12-16\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Kellys Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music at The High Chaperal
+DTSTART;TZID=Europe/Dublin:20271216T210000
+DTEND;TZID=Europe/Dublin:20271216T233000
+DTSTAMP:20261222T230400Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20271216T2100
+ -thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
+ high-chaperal/?gde=2027-12-16\n\nCreated by The Arch\, Cobh\nData from InC
+ obh.com
+LOCATION:The High Chaperal Bar
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:👨‍🌾 Cobh Farmers Market
 DTSTART;TZID=Europe/Dublin:20271218T100000
 DTEND;TZID=Europe/Dublin:20271218T140000
@@ -3106,6 +3216,28 @@ UID:cobh-events-traditional-irish-music-20271222T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  27-12-22\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Trad at Kellys
+DTSTART;TZID=Europe/Dublin:20271223T200000
+DTEND;TZID=Europe/Dublin:20271223T233000
+DTSTAMP:20261222T230400Z
+UID:cobh-events-trad-at-kellys-20271223T2000-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
+ 7-12-23\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Kellys Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music at The High Chaperal
+DTSTART;TZID=Europe/Dublin:20271223T210000
+DTEND;TZID=Europe/Dublin:20271223T233000
+DTSTAMP:20261222T230400Z
+UID:cobh-events-traditional-irish-music-at-the-high-chaperal-20271223T2100
+ -thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music-at-the-
+ high-chaperal/?gde=2027-12-23\n\nCreated by The Arch\, Cobh\nData from InC
+ obh.com
+LOCATION:The High Chaperal Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Traditional Irish Music
