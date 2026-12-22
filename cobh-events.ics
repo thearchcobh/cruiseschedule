@@ -33,6 +33,16 @@ DESCRIPTION:🔗 https://incobh.com/events/shane-keane-13/?gde=2026-12-22\
 LOCATION:The Rob Roy
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎵 Paul Hannon
+DTSTART;TZID=Europe/Dublin:20261222T213000
+DTEND;TZID=Europe/Dublin:20261222T233000
+DTSTAMP:20261222T164408Z
+UID:cobh-events-paul-hannon-20261222T2130-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/paul-hannon-22/?gde=2026-12-22\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Kellys Bar
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Christmas Concert with Darragh McGann
 DTSTART;TZID=Europe/Dublin:20261223T120000
 DTEND;TZID=Europe/Dublin:20261223T130000
@@ -52,6 +62,16 @@ UID:cobh-events-traditional-irish-music-20261223T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  26-12-23\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Dermot O’Rourke
+DTSTART;TZID=Europe/Dublin:20261223T213000
+DTEND;TZID=Europe/Dublin:20261223T233000
+DTSTAMP:20261222T164408Z
+UID:cobh-events-dermot-o-rourke-20261223T2130-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/dermot-orourke-8/?gde=2026-12-2
+ 3\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎫 Christmas Masses 2026
@@ -82,6 +102,16 @@ UID:cobh-events-christmas-eve-at-ramblers-bar-20261224T1600-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/christmas-eve-at-ramblers-bar/?
  gde=2026-12-24\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Ramblers Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Brian OGlanby
+DTSTART;TZID=Europe/Dublin:20261224T170000
+DTEND;TZID=Europe/Dublin:20261224T190000
+DTSTAMP:20261222T164408Z
+UID:cobh-events-brian-oglanby-20261224T1700-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/brian-oglanby-24/?gde=2026-12-2
+ 4\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Ballynoe Inn
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
@@ -136,6 +166,16 @@ DESCRIPTION:🔗 https://incobh.com/events/aidan-the-balladeer/?gde=2026-1
 LOCATION:The Crow’s Nest
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎵 Kevin Moore
+DTSTART;TZID=Europe/Dublin:20261226T220000
+DTEND;TZID=Europe/Dublin:20261227T000000
+DTSTAMP:20261222T164408Z
+UID:cobh-events-kevin-moore-20261226T2200-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/kevin-moore-24/?gde=2026-12-26\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Kellys Bar
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎫 Christmas Cuskinny Nature Talk and Walk
 DTSTART;TZID=Europe/Dublin:20261227T110000
 DTEND;TZID=Europe/Dublin:20261227T120000
@@ -166,6 +206,16 @@ UID:cobh-events-james-keegan-20261227T1900-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/james-keegan-2/?gde=2026-12-27\
  n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Rob Roy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Brian OGlanby
+DTSTART;TZID=Europe/Dublin:20261227T210000
+DTEND;TZID=Europe/Dublin:20261227T230000
+DTSTAMP:20261222T164408Z
+UID:cobh-events-brian-oglanby-20261227T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/brian-oglanby-23/?gde=2026-12-2
+ 7\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Legal Trouble
