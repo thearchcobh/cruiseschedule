@@ -14,26 +14,6 @@ LOCATION:Cobh
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎫 Cobh Santa Express
-DTSTART;TZID=Europe/Dublin:20261221T100000
-DTEND;TZID=Europe/Dublin:20261221T180000
-DTSTAMP:20261026T130638Z
-UID:cobh-events-cobh-santa-express-20261221T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-santa-express/?gde=2026-12
- -21\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cobh Heritage Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Cathal Fitz
-DTSTART;TZID=Europe/Dublin:20261221T213000
-DTEND;TZID=Europe/Dublin:20261221T233000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-cathal-fitz-20261221T2130-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cathal-fitz-10/?gde=2026-12-21\
- n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Rob Roy
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Cobh Santa Express
 DTSTART;TZID=Europe/Dublin:20261222T100000
 DTEND;TZID=Europe/Dublin:20261222T180000
 DTSTAMP:20261026T130638Z
