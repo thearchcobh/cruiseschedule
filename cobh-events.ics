@@ -13,36 +13,6 @@ DESCRIPTION:\nCreated by The Arch\, Cobh\nData from The Arch
 LOCATION:Cobh
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎫 Cobh Santa Express
-DTSTART;TZID=Europe/Dublin:20261222T100000
-DTEND;TZID=Europe/Dublin:20261222T180000
-DTSTAMP:20261026T130638Z
-UID:cobh-events-cobh-santa-express-20261222T1000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-santa-express/?gde=2026-12
- -22\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cobh Heritage Centre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Shane Keane
-DTSTART;TZID=Europe/Dublin:20261222T210000
-DTEND;TZID=Europe/Dublin:20261222T230000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-shane-keane-20261222T2100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/shane-keane-13/?gde=2026-12-22\
- n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Rob Roy
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Paul Hannon
-DTSTART;TZID=Europe/Dublin:20261222T213000
-DTEND;TZID=Europe/Dublin:20261222T233000
-DTSTAMP:20261222T164408Z
-UID:cobh-events-paul-hannon-20261222T2130-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/paul-hannon-22/?gde=2026-12-22\
- n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Kellys Bar
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎵 Christmas Concert with Darragh McGann
 DTSTART;TZID=Europe/Dublin:20261223T120000
 DTEND;TZID=Europe/Dublin:20261223T130000
