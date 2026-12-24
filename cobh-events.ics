@@ -13,37 +13,6 @@ DESCRIPTION:\nCreated by The Arch\, Cobh\nData from The Arch
 LOCATION:Cobh
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Christmas Concert with Darragh McGann
-DTSTART;TZID=Europe/Dublin:20261223T120000
-DTEND;TZID=Europe/Dublin:20261223T130000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-christmas-concert-with-darragh-mcgann-20261223T1200-thearc
- hcobh
-DESCRIPTION:🔗 https://incobh.com/events/christmas-concert/?gde=2026-12-
- 23\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cobh Heritage Centre Cafe
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20261223T210000
-DTEND;TZID=Europe/Dublin:20261223T233000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20261223T2100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
- 26-12-23\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Roaring Donkey
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Dermot O’Rourke
-DTSTART;TZID=Europe/Dublin:20261223T213000
-DTEND;TZID=Europe/Dublin:20261223T233000
-DTSTAMP:20261222T164408Z
-UID:cobh-events-dermot-o-rourke-20261223T2130-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/dermot-orourke-8/?gde=2026-12-2
- 3\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Kellys Bar
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎫 Christmas Masses 2026
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261226
@@ -84,6 +53,16 @@ DESCRIPTION:🔗 https://incobh.com/events/brian-oglanby-24/?gde=2026-12-2
 LOCATION:The Ballynoe Inn
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎵 Buster
+DTSTART;TZID=Europe/Dublin:20261224T170000
+DTEND;TZID=Europe/Dublin:20261224T190000
+DTSTAMP:20261224T012736Z
+UID:cobh-events-buster-20261224T1700-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/buster-3/?gde=2026-12-24\n\nCre
+ ated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Connie Doolans
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎫 Cobh Hospital Christmas Day Swim
 DTSTART;TZID=Europe/Dublin:20261225T113000
 DTEND;TZID=Europe/Dublin:20261225T123000
@@ -102,6 +81,16 @@ UID:cobh-events-cobh-pirates-sponsored-swim-20261226T1030-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/cobh-pirates-sponsored-swim/?gd
  e=2026-12-26\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Cuskinny Beach
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 DJ Clokey
+DTSTART;TZID=Europe/Dublin:20261226T170000
+DTEND;TZID=Europe/Dublin:20261226T190000
+DTSTAMP:20261224T012736Z
+UID:cobh-events-dj-clokey-20261226T1700-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/dj-clokey-7/?gde=2026-12-26\n\n
+ Created by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Connie Doolans
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 Aidan The Balladeer
