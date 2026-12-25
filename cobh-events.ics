@@ -23,46 +23,6 @@ DESCRIPTION:🔗 https://incobh.com/events/christmas-masses-2026/?gde=2026
 LOCATION:St Colman’s Cathedral
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Caroling on the Carillon
-DTSTART;TZID=Europe/Dublin:20261224T153000
-DTEND;TZID=Europe/Dublin:20261224T163000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-caroling-on-the-carillon-20261224T1530-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/caroling-on-the-carillon/?gde=2
- 026-12-24\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:St Colman’s Cathedral
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Christmas Eve at Ramblers Bar
-DTSTART;TZID=Europe/Dublin:20261224T160000
-DTEND;TZID=Europe/Dublin:20261224T190000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-christmas-eve-at-ramblers-bar-20261224T1600-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/christmas-eve-at-ramblers-bar/?
- gde=2026-12-24\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Ramblers Bar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Brian OGlanby
-DTSTART;TZID=Europe/Dublin:20261224T170000
-DTEND;TZID=Europe/Dublin:20261224T190000
-DTSTAMP:20261222T164408Z
-UID:cobh-events-brian-oglanby-20261224T1700-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/brian-oglanby-24/?gde=2026-12-2
- 4\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Ballynoe Inn
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Buster
-DTSTART;TZID=Europe/Dublin:20261224T170000
-DTEND;TZID=Europe/Dublin:20261224T190000
-DTSTAMP:20261224T012736Z
-UID:cobh-events-buster-20261224T1700-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/buster-3/?gde=2026-12-24\n\nCre
- ated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Connie Doolans
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎫 Cobh Hospital Christmas Day Swim
 DTSTART;TZID=Europe/Dublin:20261225T113000
 DTEND;TZID=Europe/Dublin:20261225T123000
@@ -3266,6 +3226,16 @@ DTSTAMP:20261218T093329Z
 UID:cobh-events-traditional-irish-music-20280209T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  28-02-09\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music
+DTSTART;TZID=Europe/Dublin:20280216T210000
+DTEND;TZID=Europe/Dublin:20280216T233000
+DTSTAMP:20261225T102847Z
+UID:cobh-events-traditional-irish-music-20280216T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
+ 28-02-16\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
 END:VEVENT
 END:VCALENDAR
