@@ -13,26 +13,6 @@ DESCRIPTION:\nCreated by The Arch\, Cobh\nData from The Arch
 LOCATION:Cobh
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎫 Christmas Masses 2026
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261226
-DTSTAMP:20261217T002752Z
-UID:cobh-events-christmas-masses-2026-20261224T0000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/christmas-masses-2026/?gde=2026
- -12-24\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:St Colman’s Cathedral
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎫 Cobh Hospital Christmas Day Swim
-DTSTART;TZID=Europe/Dublin:20261225T113000
-DTEND;TZID=Europe/Dublin:20261225T123000
-DTSTAMP:20261220T171935Z
-UID:cobh-events-cobh-hospital-christmas-day-swim-20261225T1130-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-hospital-christmas-swim/?g
- de=2026-12-25\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cuskinny Beach
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎫 Cobh Pirates Sponsored Swim
 DTSTART;TZID=Europe/Dublin:20261226T103000
 DTEND;TZID=Europe/Dublin:20261226T113000
@@ -173,6 +153,16 @@ UID:cobh-events-micky-o-mahony-20261231T2200-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/micky-omahony-2/?gde=2026-12-31
  \n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Crow’s Nest
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 DJ
+DTSTART;TZID=Europe/Dublin:20261231T223000
+DTEND;TZID=Europe/Dublin:20270101T003000
+DTSTAMP:20261226T095553Z
+UID:cobh-events-dj-20261231T2230-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/dj/?gde=2026-12-31\n\nCreated b
+ y The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Last Drop
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎫 Irish Set Dancing Lessons
