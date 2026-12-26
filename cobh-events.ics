@@ -65,6 +65,16 @@ DESCRIPTION:🔗 https://incobh.com/events/christmas-cuskinny-nature-talk-
 LOCATION:Cuskinny Beach
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎵 Sway
+DTSTART;TZID=Europe/Dublin:20261227T170000
+DTEND;TZID=Europe/Dublin:20261227T190000
+DTSTAMP:20261226T173939Z
+UID:cobh-events-sway-20261227T1700-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/sway-7/?gde=2026-12-27\n\nCreat
+ ed by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Connie Doolans
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 The Hollyz
 DTSTART;TZID=Europe/Dublin:20261227T180000
 DTEND;TZID=Europe/Dublin:20261227T200000
