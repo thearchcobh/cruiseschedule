@@ -13,46 +13,6 @@ DESCRIPTION:\nCreated by The Arch\, Cobh\nData from The Arch
 LOCATION:Cobh
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎫 Cobh Pirates Sponsored Swim
-DTSTART;TZID=Europe/Dublin:20261226T103000
-DTEND;TZID=Europe/Dublin:20261226T113000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-cobh-pirates-sponsored-swim-20261226T1030-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/cobh-pirates-sponsored-swim/?gd
- e=2026-12-26\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Cuskinny Beach
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 DJ Clokey
-DTSTART;TZID=Europe/Dublin:20261226T170000
-DTEND;TZID=Europe/Dublin:20261226T190000
-DTSTAMP:20261224T012736Z
-UID:cobh-events-dj-clokey-20261226T1700-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/dj-clokey-7/?gde=2026-12-26\n\n
- Created by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Connie Doolans
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Aidan The Balladeer
-DTSTART;TZID=Europe/Dublin:20261226T220000
-DTEND;TZID=Europe/Dublin:20261227T000000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-aidan-the-balladeer-20261226T2200-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/aidan-the-balladeer/?gde=2026-1
- 2-26\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Crow’s Nest
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Kevin Moore
-DTSTART;TZID=Europe/Dublin:20261226T220000
-DTEND;TZID=Europe/Dublin:20261227T000000
-DTSTAMP:20261222T164408Z
-UID:cobh-events-kevin-moore-20261226T2200-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/kevin-moore-24/?gde=2026-12-26\
- n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Kellys Bar
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎫 Christmas Cuskinny Nature Talk and Walk
 DTSTART;TZID=Europe/Dublin:20261227T110000
 DTEND;TZID=Europe/Dublin:20261227T120000
