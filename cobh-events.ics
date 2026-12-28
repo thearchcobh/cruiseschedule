@@ -13,68 +13,6 @@ DESCRIPTION:\nCreated by The Arch\, Cobh\nData from The Arch
 LOCATION:Cobh
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎫 Christmas Cuskinny Nature Talk and Walk
-DTSTART;TZID=Europe/Dublin:20261227T110000
-DTEND;TZID=Europe/Dublin:20261227T120000
-DTSTAMP:20261220T171935Z
-UID:cobh-events-christmas-cuskinny-nature-talk-and-walk-20261227T1100-thea
- rchcobh
-DESCRIPTION:🔗 https://incobh.com/events/christmas-cuskinny-nature-talk-
- and-walk/?gde=2026-12-27\n\nCreated by The Arch\, Cobh\nData from InCobh.c
- om
-LOCATION:Cuskinny Beach
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Sway
-DTSTART;TZID=Europe/Dublin:20261227T170000
-DTEND;TZID=Europe/Dublin:20261227T190000
-DTSTAMP:20261226T173939Z
-UID:cobh-events-sway-20261227T1700-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/sway-7/?gde=2026-12-27\n\nCreat
- ed by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Connie Doolans
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 The Hollyz
-DTSTART;TZID=Europe/Dublin:20261227T180000
-DTEND;TZID=Europe/Dublin:20261227T200000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-the-hollyz-20261227T1800-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/the-hollyz-8/?gde=2026-12-27\n\
- nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Roaring Donkey
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 James Keegan
-DTSTART;TZID=Europe/Dublin:20261227T190000
-DTEND;TZID=Europe/Dublin:20261227T210000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-james-keegan-20261227T1900-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/james-keegan-2/?gde=2026-12-27\
- n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Rob Roy
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Brian OGlanby
-DTSTART;TZID=Europe/Dublin:20261227T210000
-DTEND;TZID=Europe/Dublin:20261227T230000
-DTSTAMP:20261222T164408Z
-UID:cobh-events-brian-oglanby-20261227T2100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/brian-oglanby-23/?gde=2026-12-2
- 7\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Kellys Bar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Legal Trouble
-DTSTART;TZID=Europe/Dublin:20261227T210000
-DTEND;TZID=Europe/Dublin:20261227T230000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-legal-trouble-20261227T2100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/legal-trouble-2/?gde=2026-12-27
- \n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Crow’s Nest
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎵 Shell & The Groove
 DTSTART;TZID=Europe/Dublin:20261228T210000
 DTEND;TZID=Europe/Dublin:20261228T230000
