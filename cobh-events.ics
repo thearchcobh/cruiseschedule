@@ -63,6 +63,16 @@ DESCRIPTION:🔗 https://incobh.com/events/dj/?gde=2026-12-31\n\nCreated b
 LOCATION:The Last Drop
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎫 Show Bird Society Open Show
+DTSTART;TZID=Europe/Dublin:20270103T090000
+DTEND;TZID=Europe/Dublin:20270103T130000
+DTSTAMP:20261229T171447Z
+UID:cobh-events-show-bird-society-open-show-20270103T0900-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/show-bird-society-open-show/?gd
+ e=2027-01-03\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Cobh Community Centre
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎫 Irish Set Dancing Lessons
 DTSTART;TZID=Europe/Dublin:20270105T193000
 DTEND;TZID=Europe/Dublin:20270105T213000
@@ -86,10 +96,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270107T200000
 DTEND;TZID=Europe/Dublin:20270107T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270107T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-01-07\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-01-07\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -214,10 +224,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270114T200000
 DTEND;TZID=Europe/Dublin:20270114T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270114T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-01-14\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-01-14\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -364,10 +374,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270121T200000
 DTEND;TZID=Europe/Dublin:20270121T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270121T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-01-21\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-01-21\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -514,10 +524,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270128T200000
 DTEND;TZID=Europe/Dublin:20270128T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270128T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-01-28\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-01-28\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -654,10 +664,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270204T200000
 DTEND;TZID=Europe/Dublin:20270204T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270204T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-02-04\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-02-04\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -794,10 +804,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270211T200000
 DTEND;TZID=Europe/Dublin:20270211T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270211T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-02-11\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-02-11\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -922,10 +932,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270218T200000
 DTEND;TZID=Europe/Dublin:20270218T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270218T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-02-18\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-02-18\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -1018,10 +1028,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270225T200000
 DTEND;TZID=Europe/Dublin:20270225T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270225T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-02-25\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-02-25\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -1092,10 +1102,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270304T200000
 DTEND;TZID=Europe/Dublin:20270304T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270304T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-03-04\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-03-04\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -1144,10 +1154,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270311T200000
 DTEND;TZID=Europe/Dublin:20270311T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270311T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-03-11\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-03-11\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -1206,10 +1216,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270318T200000
 DTEND;TZID=Europe/Dublin:20270318T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270318T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-03-18\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-03-18\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -1258,10 +1268,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270325T200000
 DTEND;TZID=Europe/Dublin:20270325T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270325T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-03-25\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-03-25\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -1310,10 +1320,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270401T200000
 DTEND;TZID=Europe/Dublin:20270401T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270401T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-04-01\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-04-01\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -1372,10 +1382,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270408T200000
 DTEND;TZID=Europe/Dublin:20270408T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270408T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-04-08\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-04-08\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -1424,10 +1434,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270415T200000
 DTEND;TZID=Europe/Dublin:20270415T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270415T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-04-15\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-04-15\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -1486,10 +1496,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270422T200000
 DTEND;TZID=Europe/Dublin:20270422T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270422T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-04-22\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-04-22\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -1538,10 +1548,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270429T200000
 DTEND;TZID=Europe/Dublin:20270429T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270429T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-04-29\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-04-29\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -1590,10 +1600,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270506T200000
 DTEND;TZID=Europe/Dublin:20270506T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270506T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-05-06\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-05-06\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -1642,10 +1652,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270513T200000
 DTEND;TZID=Europe/Dublin:20270513T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270513T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-05-13\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-05-13\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -1704,10 +1714,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270520T200000
 DTEND;TZID=Europe/Dublin:20270520T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270520T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-05-20\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-05-20\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -1756,10 +1766,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270527T200000
 DTEND;TZID=Europe/Dublin:20270527T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270527T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-05-27\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-05-27\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -1798,10 +1808,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270603T200000
 DTEND;TZID=Europe/Dublin:20270603T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270603T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-06-03\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-06-03\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -1840,10 +1850,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270610T200000
 DTEND;TZID=Europe/Dublin:20270610T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270610T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-06-10\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-06-10\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -1882,10 +1892,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270617T200000
 DTEND;TZID=Europe/Dublin:20270617T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270617T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-06-17\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-06-17\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -1924,10 +1934,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270624T200000
 DTEND;TZID=Europe/Dublin:20270624T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270624T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-06-24\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-06-24\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -1966,10 +1976,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270701T200000
 DTEND;TZID=Europe/Dublin:20270701T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270701T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-07-01\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-07-01\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -2008,10 +2018,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270708T200000
 DTEND;TZID=Europe/Dublin:20270708T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270708T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-07-08\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-07-08\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -2050,10 +2060,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270715T200000
 DTEND;TZID=Europe/Dublin:20270715T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270715T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-07-15\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-07-15\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -2092,10 +2102,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270722T200000
 DTEND;TZID=Europe/Dublin:20270722T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270722T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-07-22\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-07-22\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -2134,10 +2144,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270729T200000
 DTEND;TZID=Europe/Dublin:20270729T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270729T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-07-29\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-07-29\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -2176,10 +2186,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270805T200000
 DTEND;TZID=Europe/Dublin:20270805T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270805T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-08-05\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-08-05\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -2218,10 +2228,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270812T200000
 DTEND;TZID=Europe/Dublin:20270812T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270812T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-08-12\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-08-12\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -2260,10 +2270,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270819T200000
 DTEND;TZID=Europe/Dublin:20270819T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270819T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-08-19\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-08-19\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -2302,10 +2312,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270826T200000
 DTEND;TZID=Europe/Dublin:20270826T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270826T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-08-26\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-08-26\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -2344,10 +2354,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270902T200000
 DTEND;TZID=Europe/Dublin:20270902T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270902T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-09-02\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-09-02\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -2398,10 +2408,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270909T200000
 DTEND;TZID=Europe/Dublin:20270909T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270909T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-09-09\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-09-09\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -2440,10 +2450,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270916T200000
 DTEND;TZID=Europe/Dublin:20270916T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270916T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-09-16\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-09-16\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -2482,10 +2492,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270923T200000
 DTEND;TZID=Europe/Dublin:20270923T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270923T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-09-23\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-09-23\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -2524,10 +2534,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20270930T200000
 DTEND;TZID=Europe/Dublin:20270930T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20270930T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-09-30\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-09-30\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -2566,10 +2576,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20271007T200000
 DTEND;TZID=Europe/Dublin:20271007T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20271007T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-10-07\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-10-07\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -2608,10 +2618,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20271014T200000
 DTEND;TZID=Europe/Dublin:20271014T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20271014T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-10-14\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-10-14\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -2650,10 +2660,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20271021T200000
 DTEND;TZID=Europe/Dublin:20271021T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20271021T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-10-21\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-10-21\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -2692,10 +2702,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20271028T200000
 DTEND;TZID=Europe/Dublin:20271028T233000
-DTSTAMP:20261217T002752Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20271028T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-10-28\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-10-28\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -2734,10 +2744,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20271104T200000
 DTEND;TZID=Europe/Dublin:20271104T233000
-DTSTAMP:20261222T230400Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20271104T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-11-04\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-11-04\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -2776,10 +2786,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20271111T200000
 DTEND;TZID=Europe/Dublin:20271111T233000
-DTSTAMP:20261222T230400Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20271111T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-11-11\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-11-11\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -2818,10 +2828,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20271118T200000
 DTEND;TZID=Europe/Dublin:20271118T233000
-DTSTAMP:20261222T230400Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20271118T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-11-18\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-11-18\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -2860,10 +2870,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20271125T200000
 DTEND;TZID=Europe/Dublin:20271125T233000
-DTSTAMP:20261222T230400Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20271125T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-11-25\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-11-25\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -2902,10 +2912,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20271202T200000
 DTEND;TZID=Europe/Dublin:20271202T233000
-DTSTAMP:20261222T230400Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20271202T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-12-02\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-12-02\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -2944,10 +2954,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20271209T200000
 DTEND;TZID=Europe/Dublin:20271209T233000
-DTSTAMP:20261222T230400Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20271209T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-12-09\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-12-09\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -2986,10 +2996,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20271216T200000
 DTEND;TZID=Europe/Dublin:20271216T233000
-DTSTAMP:20261222T230400Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20271216T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-12-16\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-12-16\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
@@ -3028,10 +3038,10 @@ BEGIN:VEVENT
 SUMMARY:🎵 Trad at Kellys
 DTSTART;TZID=Europe/Dublin:20271223T200000
 DTEND;TZID=Europe/Dublin:20271223T233000
-DTSTAMP:20261222T230400Z
+DTSTAMP:20261229T171447Z
 UID:cobh-events-trad-at-kellys-20271223T2000-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/mad-for-trad-at-kellys/?gde=202
- 7-12-23\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+DESCRIPTION:🔗 https://incobh.com/events/trad-at-kellys/?gde=2027-12-23\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
