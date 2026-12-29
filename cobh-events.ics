@@ -13,6 +13,16 @@ DESCRIPTION:\nCreated by The Arch\, Cobh\nData from The Arch
 LOCATION:Cobh
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎵 Katie McGroarty
+DTSTART;TZID=Europe/Dublin:20261229T213000
+DTEND;TZID=Europe/Dublin:20261229T233000
+DTSTAMP:20261229T233552Z
+UID:cobh-events-katie-mcgroarty-20261229T2130-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/katie-mcgroarty-29/?gde=2026-12
+ -29\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Kellys Bar
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 The Collective
 DTSTART;TZID=Europe/Dublin:20261230T170000
 DTEND;TZID=Europe/Dublin:20261230T193000
@@ -43,6 +53,16 @@ DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
 LOCATION:The Roaring Donkey
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎵 Paul Hannon
+DTSTART;TZID=Europe/Dublin:20261230T213000
+DTEND;TZID=Europe/Dublin:20261230T233000
+DTSTAMP:20261229T233552Z
+UID:cobh-events-paul-hannon-20261230T2130-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/paul-hannon-23/?gde=2026-12-30\
+ n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Kellys Bar
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Micky O’Mahony
 DTSTART;TZID=Europe/Dublin:20261231T220000
 DTEND;TZID=Europe/Dublin:20270101T000000
@@ -61,6 +81,26 @@ UID:cobh-events-dj-20261231T2230-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/dj/?gde=2026-12-31\n\nCreated b
  y The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Last Drop
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Ringing in the New Year
+DTSTART;TZID=Europe/Dublin:20261231T235000
+DTEND;TZID=Europe/Dublin:20270101T001500
+DTSTAMP:20261229T233552Z
+UID:cobh-events-ringing-in-the-new-year-20261231T2350-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/ringing-in-the-new-year/?gde=20
+ 26-12-31\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:St Colman’s Cathedral
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Brian OGlanby
+DTSTART;TZID=Europe/Dublin:20270101T220000
+DTEND;TZID=Europe/Dublin:20270102T000000
+DTSTAMP:20261229T233552Z
+UID:cobh-events-brian-oglanby-20270101T2200-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/brian-oglanby-25/?gde=2027-01-0
+ 1\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Kellys Bar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎫 Show Bird Society Open Show
