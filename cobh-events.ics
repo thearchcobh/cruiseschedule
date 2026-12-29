@@ -13,16 +13,6 @@ DESCRIPTION:\nCreated by The Arch\, Cobh\nData from The Arch
 LOCATION:Cobh
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Shell & The Groove
-DTSTART;TZID=Europe/Dublin:20261228T210000
-DTEND;TZID=Europe/Dublin:20261228T230000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-shell-the-groove-20261228T2100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/shell-the-groove-3/?gde=2026-12
- -28\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Rob Roy
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎵 The Collective
 DTSTART;TZID=Europe/Dublin:20261230T170000
 DTEND;TZID=Europe/Dublin:20261230T193000
