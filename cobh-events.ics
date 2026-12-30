@@ -13,16 +13,6 @@ DESCRIPTION:\nCreated by The Arch\, Cobh\nData from The Arch
 LOCATION:Cobh
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Katie McGroarty
-DTSTART;TZID=Europe/Dublin:20261229T213000
-DTEND;TZID=Europe/Dublin:20261229T233000
-DTSTAMP:20261229T233552Z
-UID:cobh-events-katie-mcgroarty-20261229T2130-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/katie-mcgroarty-29/?gde=2026-12
- -29\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Kellys Bar
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎵 The Collective
 DTSTART;TZID=Europe/Dublin:20261230T170000
 DTEND;TZID=Europe/Dublin:20261230T193000
@@ -185,6 +175,17 @@ UID:cobh-events-levack-lewandowska-cobh-rocks-sway-20270109T1100-thearchco
 DESCRIPTION:🔗 https://incobh.com/events/levack-lewandowska-cobh-rocks-s
  way/?gde=2027-01-09\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Sirius Arts Centre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Rev Cobh Jnr – Welcome to 2027 Disco
+DTSTART;TZID=Europe/Dublin:20270109T200000
+DTEND;TZID=Europe/Dublin:20270109T220000
+DTSTAMP:20261230T062142Z
+UID:cobh-events-rev-cobh-jnr-welcome-to-2027-disco-20270109T2000-thearchco
+ bh
+DESCRIPTION:🔗 https://incobh.com/events/rev-cobh-jnr-welcome-to-2027-di
+ sco/?gde=2027-01-09\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Cobh Community Centre
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎫 Screening – Primavera
