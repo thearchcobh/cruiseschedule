@@ -13,6 +13,16 @@ DESCRIPTION:\nCreated by The Arch\, Cobh\nData from The Arch
 LOCATION:Cobh
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎵 Diarmuid
+DTSTART;TZID=Europe/Dublin:20261231T213000
+DTEND;TZID=Europe/Dublin:20261231T233000
+DTSTAMP:20261231T171006Z
+UID:cobh-events-diarmuid-20261231T2130-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/diarmuid-5/?gde=2026-12-31\n\nC
+ reated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Connie Doolans
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Micky O’Mahony
 DTSTART;TZID=Europe/Dublin:20261231T220000
 DTEND;TZID=Europe/Dublin:20270101T000000
@@ -43,6 +53,16 @@ DESCRIPTION:🔗 https://incobh.com/events/ringing-in-the-new-year/?gde=20
 LOCATION:St Colman’s Cathedral
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎵 The Young Ones
+DTSTART;TZID=Europe/Dublin:20270101T180000
+DTEND;TZID=Europe/Dublin:20270101T200000
+DTSTAMP:20261231T171006Z
+UID:cobh-events-the-young-ones-20270101T1800-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/the-young-ones-8/?gde=2027-01-0
+ 1\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Connie Doolans
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 Brian OGlanby
 DTSTART;TZID=Europe/Dublin:20270101T220000
 DTEND;TZID=Europe/Dublin:20270102T000000
@@ -51,6 +71,16 @@ UID:cobh-events-brian-oglanby-20270101T2200-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/brian-oglanby-25/?gde=2027-01-0
  1\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:Kellys Bar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Ben Hurley
+DTSTART;TZID=Europe/Dublin:20270102T213000
+DTEND;TZID=Europe/Dublin:20270102T233000
+DTSTAMP:20261231T171006Z
+UID:cobh-events-ben-hurley-20270102T2130-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/ben-hurley-7/?gde=2027-01-02\n\
+ nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:Connie Doolans
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎫 Show Bird Society Open Show
