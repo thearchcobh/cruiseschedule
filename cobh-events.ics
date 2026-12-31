@@ -13,46 +13,6 @@ DESCRIPTION:\nCreated by The Arch\, Cobh\nData from The Arch
 LOCATION:Cobh
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 The Collective
-DTSTART;TZID=Europe/Dublin:20261230T170000
-DTEND;TZID=Europe/Dublin:20261230T193000
-DTSTAMP:20261220T121157Z
-UID:cobh-events-the-collective-20261230T1700-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/the-collective/?gde=2026-12-30\
- n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The High Chaperal Bar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Dermie Orourke
-DTSTART;TZID=Europe/Dublin:20261230T210000
-DTEND;TZID=Europe/Dublin:20261230T230000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-dermie-orourke-20261230T2100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/dermie-orourke-6-2/?gde=2026-12
- -30\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Rob Roy
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Traditional Irish Music
-DTSTART;TZID=Europe/Dublin:20261230T210000
-DTEND;TZID=Europe/Dublin:20261230T233000
-DTSTAMP:20261025T044521Z
-UID:cobh-events-traditional-irish-music-20261230T2100-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
- 26-12-30\n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Roaring Donkey
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Paul Hannon
-DTSTART;TZID=Europe/Dublin:20261230T213000
-DTEND;TZID=Europe/Dublin:20261230T233000
-DTSTAMP:20261229T233552Z
-UID:cobh-events-paul-hannon-20261230T2130-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/paul-hannon-23/?gde=2026-12-30\
- n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Kellys Bar
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎵 Micky O’Mahony
 DTSTART;TZID=Europe/Dublin:20261231T220000
 DTEND;TZID=Europe/Dublin:20270101T000000
