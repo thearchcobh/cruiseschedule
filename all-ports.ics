@@ -4,6 +4,1237 @@ PRODID:-//The Arch Cobh//Cruise//EN
 X-WR-CALNAME:Cork Harbour Cruise Calls (All Ports)
 X-WR-TIMEZONE:Europe/Dublin
 BEGIN:VEVENT
+SUMMARY:🚢 Majestic Princess — Cobh
+DTSTART;TZID=Europe/Dublin:20270402T070000
+DTEND;TZID=Europe/Dublin:20270402T180000
+DTSTAMP:20270101T065112Z
+UID:9614141-20270402-cobh-cruise-terminal-all-princess-cruises-thearchcobh
+DESCRIPTION:👥 3560\n🛳 Majestic Princess\, Princess Cruises\n⚓ Cobh
+ \n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9614141\n\nC
+ reated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Majestic Princess — Cobh
+DTSTART;TZID=Europe/Dublin:20270409T070000
+DTEND;TZID=Europe/Dublin:20270409T180000
+DTSTAMP:20270101T065112Z
+UID:9614141-20270409-cobh-cruise-terminal-all-princess-cruises-thearchcobh
+DESCRIPTION:👥 3560\n🛳 Majestic Princess\, Princess Cruises\n⚓ Cobh
+ \n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9614141\n\nC
+ reated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Ambience — Cobh
+DTSTART;TZID=Europe/Dublin:20270418T130000
+DTEND;TZID=Europe/Dublin:20270418T220000
+DTSTAMP:20270101T065112Z
+UID:8521232-20270418-cobh-cruise-terminal-all-ambassador-cruise-line-thear
+ chcobh
+DESCRIPTION:👥 1400\n🛳 Ambience\, Ambassador Cruise Line\n⚓ Cobh\n
+ 🔗 https://www.marinetraffic.com/en/ais/home/shipid:192731/tracktype:6\n
+ \nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Majestic Princess — Cobh
+DTSTART;TZID=Europe/Dublin:20270421T080000
+DTEND;TZID=Europe/Dublin:20270421T190000
+DTSTAMP:20270101T065112Z
+UID:9614141-20270421-cobh-cruise-terminal-all-princess-cruises-thearchcobh
+DESCRIPTION:👥 3560\n🛳 Majestic Princess\, Princess Cruises\n⚓ Cobh
+ \n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9614141\n\nC
+ reated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Viking Mira — Cobh
+DTSTART;TZID=Europe/Dublin:20270430T090000
+DTEND;TZID=Europe/Dublin:20270430T170000
+DTSTAMP:20270101T065112Z
+UID:9852456-20270430-cobh-cruise-terminal-all-viking-thearchcobh
+DESCRIPTION:👥 998\n🛳 Viking Mira\, Viking\n⚓ Cobh\n🔗 https://ww
+ w.marinetraffic.com/en/ais/details/ships/imo:9852456\n\nCreated by The Arc
+ h\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Borealis — Cobh
+DTSTART;TZID=Europe/Dublin:20270502T080000
+DTEND;TZID=Europe/Dublin:20270502T200000
+DTSTAMP:20270101T065112Z
+UID:9122552-20270502-cobh-cruise-terminal-all-fred-olsen-cruise-lines-thea
+ rchcobh
+DESCRIPTION:👥 1404\n🛳 Borealis\, Fred. Olsen Cruise Lines\n⚓ Cobh\
+ n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9122552\n\nCr
+ eated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 NG Explorer — Cork City
+DTSTART;TZID=Europe/Dublin:20270503T073000
+DTEND;TZID=Europe/Dublin:20270503T200000
+DTSTAMP:20270101T065112Z
+UID:8019356-20270503-cork-city-all-lindblad-expeditions-thearchcobh
+DESCRIPTION:👥 148\n🛳 NG Explorer\, Lindblad Expeditions\n⚓ Cork Ci
+ ty\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:8019356\n\
+ nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cork City
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Majestic Princess — Cobh
+DTSTART;TZID=Europe/Dublin:20270503T080000
+DTEND;TZID=Europe/Dublin:20270503T190000
+DTSTAMP:20270101T065112Z
+UID:9614141-20270503-cobh-cruise-terminal-all-princess-cruises-thearchcobh
+DESCRIPTION:👥 3560\n🛳 Majestic Princess\, Princess Cruises\n⚓ Cobh
+ \n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9614141\n\nC
+ reated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Ambience — Cobh
+DTSTART;TZID=Europe/Dublin:20270507T080000
+DTEND;TZID=Europe/Dublin:20270507T180000
+DTSTAMP:20270101T065112Z
+UID:8521232-20270507-cobh-cruise-terminal-all-ambassador-cruise-line-thear
+ chcobh
+DESCRIPTION:👥 1400\n🛳 Ambience\, Ambassador Cruise Line\n⚓ Cobh\n
+ 🔗 https://www.marinetraffic.com/en/ais/home/shipid:192731/tracktype:6\n
+ \nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Silver Wind — Ringaskiddy
+DTSTART;TZID=Europe/Dublin:20270508T070000
+DTEND;TZID=Europe/Dublin:20270508T170000
+DTSTAMP:20270101T065112Z
+UID:8903935-20270508-ringaskiddy-dwb-all-silversea-cruises-thearchcobh
+DESCRIPTION:👥 274\n🛳 Silver Wind\, Silversea Cruises\n⚓ Ringaskidd
+ y\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:8903935\n\n
+ Created by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Ringaskiddy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Celebrity Eclipse — Cobh
+DTSTART;TZID=Europe/Dublin:20270508T073000
+DTEND;TZID=Europe/Dublin:20270508T180000
+DTSTAMP:20270101T065112Z
+UID:9404314-20270508-cobh-cruise-terminal-all-celebrity-cruises-thearchcob
+ h
+DESCRIPTION:👥 2850\n🛳 Celebrity Eclipse\, Celebrity Cruises\n⚓ Cob
+ h\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9404314\n\n
+ Created by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Le Lyrial — Cork City
+DTSTART;TZID=Europe/Dublin:20270508T230000
+DTEND;TZID=Europe/Dublin:20270509T150000
+DTSTAMP:20270101T065112Z
+UID:9704130-20270508-cork-city-all-ponant-thearchcobh
+DESCRIPTION:👥 100\n🛳 Le Lyrial\, Ponant\n⚓ Cork City\n🔗 https:/
+ /www.marinetraffic.com/en/ais/details/ships/imo:9704130\n\nCreated by The 
+ Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cork City
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 NG Explorer — Cobh
+DTSTART;TZID=Europe/Dublin:20270509T073000
+DTEND;TZID=Europe/Dublin:20270509T180000
+DTSTAMP:20270101T065112Z
+UID:8019356-20270509-cobh-cruise-terminal-all-lindblad-expeditions-thearch
+ cobh
+DESCRIPTION:👥 148\n🛳 NG Explorer\, Lindblad Expeditions\n⚓ Cobh\n
+ 🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:8019356\n\nCre
+ ated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Amera — Cobh
+DTSTART;TZID=Europe/Dublin:20270510T113000
+DTEND;TZID=Europe/Dublin:20270510T190000
+DTSTAMP:20270101T065112Z
+UID:8700280-20270510-cobh-cruise-terminal-all-phoenix-reisen-thearchcobh
+DESCRIPTION:👥 835\n🛳 Amera\, Phoenix Reisen\n⚓ Cobh\n🔗 https://
+ www.marinetraffic.com/en/ais/details/ships/imo:8700280\n\nCreated by The A
+ rch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 AIDASol — Cobh
+DTSTART;TZID=Europe/Dublin:20270511T090000
+DTEND;TZID=Europe/Dublin:20270511T183000
+DTSTAMP:20270101T065112Z
+UID:9490040-20270511-cobh-cruise-terminal-all-aida-cruises-thearchcobh
+DESCRIPTION:👥 2686\n🛳 AIDASol\, AIDA Cruises\n⚓ Cobh\n🔗 https:/
+ /www.marinetraffic.com/en/ais/details/ships/imo:9490040\n\nCreated by The 
+ Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Seven Seas Voyager — Ringaskiddy
+DTSTART;TZID=Europe/Dublin:20270512T063000
+DTEND;TZID=Europe/Dublin:20270512T180000
+DTSTAMP:20270101T065112Z
+UID:9247144-20270512-ringaskiddy-dwb-all-regent-seven-seas-thearchcobh
+DESCRIPTION:👥 706\n🛳 Seven Seas Voyager\, Regent Seven Seas\n⚓ Rin
+ gaskiddy\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9247
+ 144\n\nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Ringaskiddy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Nieuw Statendam — Cobh
+DTSTART;TZID=Europe/Dublin:20270512T090000
+DTEND;TZID=Europe/Dublin:20270512T180000
+DTSTAMP:20270101T065112Z
+UID:9767106-20270512-cobh-cruise-terminal-all-holland-america-line-thearch
+ cobh
+DESCRIPTION:👥 3391\n🛳 Nieuw Statendam\, Holland America Line\n⚓ Co
+ bh\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9767106\n\
+ nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Majestic Princess — Cobh
+DTSTART;TZID=Europe/Dublin:20270515T080000
+DTEND;TZID=Europe/Dublin:20270515T190000
+DTSTAMP:20270101T065112Z
+UID:9614141-20270515-cobh-cruise-terminal-all-princess-cruises-thearchcobh
+DESCRIPTION:👥 3560\n🛳 Majestic Princess\, Princess Cruises\n⚓ Cobh
+ \n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9614141\n\nC
+ reated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 World Voyager — Cork City
+DTSTART;TZID=Europe/Dublin:20270516T060000
+DTEND;TZID=Europe/Dublin:20270516T180000
+DTSTAMP:20270101T065112Z
+UID:9871529-20270516-cork-city-all-nicko-thearchcobh
+DESCRIPTION:👥 0\n🛳 World Voyager\, Nicko\n⚓ Cork City\n🔗 https:
+ //www.marinetraffic.com/en/ais/details/ships/imo:9871529\n\nCreated by The
+  Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cork City
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Viking Mira — Cobh
+DTSTART;TZID=Europe/Dublin:20270518T080000
+DTEND;TZID=Europe/Dublin:20270518T180000
+DTSTAMP:20270101T065112Z
+UID:9852456-20270518-cobh-cruise-terminal-all-viking-thearchcobh
+DESCRIPTION:👥 998\n🛳 Viking Mira\, Viking\n⚓ Cobh\n🔗 https://ww
+ w.marinetraffic.com/en/ais/details/ships/imo:9852456\n\nCreated by The Arc
+ h\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Vasco Da Gama — Cobh
+DTSTART;TZID=Europe/Dublin:20270519T083000
+DTEND;TZID=Europe/Dublin:20270519T190000
+DTSTAMP:20270101T065112Z
+UID:8919245-20270519-cobh-cruise-terminal-all-mystic-thearchcobh
+DESCRIPTION:👥 1\n🛳 Vasco Da Gama\, Mystic\n⚓ Cobh\n🔗 https://ww
+ w.marinetraffic.com/en/ais/details/ships/imo:8919245\n\nCreated by The Arc
+ h\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Silver Dawn — Cobh
+DTSTART;TZID=Europe/Dublin:20270521T093000
+DTEND;TZID=Europe/Dublin:20270521T200000
+DTSTAMP:20270101T065112Z
+UID:9857937-20270521-cobh-cruise-terminal-all-silversea-cruises-thearchcob
+ h
+DESCRIPTION:👥 1040\n🛳 Silver Dawn\, Silversea Cruises\n⚓ Cobh\n
+ 🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9857937\n\nCre
+ ated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Spirit of Discovery — Cobh
+DTSTART;TZID=Europe/Dublin:20270522T080000
+DTEND;TZID=Europe/Dublin:20270522T170000
+DTSTAMP:20270101T065112Z
+UID:9802683-20270522-cobh-cruise-terminal-all-saga-thearchcobh
+DESCRIPTION:👥 999\n🛳 Spirit of Discovery\, Saga\n⚓ Cobh\n🔗 http
+ s://www.marinetraffic.com/en/ais/details/ships/imo:9802683\n\nCreated by T
+ he Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 L Austral — Cork City
+DTSTART;TZID=Europe/Dublin:20270525T080000
+DTEND;TZID=Europe/Dublin:20270525T200000
+DTSTAMP:20270101T065112Z
+UID:9502518-20270525-cork-city-all-ponant-thearchcobh
+DESCRIPTION:👥 100\n🛳 L Austral\, Ponant\n⚓ Cork City\n🔗 https:/
+ /www.marinetraffic.com/en/ais/details/ships/imo:9502518\n\nCreated by The 
+ Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cork City
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Insignia — Cobh
+DTSTART;TZID=Europe/Dublin:20270525T090000
+DTEND;TZID=Europe/Dublin:20270525T170000
+DTSTAMP:20270101T065112Z
+UID:9156462-20270525-cobh-cruise-terminal-all-oceania-cruises-thearchcobh
+DESCRIPTION:👥 824\n🛳 Insignia\, Oceania Cruises\n⚓ Cobh\n🔗 http
+ s://www.marinetraffic.com/en/ais/details/ships/imo:9156462\n\nCreated by T
+ he Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Majestic Princess — Cobh
+DTSTART;TZID=Europe/Dublin:20270528T080000
+DTEND;TZID=Europe/Dublin:20270528T190000
+DTSTAMP:20270101T065112Z
+UID:9614141-20270528-cobh-cruise-terminal-all-princess-cruises-thearchcobh
+DESCRIPTION:👥 3560\n🛳 Majestic Princess\, Princess Cruises\n⚓ Cobh
+ \n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9614141\n\nC
+ reated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Carnival Sunshine — Ringaskiddy
+DTSTART;TZID=Europe/Dublin:20270528T100000
+DTEND;TZID=Europe/Dublin:20270528T200000
+DTSTAMP:20270101T065112Z
+UID:9070058-20270528-ringaskiddy-dwb-all-carnival-corporation-plc-thearchc
+ obh
+DESCRIPTION:👥 2642\n🛳 Carnival Sunshine\, Carnival Corporation plc\n
+ ⚓ Ringaskiddy\n🔗 https://www.marinetraffic.com/en/ais/details/ships/i
+ mo:9070058\n\nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Ringaskiddy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Hanseatic Inspiration — Cork City
+DTSTART;TZID=Europe/Dublin:20270531T120000
+DTEND;TZID=Europe/Dublin:20270531T200000
+DTSTAMP:20270101T065112Z
+UID:9817145-20270531-cork-city-all-hapag-lloyd-cruises-thearchcobh
+DESCRIPTION:👥 1\n🛳 Hanseatic Inspiration\, Hapag-Lloyd Cruises\n⚓ 
+ Cork City\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:981
+ 7145\n\nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cork City
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 AIDASol — Cobh
+DTSTART;TZID=Europe/Dublin:20270601T090000
+DTEND;TZID=Europe/Dublin:20270601T183000
+DTSTAMP:20270101T065112Z
+UID:9490040-20270601-cobh-cruise-terminal-all-aida-cruises-thearchcobh
+DESCRIPTION:👥 2686\n🛳 AIDASol\, AIDA Cruises\n⚓ Cobh\n🔗 https:/
+ /www.marinetraffic.com/en/ais/details/ships/imo:9490040\n\nCreated by The 
+ Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Star Explorer — Cobh
+DTSTART;TZID=Europe/Dublin:20270605T080000
+DTEND;TZID=Europe/Dublin:20270506T180000
+DTSTAMP:20270101T065112Z
+UID:00000000-20270605-cobh-cruise-terminal-all-windstar-cruises-thearchcob
+ h
+DESCRIPTION:👥 224\n🛳 Star Explorer\, Windstar Cruises\n⚓ Cobh\n
+ 🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:00000000\n\nCr
+ eated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 MS Marina — Cobh
+DTSTART;TZID=Europe/Dublin:20270606T080000
+DTEND;TZID=Europe/Dublin:20270606T180000
+DTSTAMP:20270101T065112Z
+UID:9438066-20270606-cobh-cruise-terminal-all-oceania-cruises-thearchcobh
+DESCRIPTION:👥 1250\n🛳 MS Marina\, Oceania Cruises\n⚓ Cobh\n🔗 ht
+ tps://www.marinetraffic.com/en/ais/details/ships/imo:9438066\n\nCreated by
+  The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Balmoral — Cobh
+DTSTART;TZID=Europe/Dublin:20270607T080000
+DTEND;TZID=Europe/Dublin:20270607T190000
+DTSTAMP:20270101T065112Z
+UID:8506294-20270607-cobh-cruise-terminal-all-fred-olsen-cruise-lines-thea
+ rchcobh
+DESCRIPTION:👥 1230\n🛳 Balmoral\, Fred. Olsen Cruise Lines\n⚓ Cobh\
+ n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:8506294\n\nCr
+ eated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Majestic Princess — Ringaskiddy
+DTSTART;TZID=Europe/Dublin:20270608T070000
+DTEND;TZID=Europe/Dublin:20270608T180000
+DTSTAMP:20270101T065112Z
+UID:9614141-20270608-ringaskiddy-dwb-all-princess-cruises-thearchcobh
+DESCRIPTION:👥 3560\n🛳 Majestic Princess\, Princess Cruises\n⚓ Ring
+ askiddy\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:96141
+ 41\n\nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Ringaskiddy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Nieuw Statendam — Cobh
+DTSTART;TZID=Europe/Dublin:20270608T100000
+DTEND;TZID=Europe/Dublin:20270608T190000
+DTSTAMP:20270101T065112Z
+UID:9767106-20270608-cobh-cruise-terminal-all-holland-america-line-thearch
+ cobh
+DESCRIPTION:👥 3391\n🛳 Nieuw Statendam\, Holland America Line\n⚓ Co
+ bh\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9767106\n\
+ nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Norwegian Star — Ringaskiddy
+DTSTART;TZID=Europe/Dublin:20270609T074500
+DTEND;TZID=Europe/Dublin:20270609T220000
+DTSTAMP:20270101T065112Z
+UID:9195157-20270609-ringaskiddy-dwb-all-norwegian-cruise-line-thearchcobh
+DESCRIPTION:👥 3024\n🛳 Norwegian Star\, Norwegian Cruise Line\n⚓ Ri
+ ngaskiddy\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:919
+ 5157\n\nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Ringaskiddy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Celebrity Eclipse — Cobh
+DTSTART;TZID=Europe/Dublin:20270609T090000
+DTEND;TZID=Europe/Dublin:20270610T160000
+DTSTAMP:20270101T065112Z
+UID:9404314-20270609-cobh-cruise-terminal-all-celebrity-cruises-thearchcob
+ h
+DESCRIPTION:👥 2850\n🛳 Celebrity Eclipse\, Celebrity Cruises\n⚓ Cob
+ h\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9404314\n\n
+ Created by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Spirit of Discovery — Cobh
+DTSTART;TZID=Europe/Dublin:20270618T080000
+DTEND;TZID=Europe/Dublin:20270618T170000
+DTSTAMP:20270101T065112Z
+UID:9802683-20270618-cobh-cruise-terminal-all-saga-thearchcobh
+DESCRIPTION:👥 999\n🛳 Spirit of Discovery\, Saga\n⚓ Cobh\n🔗 http
+ s://www.marinetraffic.com/en/ais/details/ships/imo:9802683\n\nCreated by T
+ he Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Carnival Miracle — Ringaskiddy
+DTSTART;TZID=Europe/Dublin:20270621T080000
+DTEND;TZID=Europe/Dublin:20270621T190000
+DTSTAMP:20270101T065112Z
+UID:9237357-20270621-ringaskiddy-dwb-all-carnival-cruise-line-thearchcobh
+DESCRIPTION:👥 2680\n🛳 Carnival Miracle\, Carnival Cruise Line\n⚓ R
+ ingaskiddy\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:92
+ 37357\n\nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Ringaskiddy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Borealis — Cobh
+DTSTART;TZID=Europe/Dublin:20270621T113000
+DTEND;TZID=Europe/Dublin:20270622T133000
+DTSTAMP:20270101T065112Z
+UID:9122552-20270621-cobh-cruise-terminal-all-fred-olsen-cruise-lines-thea
+ rchcobh
+DESCRIPTION:👥 1404\n🛳 Borealis\, Fred. Olsen Cruise Lines\n⚓ Cobh\
+ n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9122552\n\nCr
+ eated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Douglas Mawson — Cork City
+DTSTART;TZID=Europe/Dublin:20270624T073000
+DTEND;TZID=Europe/Dublin:20270624T190000
+DTSTAMP:20270101T065112Z
+UID:9992713-20270624-cork-city-all-aurora-expeditions-thearchcobh
+DESCRIPTION:👥 120\n🛳 Douglas Mawson\, Aurora Expeditions\n⚓ Cork C
+ ity\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9992713\n
+ \nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cork City
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Azamara Quest — Cobh
+DTSTART;TZID=Europe/Dublin:20270624T163000
+DTEND;TZID=Europe/Dublin:20270625T170000
+DTSTAMP:20270101T065112Z
+UID:9210218-20270624-cobh-cruise-terminal-all-azamara-thearchcobh
+DESCRIPTION:👥 686\n🛳 Azamara Quest\, Azamara\n⚓ Cobh\n🔗 https:/
+ /www.marinetraffic.com/en/ais/details/ships/imo:9210218\n\nCreated by The 
+ Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Norwegian Star — Cobh
+DTSTART;TZID=Europe/Dublin:20270626T073000
+DTEND;TZID=Europe/Dublin:20270626T220000
+DTSTAMP:20270101T065112Z
+UID:9195157-20270626-cobh-cruise-terminal-all-norwegian-cruise-line-thearc
+ hcobh
+DESCRIPTION:👥 3024\n🛳 Norwegian Star\, Norwegian Cruise Line\n⚓ Co
+ bh\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9195157\n\
+ nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Regal Princess — Cobh
+DTSTART;TZID=Europe/Dublin:20270627T080000
+DTEND;TZID=Europe/Dublin:20270628T180000
+DTSTAMP:20270101T065112Z
+UID:9584724-20270627-cobh-cruise-terminal-all-princess-cruises-thearchcobh
+DESCRIPTION:👥 3560\n🛳 Regal Princess\, Princess Cruises\n⚓ Cobh\n
+ 🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9584724\n\nCre
+ ated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Azamara Journey — Ringaskiddy
+DTSTART;TZID=Europe/Dublin:20270628T073000
+DTEND;TZID=Europe/Dublin:20270628T220000
+DTSTAMP:20270101T065112Z
+UID:9200940-20270628-ringaskiddy-dwb-all-azamara-thearchcobh
+DESCRIPTION:👥 702\n🛳 Azamara Journey\, Azamara\n⚓ Ringaskiddy\n
+ 🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9200940\n\nCre
+ ated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Ringaskiddy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Douglas Mawson — Cork City
+DTSTART;TZID=Europe/Dublin:20270628T073000
+DTEND;TZID=Europe/Dublin:20270628T180000
+DTSTAMP:20270101T065112Z
+UID:9992713-20270628-cork-city-all-aurora-expeditions-thearchcobh
+DESCRIPTION:👥 120\n🛳 Douglas Mawson\, Aurora Expeditions\n⚓ Cork C
+ ity\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9992713\n
+ \nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cork City
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Zuiderdam — Cobh
+DTSTART;TZID=Europe/Dublin:20270701T070000
+DTEND;TZID=Europe/Dublin:20270701T150000
+DTSTAMP:20270101T065112Z
+UID:9221279-20270701-cobh-cruise-terminal-all-holland-america-line-thearch
+ cobh
+DESCRIPTION:👥 2588\n🛳 Zuiderdam\, Holland America Line\n⚓ Cobh\n
+ 🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9221279\n\nCre
+ ated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Spirit of Discovery — Ringaskiddy
+DTSTART;TZID=Europe/Dublin:20270701T080000
+DTEND;TZID=Europe/Dublin:20270701T170000
+DTSTAMP:20270101T065112Z
+UID:9802683-20270701-ringaskiddy-dwb-all-saga-thearchcobh
+DESCRIPTION:👥 999\n🛳 Spirit of Discovery\, Saga\n⚓ Ringaskiddy\n
+ 🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9802683\n\nCre
+ ated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Ringaskiddy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 AIDAbella — Cobh
+DTSTART;TZID=Europe/Dublin:20270702T080000
+DTEND;TZID=Europe/Dublin:20270702T180000
+DTSTAMP:20270101T065112Z
+UID:9362542-20270702-cobh-cruise-terminal-all-aida-cruises-thearchcobh
+DESCRIPTION:👥 646\n🛳 AIDAbella\, AIDA Cruises\n⚓ Cobh\n🔗 https:
+ //www.marinetraffic.com/en/ais/details/ships/imo:9362542\n\nCreated by The
+  Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Seven Seas Voyager — Ringaskiddy
+DTSTART;TZID=Europe/Dublin:20270704T090000
+DTEND;TZID=Europe/Dublin:20270704T180000
+DTSTAMP:20270101T065112Z
+UID:9247144-20270704-ringaskiddy-dwb-all-regent-seven-seas-thearchcobh
+DESCRIPTION:👥 706\n🛳 Seven Seas Voyager\, Regent Seven Seas\n⚓ Rin
+ gaskiddy\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9247
+ 144\n\nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Ringaskiddy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Britannia — Cobh
+DTSTART;TZID=Europe/Dublin:20270704T093000
+DTEND;TZID=Europe/Dublin:20270704T180000
+DTSTAMP:20270101T065112Z
+UID:9614036-20270704-cobh-cruise-terminal-all-p-o-cruises-thearchcobh
+DESCRIPTION:👥 4324\n🛳 Britannia\, P&O Cruises\n⚓ Cobh\n🔗 https:
+ //www.marinetraffic.com/en/ais/details/ships/imo:9614036\n\nCreated by The
+  Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Silver Spirit — Ringaskiddy
+DTSTART;TZID=Europe/Dublin:20270706T080000
+DTEND;TZID=Europe/Dublin:20270706T180000
+DTSTAMP:20270101T065112Z
+UID:9437866-20270706-ringaskiddy-dwb-all-silversea-cruises-thearchcobh
+DESCRIPTION:👥 691\n🛳 Silver Spirit\, Silversea Cruises\n⚓ Ringaski
+ ddy\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9437866\n
+ \nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Ringaskiddy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Norwegian Star — Cobh
+DTSTART;TZID=Europe/Dublin:20270706T080000
+DTEND;TZID=Europe/Dublin:20270706T160000
+DTSTAMP:20270101T065112Z
+UID:9195157-20270706-cobh-cruise-terminal-all-norwegian-cruise-line-thearc
+ hcobh
+DESCRIPTION:👥 3024\n🛳 Norwegian Star\, Norwegian Cruise Line\n⚓ Co
+ bh\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9195157\n\
+ nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Europa — Cobh
+DTSTART;TZID=Europe/Dublin:20270707T080000
+DTEND;TZID=Europe/Dublin:20270707T190000
+DTSTAMP:20270101T065112Z
+UID:9183855-20270707-cobh-cruise-terminal-all-hapag-lloyd-cruises-thearchc
+ obh
+DESCRIPTION:👥 408\n🛳 Europa\, Hapag-Lloyd Cruises\n⚓ Cobh\n🔗 ht
+ tps://www.marinetraffic.com/en/ais/details/ships/imo:9183855\n\nCreated by
+  The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Aurora — Ringaskiddy
+DTSTART;TZID=Europe/Dublin:20270707T083000
+DTEND;TZID=Europe/Dublin:20270707T190000
+DTSTAMP:20270101T065112Z
+UID:9169524-20270707-ringaskiddy-dwb-all-p-o-cruises-thearchcobh
+DESCRIPTION:👥 1946\n🛳 Aurora\, P&O Cruises\n⚓ Ringaskiddy\n🔗 ht
+ tps://www.marinetraffic.com/en/ais/details/ships/imo:9169524\n\nCreated by
+  The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Ringaskiddy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Sea Cloud Spirit — Cobh
+DTSTART;TZID=Europe/Dublin:20270708T080000
+DTEND;TZID=Europe/Dublin:20270708T133000
+DTSTAMP:20270101T065112Z
+UID:9483712-20270708-cobh-cruise-terminal-all-sea-cloud-cruises-thearchcob
+ h
+DESCRIPTION:👥 136\n🛳 Sea Cloud Spirit\, Sea Cloud Cruises\n⚓ Cobh\
+ n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9483712\n\nCr
+ eated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Queen Victoria — Cobh
+DTSTART;TZID=Europe/Dublin:20270709T060000
+DTEND;TZID=Europe/Dublin:20270709T180000
+DTSTAMP:20270101T065112Z
+UID:9320556-20270709-cobh-cruise-terminal-all-cunard-line-thearchcobh
+DESCRIPTION:👥 2061\n🛳 Queen Victoria\, Cunard Line\n⚓ Cobh\n🔗 h
+ ttps://www.marinetraffic.com/en/ais/details/ships/imo:9320556\n\nCreated b
+ y The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Viking Astrea — Ringaskiddy
+DTSTART;TZID=Europe/Dublin:20270709T070000
+DTEND;TZID=Europe/Dublin:20270709T190000
+DTSTAMP:20270101T065112Z
+UID:0000000-20270709-ringaskiddy-dwb-all-new-build-thearchcobh
+DESCRIPTION:👥 1\n🛳 Viking Astrea\, New Build\n⚓ Ringaskiddy\n🔗 
+ https://www.marinetraffic.com/en/ais/details/ships/imo:0000000\n\nCreated 
+ by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Ringaskiddy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Viking Vesta — Cobh
+DTSTART;TZID=Europe/Dublin:20270710T070000
+DTEND;TZID=Europe/Dublin:20270710T190000
+DTSTAMP:20270101T065112Z
+UID:9852444-20270710-cobh-cruise-terminal-all-viking-thearchcobh
+DESCRIPTION:👥 998\n🛳 Viking Vesta\, Viking\n⚓ Cobh\n🔗 https://w
+ ww.marinetraffic.com/en/ais/details/ships/imo:9852444\n\nCreated by The Ar
+ ch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Amera — Cobh
+DTSTART;TZID=Europe/Dublin:20270712T130000
+DTEND;TZID=Europe/Dublin:20270712T190000
+DTSTAMP:20270101T065112Z
+UID:8700280-20270712-cobh-cruise-terminal-all-phoenix-reisen-thearchcobh
+DESCRIPTION:👥 835\n🛳 Amera\, Phoenix Reisen\n⚓ Cobh\n🔗 https://
+ www.marinetraffic.com/en/ais/details/ships/imo:8700280\n\nCreated by The A
+ rch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Viking Mars — Cobh
+DTSTART;TZID=Europe/Dublin:20270713T090000
+DTEND;TZID=Europe/Dublin:20270713T170000
+DTSTAMP:20270101T065112Z
+UID:9833187-20270713-cobh-cruise-terminal-all-viking-thearchcobh
+DESCRIPTION:👥 930\n🛳 Viking Mars\, Viking\n⚓ Cobh\n🔗 https://ww
+ w.marinetraffic.com/en/ais/details/ships/imo:9833187\n\nCreated by The Arc
+ h\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Bolette — Ringaskiddy
+DTSTART;TZID=Europe/Dublin:20270713T123000
+DTEND;TZID=Europe/Dublin:20270714T143000
+DTSTAMP:20270101T065112Z
+UID:9188037-20270713-ringaskiddy-dwb-all-fred-olsen-cruise-lines-thearchco
+ bh
+DESCRIPTION:👥 1380\n🛳 Bolette\, Fred. Olsen Cruise Lines\n⚓ Ringas
+ kiddy\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9188037
+ \n\nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Ringaskiddy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Majestic Princess — Cobh
+DTSTART;TZID=Europe/Dublin:20270714T090000
+DTEND;TZID=Europe/Dublin:20270714T090000
+DTSTAMP:20270101T065112Z
+UID:9614141-20270714-cobh-cruise-terminal-all-princess-cruises-thearchcobh
+DESCRIPTION:👥 3560\n🛳 Majestic Princess\, Princess Cruises\n⚓ Cobh
+ \n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9614141\n\nC
+ reated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Carnival Miracle — Cobh
+DTSTART;TZID=Europe/Dublin:20270717T080000
+DTEND;TZID=Europe/Dublin:20270717T190000
+DTSTAMP:20270101T065112Z
+UID:9237357-20270717-cobh-cruise-terminal-all-carnival-cruise-line-thearch
+ cobh
+DESCRIPTION:👥 2680\n🛳 Carnival Miracle\, Carnival Cruise Line\n⚓ C
+ obh\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9237357\n
+ \nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Viking Astrea — Cobh
+DTSTART;TZID=Europe/Dublin:20270718T090000
+DTEND;TZID=Europe/Dublin:20270718T170000
+DTSTAMP:20270101T065112Z
+UID:0000000-20270718-cobh-cruise-terminal-all-new-build-thearchcobh
+DESCRIPTION:👥 1\n🛳 Viking Astrea\, New Build\n⚓ Cobh\n🔗 https:/
+ /www.marinetraffic.com/en/ais/details/ships/imo:0000000\n\nCreated by The 
+ Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Norwegian Star — Cobh
+DTSTART;TZID=Europe/Dublin:20270723T070000
+DTEND;TZID=Europe/Dublin:20270723T190000
+DTSTAMP:20270101T065112Z
+UID:9195157-20270723-cobh-cruise-terminal-all-norwegian-cruise-line-thearc
+ hcobh
+DESCRIPTION:👥 3024\n🛳 Norwegian Star\, Norwegian Cruise Line\n⚓ Co
+ bh\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9195157\n\
+ nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Spirit of Discovery — Cobh
+DTSTART;TZID=Europe/Dublin:20270725T080000
+DTEND;TZID=Europe/Dublin:20270725T190000
+DTSTAMP:20270101T065112Z
+UID:9802683-20270725-cobh-cruise-terminal-all-saga-thearchcobh
+DESCRIPTION:👥 999\n🛳 Spirit of Discovery\, Saga\n⚓ Cobh\n🔗 http
+ s://www.marinetraffic.com/en/ais/details/ships/imo:9802683\n\nCreated by T
+ he Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Majestic Princess — Cobh
+DTSTART;TZID=Europe/Dublin:20270726T080000
+DTEND;TZID=Europe/Dublin:20270726T190000
+DTSTAMP:20270101T065112Z
+UID:9614141-20270726-cobh-cruise-terminal-all-princess-cruises-thearchcobh
+DESCRIPTION:👥 3560\n🛳 Majestic Princess\, Princess Cruises\n⚓ Cobh
+ \n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9614141\n\nC
+ reated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Seven Seas Mariner — Cobh
+DTSTART;TZID=Europe/Dublin:20270728T070000
+DTEND;TZID=Europe/Dublin:20270728T190000
+DTSTAMP:20270101T065112Z
+UID:9210139-20270728-cobh-cruise-terminal-all-regent-seven-seas-thearchcob
+ h
+DESCRIPTION:👥 700\n🛳 Seven Seas Mariner\, Regent Seven Seas\n⚓ Cob
+ h\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9210139\n\n
+ Created by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Viking Mars — Cobh
+DTSTART;TZID=Europe/Dublin:20270731T093000
+DTEND;TZID=Europe/Dublin:20270731T180000
+DTSTAMP:20270101T065112Z
+UID:9833187-20270731-cobh-cruise-terminal-all-viking-thearchcobh
+DESCRIPTION:👥 930\n🛳 Viking Mars\, Viking\n⚓ Cobh\n🔗 https://ww
+ w.marinetraffic.com/en/ais/details/ships/imo:9833187\n\nCreated by The Arc
+ h\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Arcadia — Cobh
+DTSTART;TZID=Europe/Dublin:20270801T083000
+DTEND;TZID=Europe/Dublin:20270801T190000
+DTSTAMP:20270101T065112Z
+UID:9226906-20270801-cobh-cruise-terminal-all-p-o-cruises-thearchcobh
+DESCRIPTION:👥 2388\n🛳 Arcadia\, P&O Cruises\n⚓ Cobh\n🔗 https://
+ www.marinetraffic.com/en/ais/details/ships/imo:9226906\n\nCreated by The A
+ rch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 AIDASol — Cobh
+DTSTART;TZID=Europe/Dublin:20270803T090000
+DTEND;TZID=Europe/Dublin:20270803T183000
+DTSTAMP:20270101T065112Z
+UID:9490040-20270803-cobh-cruise-terminal-all-aida-cruises-thearchcobh
+DESCRIPTION:👥 2686\n🛳 AIDASol\, AIDA Cruises\n⚓ Cobh\n🔗 https:/
+ /www.marinetraffic.com/en/ais/details/ships/imo:9490040\n\nCreated by The 
+ Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Volendam — Cobh
+DTSTART;TZID=Europe/Dublin:20270805T080000
+DTEND;TZID=Europe/Dublin:20270805T190000
+DTSTAMP:20270101T065112Z
+UID:9156515-20270805-cobh-cruise-terminal-all-holland-america-line-thearch
+ cobh
+DESCRIPTION:👥 1432\n🛳 Volendam\, Holland America Line\n⚓ Cobh\n
+ 🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9156515\n\nCre
+ ated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Viking Astrea — Ringaskiddy
+DTSTART;TZID=Europe/Dublin:20270805T093000
+DTEND;TZID=Europe/Dublin:20270805T180000
+DTSTAMP:20270101T065112Z
+UID:0000000-20270805-ringaskiddy-dwb-all-new-build-thearchcobh
+DESCRIPTION:👥 1\n🛳 Viking Astrea\, New Build\n⚓ Ringaskiddy\n🔗 
+ https://www.marinetraffic.com/en/ais/details/ships/imo:0000000\n\nCreated 
+ by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Ringaskiddy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Norwegian Star — Ringaskiddy
+DTSTART;TZID=Europe/Dublin:20270807T073000
+DTEND;TZID=Europe/Dublin:20270807T220000
+DTSTAMP:20270101T065112Z
+UID:9195157-20270807-ringaskiddy-dwb-all-norwegian-cruise-line-thearchcobh
+DESCRIPTION:👥 3024\n🛳 Norwegian Star\, Norwegian Cruise Line\n⚓ Ri
+ ngaskiddy\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:919
+ 5157\n\nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Ringaskiddy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Majestic Princess — Cobh
+DTSTART;TZID=Europe/Dublin:20270807T080000
+DTEND;TZID=Europe/Dublin:20270807T190000
+DTSTAMP:20270101T065112Z
+UID:9614141-20270807-cobh-cruise-terminal-all-princess-cruises-thearchcobh
+DESCRIPTION:👥 3560\n🛳 Majestic Princess\, Princess Cruises\n⚓ Cobh
+ \n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9614141\n\nC
+ reated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Celebrity Eclipse — Cobh
+DTSTART;TZID=Europe/Dublin:20270810T100000
+DTEND;TZID=Europe/Dublin:20270810T190000
+DTSTAMP:20270101T065112Z
+UID:9404314-20270810-cobh-cruise-terminal-all-celebrity-cruises-thearchcob
+ h
+DESCRIPTION:👥 2850\n🛳 Celebrity Eclipse\, Celebrity Cruises\n⚓ Cob
+ h\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9404314\n\n
+ Created by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Spirit of Adventure — Cobh
+DTSTART;TZID=Europe/Dublin:20270812T080000
+DTEND;TZID=Europe/Dublin:20270812T170000
+DTSTAMP:20270101T065112Z
+UID:9818084-20270812-cobh-cruise-terminal-all-saga-thearchcobh
+DESCRIPTION:👥 999\n🛳 Spirit of Adventure\, Saga\n⚓ Cobh\n🔗 http
+ s://www.marinetraffic.com/en/ais/details/ships/imo:9818084\n\nCreated by T
+ he Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Viking Astrea — Cobh
+DTSTART;TZID=Europe/Dublin:20270815T090000
+DTEND;TZID=Europe/Dublin:20270815T180000
+DTSTAMP:20270101T065112Z
+UID:0000000-20270815-cobh-cruise-terminal-all-new-build-thearchcobh
+DESCRIPTION:👥 1\n🛳 Viking Astrea\, New Build\n⚓ Cobh\n🔗 https:/
+ /www.marinetraffic.com/en/ais/details/ships/imo:0000000\n\nCreated by The 
+ Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Spirit of Discovery — Cobh
+DTSTART;TZID=Europe/Dublin:20270817T080000
+DTEND;TZID=Europe/Dublin:20270817T170000
+DTSTAMP:20270101T065112Z
+UID:9802683-20270817-cobh-cruise-terminal-all-saga-thearchcobh
+DESCRIPTION:👥 999\n🛳 Spirit of Discovery\, Saga\n⚓ Cobh\n🔗 http
+ s://www.marinetraffic.com/en/ais/details/ships/imo:9802683\n\nCreated by T
+ he Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Star Explorer — Cork City
+DTSTART;TZID=Europe/Dublin:20270818T080000
+DTEND;TZID=Europe/Dublin:20270818T220000
+DTSTAMP:20270101T065112Z
+UID:00000000-20270818-cork-city-all-windstar-cruises-thearchcobh
+DESCRIPTION:👥 224\n🛳 Star Explorer\, Windstar Cruises\n⚓ Cork City
+ \n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:00000000\n\n
+ Created by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cork City
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Nieuw Statendam — Cobh
+DTSTART;TZID=Europe/Dublin:20270818T090000
+DTEND;TZID=Europe/Dublin:20270818T180000
+DTSTAMP:20270101T065112Z
+UID:9767106-20270818-cobh-cruise-terminal-all-holland-america-line-thearch
+ cobh
+DESCRIPTION:👥 3391\n🛳 Nieuw Statendam\, Holland America Line\n⚓ Co
+ bh\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9767106\n\
+ nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Majestic Princess — Cobh
+DTSTART;TZID=Europe/Dublin:20270819T090000
+DTEND;TZID=Europe/Dublin:20270819T190000
+DTSTAMP:20270101T065112Z
+UID:9614141-20270819-cobh-cruise-terminal-all-princess-cruises-thearchcobh
+DESCRIPTION:👥 3560\n🛳 Majestic Princess\, Princess Cruises\n⚓ Cobh
+ \n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9614141\n\nC
+ reated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Viking Vela — Cobh
+DTSTART;TZID=Europe/Dublin:20270823T090000
+DTEND;TZID=Europe/Dublin:20270823T170000
+DTSTAMP:20270101T065112Z
+UID:9852432-20270823-cobh-cruise-terminal-all-viking-thearchcobh
+DESCRIPTION:👥 998\n🛳 Viking Vela\, Viking\n⚓ Cobh\n🔗 https://ww
+ w.marinetraffic.com/en/ais/details/ships/imo:9852432\n\nCreated by The Arc
+ h\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Carnival Miracle — Cobh
+DTSTART;TZID=Europe/Dublin:20270828T080000
+DTEND;TZID=Europe/Dublin:20270828T190000
+DTSTAMP:20270101T065112Z
+UID:9237357-20270828-cobh-cruise-terminal-all-carnival-cruise-line-thearch
+ cobh
+DESCRIPTION:👥 2680\n🛳 Carnival Miracle\, Carnival Cruise Line\n⚓ C
+ obh\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9237357\n
+ \nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Seven Seas Grandeur — Ringaskiddy
+DTSTART;TZID=Europe/Dublin:20270829T080000
+DTEND;TZID=Europe/Dublin:20270829T160000
+DTSTAMP:20270101T065112Z
+UID:9877444-20270829-ringaskiddy-dwb-all-regent-seven-seas-thearchcobh
+DESCRIPTION:👥 750\n🛳 Seven Seas Grandeur\, Regent Seven Seas\n⚓ Ri
+ ngaskiddy\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:987
+ 7444\n\nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Ringaskiddy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Csota Favolosa — Cobh
+DTSTART;TZID=Europe/Dublin:20270829T090000
+DTEND;TZID=Europe/Dublin:20270829T190000
+DTSTAMP:20270101T065112Z
+UID:9479852-20270829-cobh-cruise-terminal-all-costa-thearchcobh
+DESCRIPTION:👥 3780\n🛳 Csota Favolosa\, Costa\n⚓ Cobh\n🔗 https:/
+ /www.marinetraffic.com/en/ais/details/ships/imo:9479852\n\nCreated by The 
+ Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Azamara Journey — Ringaskiddy
+DTSTART;TZID=Europe/Dublin:20270831T073000
+DTEND;TZID=Europe/Dublin:20270831T200000
+DTSTAMP:20270101T065112Z
+UID:9200940-20270831-ringaskiddy-dwb-all-azamara-thearchcobh
+DESCRIPTION:👥 702\n🛳 Azamara Journey\, Azamara\n⚓ Ringaskiddy\n
+ 🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9200940\n\nCre
+ ated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Ringaskiddy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Majestic Princess — Cobh
+DTSTART;TZID=Europe/Dublin:20270831T080000
+DTEND;TZID=Europe/Dublin:20270831T190000
+DTSTAMP:20270101T065112Z
+UID:9614141-20270831-cobh-cruise-terminal-all-princess-cruises-thearchcobh
+DESCRIPTION:👥 3560\n🛳 Majestic Princess\, Princess Cruises\n⚓ Cobh
+ \n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9614141\n\nC
+ reated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Norwegian Star — Ringaskiddy
+DTSTART;TZID=Europe/Dublin:20270901T074500
+DTEND;TZID=Europe/Dublin:20270901T220000
+DTSTAMP:20270101T065112Z
+UID:9195157-20270901-ringaskiddy-dwb-all-norwegian-cruise-line-thearchcobh
+DESCRIPTION:👥 3024\n🛳 Norwegian Star\, Norwegian Cruise Line\n⚓ Ri
+ ngaskiddy\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:919
+ 5157\n\nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Ringaskiddy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Viking Astrea — Ringaskiddy
+DTSTART;TZID=Europe/Dublin:20270902T100000
+DTEND;TZID=Europe/Dublin:20270902T190000
+DTSTAMP:20270101T065112Z
+UID:0000000-20270902-ringaskiddy-dwb-all-new-build-thearchcobh
+DESCRIPTION:👥 1\n🛳 Viking Astrea\, New Build\n⚓ Ringaskiddy\n🔗 
+ https://www.marinetraffic.com/en/ais/details/ships/imo:0000000\n\nCreated 
+ by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Ringaskiddy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Viking Vesta — Cobh
+DTSTART;TZID=Europe/Dublin:20270905T080000
+DTEND;TZID=Europe/Dublin:20270905T180000
+DTSTAMP:20270101T065112Z
+UID:9852444-20270905-cobh-cruise-terminal-all-viking-thearchcobh
+DESCRIPTION:👥 998\n🛳 Viking Vesta\, Viking\n⚓ Cobh\n🔗 https://w
+ ww.marinetraffic.com/en/ais/details/ships/imo:9852444\n\nCreated by The Ar
+ ch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Spirit of Discovery — Ringaskiddy
+DTSTART;TZID=Europe/Dublin:20270905T080000
+DTEND;TZID=Europe/Dublin:20270905T180000
+DTSTAMP:20270101T065112Z
+UID:9802683-20270905-ringaskiddy-dwb-all-saga-thearchcobh
+DESCRIPTION:👥 999\n🛳 Spirit of Discovery\, Saga\n⚓ Ringaskiddy\n
+ 🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9802683\n\nCre
+ ated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Ringaskiddy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 seadream I — Cobh
+DTSTART;TZID=Europe/Dublin:20270906T210000
+DTEND;TZID=Europe/Dublin:20270907T190000
+DTSTAMP:20270101T065112Z
+UID:8203438-20270906-cobh-cruise-terminal-all-sea-dream-thearchcobh
+DESCRIPTION:👥 112\n🛳 seadream I\, Sea Dream\n⚓ Cobh\n🔗 https://
+ www.marinetraffic.com/en/ais/details/ships/imo:8203438\n\nCreated by The A
+ rch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Viking Vela — Cobh
+DTSTART;TZID=Europe/Dublin:20270910T093000
+DTEND;TZID=Europe/Dublin:20270910T180000
+DTSTAMP:20270101T065112Z
+UID:9852432-20270910-cobh-cruise-terminal-all-viking-thearchcobh
+DESCRIPTION:👥 998\n🛳 Viking Vela\, Viking\n⚓ Cobh\n🔗 https://ww
+ w.marinetraffic.com/en/ais/details/ships/imo:9852432\n\nCreated by The Arc
+ h\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Insignia — Cobh
+DTSTART;TZID=Europe/Dublin:20270911T070000
+DTEND;TZID=Europe/Dublin:20270911T170000
+DTSTAMP:20270101T065112Z
+UID:9156462-20270911-cobh-cruise-terminal-all-oceania-cruises-thearchcobh
+DESCRIPTION:👥 824\n🛳 Insignia\, Oceania Cruises\n⚓ Cobh\n🔗 http
+ s://www.marinetraffic.com/en/ais/details/ships/imo:9156462\n\nCreated by T
+ he Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Majestic Princess — Cobh
+DTSTART;TZID=Europe/Dublin:20270912T080000
+DTEND;TZID=Europe/Dublin:20270912T190000
+DTSTAMP:20270101T065112Z
+UID:9614141-20270912-cobh-cruise-terminal-all-princess-cruises-thearchcobh
+DESCRIPTION:👥 3560\n🛳 Majestic Princess\, Princess Cruises\n⚓ Cobh
+ \n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9614141\n\nC
+ reated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Ambience — Cobh
+DTSTART;TZID=Europe/Dublin:20270913T070000
+DTEND;TZID=Europe/Dublin:20270913T180000
+DTSTAMP:20270101T065112Z
+UID:8521232-20270913-cobh-cruise-terminal-all-ambassador-cruise-line-thear
+ chcobh
+DESCRIPTION:👥 1400\n🛳 Ambience\, Ambassador Cruise Line\n⚓ Cobh\n
+ 🔗 https://www.marinetraffic.com/en/ais/home/shipid:192731/tracktype:6\n
+ \nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Vasco Da Gama — Cobh
+DTSTART;TZID=Europe/Dublin:20270914T063000
+DTEND;TZID=Europe/Dublin:20270914T170000
+DTSTAMP:20270101T065112Z
+UID:8919245-20270914-cobh-cruise-terminal-all-mystic-thearchcobh
+DESCRIPTION:👥 1\n🛳 Vasco Da Gama\, Mystic\n⚓ Cobh\n🔗 https://ww
+ w.marinetraffic.com/en/ais/details/ships/imo:8919245\n\nCreated by The Arc
+ h\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 AIDASol — Ringaskiddy
+DTSTART;TZID=Europe/Dublin:20270914T090000
+DTEND;TZID=Europe/Dublin:20270914T183000
+DTSTAMP:20270101T065112Z
+UID:9490040-20270914-ringaskiddy-dwb-all-aida-cruises-thearchcobh
+DESCRIPTION:👥 2686\n🛳 AIDASol\, AIDA Cruises\n⚓ Ringaskiddy\n🔗 
+ https://www.marinetraffic.com/en/ais/details/ships/imo:9490040\n\nCreated 
+ by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Ringaskiddy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Nieuw Statendam — Cobh
+DTSTART;TZID=Europe/Dublin:20270915T080000
+DTEND;TZID=Europe/Dublin:20270915T170000
+DTSTAMP:20270101T065112Z
+UID:9767106-20270915-cobh-cruise-terminal-all-holland-america-line-thearch
+ cobh
+DESCRIPTION:👥 3391\n🛳 Nieuw Statendam\, Holland America Line\n⚓ Co
+ bh\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9767106\n\
+ nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Carnival Miracle — Cobh
+DTSTART;TZID=Europe/Dublin:20270917T080000
+DTEND;TZID=Europe/Dublin:20270917T190000
+DTSTAMP:20270101T065112Z
+UID:9237357-20270917-cobh-cruise-terminal-all-carnival-cruise-line-thearch
+ cobh
+DESCRIPTION:👥 2680\n🛳 Carnival Miracle\, Carnival Cruise Line\n⚓ C
+ obh\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9237357\n
+ \nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Viking Vesta — Cobh
+DTSTART;TZID=Europe/Dublin:20270923T070000
+DTEND;TZID=Europe/Dublin:20270923T180000
+DTSTAMP:20270101T065112Z
+UID:9852444-20270923-cobh-cruise-terminal-all-viking-thearchcobh
+DESCRIPTION:👥 998\n🛳 Viking Vesta\, Viking\n⚓ Cobh\n🔗 https://w
+ ww.marinetraffic.com/en/ais/details/ships/imo:9852444\n\nCreated by The Ar
+ ch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Amera — Cobh
+DTSTART;TZID=Europe/Dublin:20270923T130000
+DTEND;TZID=Europe/Dublin:20270924T140000
+DTSTAMP:20270101T065112Z
+UID:8700280-20270923-cobh-cruise-terminal-all-phoenix-reisen-thearchcobh
+DESCRIPTION:👥 835\n🛳 Amera\, Phoenix Reisen\n⚓ Cobh\n🔗 https://
+ www.marinetraffic.com/en/ais/details/ships/imo:8700280\n\nCreated by The A
+ rch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Norwegian Star — Ringaskiddy
+DTSTART;TZID=Europe/Dublin:20270924T070000
+DTEND;TZID=Europe/Dublin:20270924T190000
+DTSTAMP:20270101T065112Z
+UID:9195157-20270924-ringaskiddy-dwb-all-norwegian-cruise-line-thearchcobh
+DESCRIPTION:👥 3024\n🛳 Norwegian Star\, Norwegian Cruise Line\n⚓ Ri
+ ngaskiddy\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:919
+ 5157\n\nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Ringaskiddy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Ambience — Cobh
+DTSTART;TZID=Europe/Dublin:20270926T080000
+DTEND;TZID=Europe/Dublin:20270926T180000
+DTSTAMP:20270101T065112Z
+UID:8521232-20270926-cobh-cruise-terminal-all-ambassador-cruise-line-thear
+ chcobh
+DESCRIPTION:👥 1400\n🛳 Ambience\, Ambassador Cruise Line\n⚓ Cobh\n
+ 🔗 https://www.marinetraffic.com/en/ais/home/shipid:192731/tracktype:6\n
+ \nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Europa 2 — Cobh
+DTSTART;TZID=Europe/Dublin:20270928T080000
+DTEND;TZID=Europe/Dublin:20270928T170000
+DTSTAMP:20270101T065112Z
+UID:9616230-20270928-cobh-cruise-terminal-all-hapag-lloyd-cruises-thearchc
+ obh
+DESCRIPTION:👥 516\n🛳 Europa 2\, Hapag-Lloyd Cruises\n⚓ Cobh\n🔗 
+ https://www.marinetraffic.com/en/ais/details/ships/imo:9616230\n\nCreated 
+ by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Le Champlain — Cobh
+DTSTART;TZID=Europe/Dublin:20271004T083000
+DTEND;TZID=Europe/Dublin:20271004T133000
+DTSTAMP:20270101T065112Z
+UID:9814038-20271004-cobh-cruise-terminal-all-ponant-thearchcobh
+DESCRIPTION:👥 100\n🛳 Le Champlain\, Ponant\n⚓ Cobh\n🔗 https://w
+ ww.marinetraffic.com/en/ais/details/ships/imo:9814038\n\nCreated by The Ar
+ ch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Coral Princess — Cobh
+DTSTART;TZID=Europe/Dublin:20271024T053000
+DTEND;TZID=Europe/Dublin:20271024T180000
+DTSTAMP:20270101T065112Z
+UID:9229659-20271024-cobh-cruise-terminal-all-princess-cruises-thearchcobh
+DESCRIPTION:👥 2000\n🛳 Coral Princess\, Princess Cruises\n⚓ Cobh\n
+ 🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9229659\n\nCre
+ ated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚢 Norwegian Prima — Cobh
+DTSTART;TZID=Europe/Dublin:20271026T070000
+DTEND;TZID=Europe/Dublin:20271026T163000
+DTSTAMP:20270101T065112Z
+UID:9823986-20271026-cobh-cruise-terminal-all-norwegian-cruise-line-thearc
+ hcobh
+DESCRIPTION:👥 3950\n🛳 Norwegian Prima\, Norwegian Cruise Line\n⚓ C
+ obh\n🔗 https://www.marinetraffic.com/en/ais/details/ships/imo:9823986\n
+ \nCreated by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🚢 AIDAluna — Cobh
 DTSTART;TZID=Europe/Dublin:20260413T090000
 DTEND;TZID=Europe/Dublin:20260413T183000

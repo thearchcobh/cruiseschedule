@@ -4,6 +4,875 @@ PRODID:-//The Arch Cobh//Cruise//EN
 X-WR-CALNAME:Cobh Cruise Calls (The Arch)
 X-WR-TIMEZONE:Europe/Dublin
 BEGIN:VEVENT
+SUMMARY:🔴 $$ Majestic Princess — 3560 pax
+DTSTART;TZID=Europe/Dublin:20270402T070000
+DTEND;TZID=Europe/Dublin:20270402T180000
+DTSTAMP:20270101T065112Z
+UID:9614141-20270402-cobh-princess-cruises-thearchcobh
+DESCRIPTION:👥 3560\n🛳 Majestic Princess\, Princess Cruises\n🔗 htt
+ ps://www.marinetraffic.com/en/ais/details/ships/imo:9614141\n\nCreated by 
+ The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🔴 $$ Majestic Princess — 3560 pax
+DTSTART;TZID=Europe/Dublin:20270409T070000
+DTEND;TZID=Europe/Dublin:20270409T180000
+DTSTAMP:20270101T065112Z
+UID:9614141-20270409-cobh-princess-cruises-thearchcobh
+DESCRIPTION:👥 3560\n🛳 Majestic Princess\, Princess Cruises\n🔗 htt
+ ps://www.marinetraffic.com/en/ais/details/ships/imo:9614141\n\nCreated by 
+ The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟠 $ Ambience — 1400 pax
+DTSTART;TZID=Europe/Dublin:20270418T130000
+DTEND;TZID=Europe/Dublin:20270418T220000
+DTSTAMP:20270101T065112Z
+UID:8521232-20270418-cobh-ambassador-cruise-line-thearchcobh
+DESCRIPTION:👥 1400\n🛳 Ambience\, Ambassador Cruise Line\n🔗 https:
+ //www.marinetraffic.com/en/ais/home/shipid:192731/tracktype:6\n\nCreated b
+ y The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🔴 $$ Majestic Princess — 3560 pax
+DTSTART;TZID=Europe/Dublin:20270421T080000
+DTEND;TZID=Europe/Dublin:20270421T190000
+DTSTAMP:20270101T065112Z
+UID:9614141-20270421-cobh-princess-cruises-thearchcobh
+DESCRIPTION:👥 3560\n🛳 Majestic Princess\, Princess Cruises\n🔗 htt
+ ps://www.marinetraffic.com/en/ais/details/ships/imo:9614141\n\nCreated by 
+ The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 ? Viking Mira — 998 pax
+DTSTART;TZID=Europe/Dublin:20270430T090000
+DTEND;TZID=Europe/Dublin:20270430T170000
+DTSTAMP:20270101T065112Z
+UID:9852456-20270430-cobh-viking-thearchcobh
+DESCRIPTION:👥 998\n🛳 Viking Mira\, Viking\n🔗 https://www.marinetr
+ affic.com/en/ais/details/ships/imo:9852456\n\nCreated by The Arch\, Cobh\n
+ Data from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟠 ? Borealis — 1404 pax
+DTSTART;TZID=Europe/Dublin:20270502T080000
+DTEND;TZID=Europe/Dublin:20270502T200000
+DTSTAMP:20270101T065112Z
+UID:9122552-20270502-cobh-fred-olsen-cruise-lines-thearchcobh
+DESCRIPTION:👥 1404\n🛳 Borealis\, Fred. Olsen Cruise Lines\n🔗 http
+ s://www.marinetraffic.com/en/ais/details/ships/imo:9122552\n\nCreated by T
+ he Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🔴 $$ Majestic Princess — 3560 pax
+DTSTART;TZID=Europe/Dublin:20270503T080000
+DTEND;TZID=Europe/Dublin:20270503T190000
+DTSTAMP:20270101T065112Z
+UID:9614141-20270503-cobh-princess-cruises-thearchcobh
+DESCRIPTION:👥 3560\n🛳 Majestic Princess\, Princess Cruises\n🔗 htt
+ ps://www.marinetraffic.com/en/ais/details/ships/imo:9614141\n\nCreated by 
+ The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟠 $ Ambience — 1400 pax
+DTSTART;TZID=Europe/Dublin:20270507T080000
+DTEND;TZID=Europe/Dublin:20270507T180000
+DTSTAMP:20270101T065112Z
+UID:8521232-20270507-cobh-ambassador-cruise-line-thearchcobh
+DESCRIPTION:👥 1400\n🛳 Ambience\, Ambassador Cruise Line\n🔗 https:
+ //www.marinetraffic.com/en/ais/home/shipid:192731/tracktype:6\n\nCreated b
+ y The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟠 $ Celebrity Eclipse — 2850 pax
+DTSTART;TZID=Europe/Dublin:20270508T073000
+DTEND;TZID=Europe/Dublin:20270508T180000
+DTSTAMP:20270101T065112Z
+UID:9404314-20270508-cobh-celebrity-cruises-thearchcobh
+DESCRIPTION:👥 2850\n🛳 Celebrity Eclipse\, Celebrity Cruises\n🔗 ht
+ tps://www.marinetraffic.com/en/ais/details/ships/imo:9404314\n\nCreated by
+  The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 $$$$ NG Explorer — 148 pax
+DTSTART;TZID=Europe/Dublin:20270509T073000
+DTEND;TZID=Europe/Dublin:20270509T180000
+DTSTAMP:20270101T065112Z
+UID:8019356-20270509-cobh-lindblad-expeditions-thearchcobh
+DESCRIPTION:👥 148\n🛳 NG Explorer\, Lindblad Expeditions\n🔗 https:
+ //www.marinetraffic.com/en/ais/details/ships/imo:8019356\n\nCreated by The
+  Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 ? Amera — 835 pax
+DTSTART;TZID=Europe/Dublin:20270510T113000
+DTEND;TZID=Europe/Dublin:20270510T190000
+DTSTAMP:20270101T065112Z
+UID:8700280-20270510-cobh-phoenix-reisen-thearchcobh
+DESCRIPTION:👥 835\n🛳 Amera\, Phoenix Reisen\n🔗 https://www.marine
+ traffic.com/en/ais/details/ships/imo:8700280\n\nCreated by The Arch\, Cobh
+ \nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟠 $ AIDASol — 2686 pax
+DTSTART;TZID=Europe/Dublin:20270511T090000
+DTEND;TZID=Europe/Dublin:20270511T183000
+DTSTAMP:20270101T065112Z
+UID:9490040-20270511-cobh-aida-cruises-thearchcobh
+DESCRIPTION:👥 2686\n🛳 AIDASol\, AIDA Cruises\n🔗 https://www.marin
+ etraffic.com/en/ais/details/ships/imo:9490040\n\nCreated by The Arch\, Cob
+ h\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🔴 $$ Nieuw Statendam — 3391 pax
+DTSTART;TZID=Europe/Dublin:20270512T090000
+DTEND;TZID=Europe/Dublin:20270512T180000
+DTSTAMP:20270101T065112Z
+UID:9767106-20270512-cobh-holland-america-line-thearchcobh
+DESCRIPTION:👥 3391\n🛳 Nieuw Statendam\, Holland America Line\n🔗 h
+ ttps://www.marinetraffic.com/en/ais/details/ships/imo:9767106\n\nCreated b
+ y The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🔴 $$ Majestic Princess — 3560 pax
+DTSTART;TZID=Europe/Dublin:20270515T080000
+DTEND;TZID=Europe/Dublin:20270515T190000
+DTSTAMP:20270101T065112Z
+UID:9614141-20270515-cobh-princess-cruises-thearchcobh
+DESCRIPTION:👥 3560\n🛳 Majestic Princess\, Princess Cruises\n🔗 htt
+ ps://www.marinetraffic.com/en/ais/details/ships/imo:9614141\n\nCreated by 
+ The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 ? Viking Mira — 998 pax
+DTSTART;TZID=Europe/Dublin:20270518T080000
+DTEND;TZID=Europe/Dublin:20270518T180000
+DTSTAMP:20270101T065112Z
+UID:9852456-20270518-cobh-viking-thearchcobh
+DESCRIPTION:👥 998\n🛳 Viking Mira\, Viking\n🔗 https://www.marinetr
+ affic.com/en/ais/details/ships/imo:9852456\n\nCreated by The Arch\, Cobh\n
+ Data from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 ? Vasco Da Gama — 1 pax
+DTSTART;TZID=Europe/Dublin:20270519T083000
+DTEND;TZID=Europe/Dublin:20270519T190000
+DTSTAMP:20270101T065112Z
+UID:8919245-20270519-cobh-mystic-thearchcobh
+DESCRIPTION:👥 1\n🛳 Vasco Da Gama\, Mystic\n🔗 https://www.marinetr
+ affic.com/en/ais/details/ships/imo:8919245\n\nCreated by The Arch\, Cobh\n
+ Data from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟠 $$ Silver Dawn — 1040 pax
+DTSTART;TZID=Europe/Dublin:20270521T093000
+DTEND;TZID=Europe/Dublin:20270521T200000
+DTSTAMP:20270101T065112Z
+UID:9857937-20270521-cobh-silversea-cruises-thearchcobh
+DESCRIPTION:👥 1040\n🛳 Silver Dawn\, Silversea Cruises\n🔗 https://
+ www.marinetraffic.com/en/ais/details/ships/imo:9857937\n\nCreated by The A
+ rch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 $ Spirit of Discovery — 999 pax
+DTSTART;TZID=Europe/Dublin:20270522T080000
+DTEND;TZID=Europe/Dublin:20270522T170000
+DTSTAMP:20270101T065112Z
+UID:9802683-20270522-cobh-saga-thearchcobh
+DESCRIPTION:👥 999\n🛳 Spirit of Discovery\, Saga\n🔗 https://www.ma
+ rinetraffic.com/en/ais/details/ships/imo:9802683\n\nCreated by The Arch\, 
+ Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 $$ Insignia — 824 pax
+DTSTART;TZID=Europe/Dublin:20270525T090000
+DTEND;TZID=Europe/Dublin:20270525T170000
+DTSTAMP:20270101T065112Z
+UID:9156462-20270525-cobh-oceania-cruises-thearchcobh
+DESCRIPTION:👥 824\n🛳 Insignia\, Oceania Cruises\n🔗 https://www.ma
+ rinetraffic.com/en/ais/details/ships/imo:9156462\n\nCreated by The Arch\, 
+ Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🔴 $$ Majestic Princess — 3560 pax
+DTSTART;TZID=Europe/Dublin:20270528T080000
+DTEND;TZID=Europe/Dublin:20270528T190000
+DTSTAMP:20270101T065112Z
+UID:9614141-20270528-cobh-princess-cruises-thearchcobh
+DESCRIPTION:👥 3560\n🛳 Majestic Princess\, Princess Cruises\n🔗 htt
+ ps://www.marinetraffic.com/en/ais/details/ships/imo:9614141\n\nCreated by 
+ The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟠 $ AIDASol — 2686 pax
+DTSTART;TZID=Europe/Dublin:20270601T090000
+DTEND;TZID=Europe/Dublin:20270601T183000
+DTSTAMP:20270101T065112Z
+UID:9490040-20270601-cobh-aida-cruises-thearchcobh
+DESCRIPTION:👥 2686\n🛳 AIDASol\, AIDA Cruises\n🔗 https://www.marin
+ etraffic.com/en/ais/details/ships/imo:9490040\n\nCreated by The Arch\, Cob
+ h\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 ? Star Explorer — 224 pax
+DTSTART;TZID=Europe/Dublin:20270605T080000
+DTEND;TZID=Europe/Dublin:20270506T180000
+DTSTAMP:20270101T065112Z
+UID:00000000-20270605-cobh-windstar-cruises-thearchcobh
+DESCRIPTION:👥 224\n🛳 Star Explorer\, Windstar Cruises\n🔗 https://
+ www.marinetraffic.com/en/ais/details/ships/imo:00000000\n\nCreated by The 
+ Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟠 $$ MS Marina — 1250 pax
+DTSTART;TZID=Europe/Dublin:20270606T080000
+DTEND;TZID=Europe/Dublin:20270606T180000
+DTSTAMP:20270101T065112Z
+UID:9438066-20270606-cobh-oceania-cruises-thearchcobh
+DESCRIPTION:👥 1250\n🛳 MS Marina\, Oceania Cruises\n🔗 https://www.
+ marinetraffic.com/en/ais/details/ships/imo:9438066\n\nCreated by The Arch\
+ , Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟠 ? Balmoral — 1230 pax
+DTSTART;TZID=Europe/Dublin:20270607T080000
+DTEND;TZID=Europe/Dublin:20270607T190000
+DTSTAMP:20270101T065112Z
+UID:8506294-20270607-cobh-fred-olsen-cruise-lines-thearchcobh
+DESCRIPTION:👥 1230\n🛳 Balmoral\, Fred. Olsen Cruise Lines\n🔗 http
+ s://www.marinetraffic.com/en/ais/details/ships/imo:8506294\n\nCreated by T
+ he Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🔴 $$ Nieuw Statendam — 3391 pax
+DTSTART;TZID=Europe/Dublin:20270608T100000
+DTEND;TZID=Europe/Dublin:20270608T190000
+DTSTAMP:20270101T065112Z
+UID:9767106-20270608-cobh-holland-america-line-thearchcobh
+DESCRIPTION:👥 3391\n🛳 Nieuw Statendam\, Holland America Line\n🔗 h
+ ttps://www.marinetraffic.com/en/ais/details/ships/imo:9767106\n\nCreated b
+ y The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟠 $ Celebrity Eclipse — 2850 pax
+DTSTART;TZID=Europe/Dublin:20270609T090000
+DTEND;TZID=Europe/Dublin:20270610T160000
+DTSTAMP:20270101T065112Z
+UID:9404314-20270609-cobh-celebrity-cruises-thearchcobh
+DESCRIPTION:👥 2850\n🛳 Celebrity Eclipse\, Celebrity Cruises\n🔗 ht
+ tps://www.marinetraffic.com/en/ais/details/ships/imo:9404314\n\nCreated by
+  The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 $ Spirit of Discovery — 999 pax
+DTSTART;TZID=Europe/Dublin:20270618T080000
+DTEND;TZID=Europe/Dublin:20270618T170000
+DTSTAMP:20270101T065112Z
+UID:9802683-20270618-cobh-saga-thearchcobh
+DESCRIPTION:👥 999\n🛳 Spirit of Discovery\, Saga\n🔗 https://www.ma
+ rinetraffic.com/en/ais/details/ships/imo:9802683\n\nCreated by The Arch\, 
+ Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟠 ? Borealis — 1404 pax
+DTSTART;TZID=Europe/Dublin:20270621T113000
+DTEND;TZID=Europe/Dublin:20270622T133000
+DTSTAMP:20270101T065112Z
+UID:9122552-20270621-cobh-fred-olsen-cruise-lines-thearchcobh
+DESCRIPTION:👥 1404\n🛳 Borealis\, Fred. Olsen Cruise Lines\n🔗 http
+ s://www.marinetraffic.com/en/ais/details/ships/imo:9122552\n\nCreated by T
+ he Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 $$$ Azamara Quest — 686 pax
+DTSTART;TZID=Europe/Dublin:20270624T163000
+DTEND;TZID=Europe/Dublin:20270625T170000
+DTSTAMP:20270101T065112Z
+UID:9210218-20270624-cobh-azamara-thearchcobh
+DESCRIPTION:👥 686\n🛳 Azamara Quest\, Azamara\n🔗 https://www.marin
+ etraffic.com/en/ais/details/ships/imo:9210218\n\nCreated by The Arch\, Cob
+ h\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🔴 $ Norwegian Star — 3024 pax
+DTSTART;TZID=Europe/Dublin:20270626T073000
+DTEND;TZID=Europe/Dublin:20270626T220000
+DTSTAMP:20270101T065112Z
+UID:9195157-20270626-cobh-norwegian-cruise-line-thearchcobh
+DESCRIPTION:👥 3024\n🛳 Norwegian Star\, Norwegian Cruise Line\n🔗 h
+ ttps://www.marinetraffic.com/en/ais/details/ships/imo:9195157\n\nCreated b
+ y The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🔴 $$ Regal Princess — 3560 pax
+DTSTART;TZID=Europe/Dublin:20270627T080000
+DTEND;TZID=Europe/Dublin:20270628T180000
+DTSTAMP:20270101T065112Z
+UID:9584724-20270627-cobh-princess-cruises-thearchcobh
+DESCRIPTION:👥 3560\n🛳 Regal Princess\, Princess Cruises\n🔗 https:
+ //www.marinetraffic.com/en/ais/details/ships/imo:9584724\n\nCreated by The
+  Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟠 $$ Zuiderdam — 2588 pax
+DTSTART;TZID=Europe/Dublin:20270701T070000
+DTEND;TZID=Europe/Dublin:20270701T150000
+DTSTAMP:20270101T065112Z
+UID:9221279-20270701-cobh-holland-america-line-thearchcobh
+DESCRIPTION:👥 2588\n🛳 Zuiderdam\, Holland America Line\n🔗 https:/
+ /www.marinetraffic.com/en/ais/details/ships/imo:9221279\n\nCreated by The 
+ Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 $ AIDAbella — 646 pax
+DTSTART;TZID=Europe/Dublin:20270702T080000
+DTEND;TZID=Europe/Dublin:20270702T180000
+DTSTAMP:20270101T065112Z
+UID:9362542-20270702-cobh-aida-cruises-thearchcobh
+DESCRIPTION:👥 646\n🛳 AIDAbella\, AIDA Cruises\n🔗 https://www.mari
+ netraffic.com/en/ais/details/ships/imo:9362542\n\nCreated by The Arch\, Co
+ bh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🔴 ? Britannia — 4324 pax
+DTSTART;TZID=Europe/Dublin:20270704T093000
+DTEND;TZID=Europe/Dublin:20270704T180000
+DTSTAMP:20270101T065112Z
+UID:9614036-20270704-cobh-p-o-cruises-thearchcobh
+DESCRIPTION:👥 4324\n🛳 Britannia\, P&O Cruises\n🔗 https://www.mari
+ netraffic.com/en/ais/details/ships/imo:9614036\n\nCreated by The Arch\, Co
+ bh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🔴 $ Norwegian Star — 3024 pax
+DTSTART;TZID=Europe/Dublin:20270706T080000
+DTEND;TZID=Europe/Dublin:20270706T160000
+DTSTAMP:20270101T065112Z
+UID:9195157-20270706-cobh-norwegian-cruise-line-thearchcobh
+DESCRIPTION:👥 3024\n🛳 Norwegian Star\, Norwegian Cruise Line\n🔗 h
+ ttps://www.marinetraffic.com/en/ais/details/ships/imo:9195157\n\nCreated b
+ y The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 ? Europa — 408 pax
+DTSTART;TZID=Europe/Dublin:20270707T080000
+DTEND;TZID=Europe/Dublin:20270707T190000
+DTSTAMP:20270101T065112Z
+UID:9183855-20270707-cobh-hapag-lloyd-cruises-thearchcobh
+DESCRIPTION:👥 408\n🛳 Europa\, Hapag-Lloyd Cruises\n🔗 https://www.
+ marinetraffic.com/en/ais/details/ships/imo:9183855\n\nCreated by The Arch\
+ , Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 ? Sea Cloud Spirit — 136 pax
+DTSTART;TZID=Europe/Dublin:20270708T080000
+DTEND;TZID=Europe/Dublin:20270708T133000
+DTSTAMP:20270101T065112Z
+UID:9483712-20270708-cobh-sea-cloud-cruises-thearchcobh
+DESCRIPTION:👥 136\n🛳 Sea Cloud Spirit\, Sea Cloud Cruises\n🔗 http
+ s://www.marinetraffic.com/en/ais/details/ships/imo:9483712\n\nCreated by T
+ he Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟠 ? Queen Victoria — 2061 pax
+DTSTART;TZID=Europe/Dublin:20270709T060000
+DTEND;TZID=Europe/Dublin:20270709T180000
+DTSTAMP:20270101T065112Z
+UID:9320556-20270709-cobh-cunard-line-thearchcobh
+DESCRIPTION:👥 2061\n🛳 Queen Victoria\, Cunard Line\n🔗 https://www
+ .marinetraffic.com/en/ais/details/ships/imo:9320556\n\nCreated by The Arch
+ \, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 ? Viking Vesta — 998 pax
+DTSTART;TZID=Europe/Dublin:20270710T070000
+DTEND;TZID=Europe/Dublin:20270710T190000
+DTSTAMP:20270101T065112Z
+UID:9852444-20270710-cobh-viking-thearchcobh
+DESCRIPTION:👥 998\n🛳 Viking Vesta\, Viking\n🔗 https://www.marinet
+ raffic.com/en/ais/details/ships/imo:9852444\n\nCreated by The Arch\, Cobh\
+ nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 ? Amera — 835 pax
+DTSTART;TZID=Europe/Dublin:20270712T130000
+DTEND;TZID=Europe/Dublin:20270712T190000
+DTSTAMP:20270101T065112Z
+UID:8700280-20270712-cobh-phoenix-reisen-thearchcobh
+DESCRIPTION:👥 835\n🛳 Amera\, Phoenix Reisen\n🔗 https://www.marine
+ traffic.com/en/ais/details/ships/imo:8700280\n\nCreated by The Arch\, Cobh
+ \nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 ? Viking Mars — 930 pax
+DTSTART;TZID=Europe/Dublin:20270713T090000
+DTEND;TZID=Europe/Dublin:20270713T170000
+DTSTAMP:20270101T065112Z
+UID:9833187-20270713-cobh-viking-thearchcobh
+DESCRIPTION:👥 930\n🛳 Viking Mars\, Viking\n🔗 https://www.marinetr
+ affic.com/en/ais/details/ships/imo:9833187\n\nCreated by The Arch\, Cobh\n
+ Data from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🔴 $$ Majestic Princess — 3560 pax
+DTSTART;TZID=Europe/Dublin:20270714T090000
+DTEND;TZID=Europe/Dublin:20270714T090000
+DTSTAMP:20270101T065112Z
+UID:9614141-20270714-cobh-princess-cruises-thearchcobh
+DESCRIPTION:👥 3560\n🛳 Majestic Princess\, Princess Cruises\n🔗 htt
+ ps://www.marinetraffic.com/en/ais/details/ships/imo:9614141\n\nCreated by 
+ The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟠 ? Carnival Miracle — 2680 pax
+DTSTART;TZID=Europe/Dublin:20270717T080000
+DTEND;TZID=Europe/Dublin:20270717T190000
+DTSTAMP:20270101T065112Z
+UID:9237357-20270717-cobh-carnival-cruise-line-thearchcobh
+DESCRIPTION:👥 2680\n🛳 Carnival Miracle\, Carnival Cruise Line\n🔗 
+ https://www.marinetraffic.com/en/ais/details/ships/imo:9237357\n\nCreated 
+ by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 ? Viking Astrea — 1 pax
+DTSTART;TZID=Europe/Dublin:20270718T090000
+DTEND;TZID=Europe/Dublin:20270718T170000
+DTSTAMP:20270101T065112Z
+UID:0000000-20270718-cobh-new-build-thearchcobh
+DESCRIPTION:👥 1\n🛳 Viking Astrea\, New Build\n🔗 https://www.marin
+ etraffic.com/en/ais/details/ships/imo:0000000\n\nCreated by The Arch\, Cob
+ h\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🔴 $ Norwegian Star — 3024 pax
+DTSTART;TZID=Europe/Dublin:20270723T070000
+DTEND;TZID=Europe/Dublin:20270723T190000
+DTSTAMP:20270101T065112Z
+UID:9195157-20270723-cobh-norwegian-cruise-line-thearchcobh
+DESCRIPTION:👥 3024\n🛳 Norwegian Star\, Norwegian Cruise Line\n🔗 h
+ ttps://www.marinetraffic.com/en/ais/details/ships/imo:9195157\n\nCreated b
+ y The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 $ Spirit of Discovery — 999 pax
+DTSTART;TZID=Europe/Dublin:20270725T080000
+DTEND;TZID=Europe/Dublin:20270725T190000
+DTSTAMP:20270101T065112Z
+UID:9802683-20270725-cobh-saga-thearchcobh
+DESCRIPTION:👥 999\n🛳 Spirit of Discovery\, Saga\n🔗 https://www.ma
+ rinetraffic.com/en/ais/details/ships/imo:9802683\n\nCreated by The Arch\, 
+ Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🔴 $$ Majestic Princess — 3560 pax
+DTSTART;TZID=Europe/Dublin:20270726T080000
+DTEND;TZID=Europe/Dublin:20270726T190000
+DTSTAMP:20270101T065112Z
+UID:9614141-20270726-cobh-princess-cruises-thearchcobh
+DESCRIPTION:👥 3560\n🛳 Majestic Princess\, Princess Cruises\n🔗 htt
+ ps://www.marinetraffic.com/en/ais/details/ships/imo:9614141\n\nCreated by 
+ The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 $$$ Seven Seas Mariner — 700 pax
+DTSTART;TZID=Europe/Dublin:20270728T070000
+DTEND;TZID=Europe/Dublin:20270728T190000
+DTSTAMP:20270101T065112Z
+UID:9210139-20270728-cobh-regent-seven-seas-thearchcobh
+DESCRIPTION:👥 700\n🛳 Seven Seas Mariner\, Regent Seven Seas\n🔗 ht
+ tps://www.marinetraffic.com/en/ais/details/ships/imo:9210139\n\nCreated by
+  The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 ? Viking Mars — 930 pax
+DTSTART;TZID=Europe/Dublin:20270731T093000
+DTEND;TZID=Europe/Dublin:20270731T180000
+DTSTAMP:20270101T065112Z
+UID:9833187-20270731-cobh-viking-thearchcobh
+DESCRIPTION:👥 930\n🛳 Viking Mars\, Viking\n🔗 https://www.marinetr
+ affic.com/en/ais/details/ships/imo:9833187\n\nCreated by The Arch\, Cobh\n
+ Data from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟠 ? Arcadia — 2388 pax
+DTSTART;TZID=Europe/Dublin:20270801T083000
+DTEND;TZID=Europe/Dublin:20270801T190000
+DTSTAMP:20270101T065112Z
+UID:9226906-20270801-cobh-p-o-cruises-thearchcobh
+DESCRIPTION:👥 2388\n🛳 Arcadia\, P&O Cruises\n🔗 https://www.marine
+ traffic.com/en/ais/details/ships/imo:9226906\n\nCreated by The Arch\, Cobh
+ \nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟠 $ AIDASol — 2686 pax
+DTSTART;TZID=Europe/Dublin:20270803T090000
+DTEND;TZID=Europe/Dublin:20270803T183000
+DTSTAMP:20270101T065112Z
+UID:9490040-20270803-cobh-aida-cruises-thearchcobh
+DESCRIPTION:👥 2686\n🛳 AIDASol\, AIDA Cruises\n🔗 https://www.marin
+ etraffic.com/en/ais/details/ships/imo:9490040\n\nCreated by The Arch\, Cob
+ h\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟠 $$ Volendam — 1432 pax
+DTSTART;TZID=Europe/Dublin:20270805T080000
+DTEND;TZID=Europe/Dublin:20270805T190000
+DTSTAMP:20270101T065112Z
+UID:9156515-20270805-cobh-holland-america-line-thearchcobh
+DESCRIPTION:👥 1432\n🛳 Volendam\, Holland America Line\n🔗 https://
+ www.marinetraffic.com/en/ais/details/ships/imo:9156515\n\nCreated by The A
+ rch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🔴 $$ Majestic Princess — 3560 pax
+DTSTART;TZID=Europe/Dublin:20270807T080000
+DTEND;TZID=Europe/Dublin:20270807T190000
+DTSTAMP:20270101T065112Z
+UID:9614141-20270807-cobh-princess-cruises-thearchcobh
+DESCRIPTION:👥 3560\n🛳 Majestic Princess\, Princess Cruises\n🔗 htt
+ ps://www.marinetraffic.com/en/ais/details/ships/imo:9614141\n\nCreated by 
+ The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟠 $ Celebrity Eclipse — 2850 pax
+DTSTART;TZID=Europe/Dublin:20270810T100000
+DTEND;TZID=Europe/Dublin:20270810T190000
+DTSTAMP:20270101T065112Z
+UID:9404314-20270810-cobh-celebrity-cruises-thearchcobh
+DESCRIPTION:👥 2850\n🛳 Celebrity Eclipse\, Celebrity Cruises\n🔗 ht
+ tps://www.marinetraffic.com/en/ais/details/ships/imo:9404314\n\nCreated by
+  The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 $ Spirit of Adventure — 999 pax
+DTSTART;TZID=Europe/Dublin:20270812T080000
+DTEND;TZID=Europe/Dublin:20270812T170000
+DTSTAMP:20270101T065112Z
+UID:9818084-20270812-cobh-saga-thearchcobh
+DESCRIPTION:👥 999\n🛳 Spirit of Adventure\, Saga\n🔗 https://www.ma
+ rinetraffic.com/en/ais/details/ships/imo:9818084\n\nCreated by The Arch\, 
+ Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 ? Viking Astrea — 1 pax
+DTSTART;TZID=Europe/Dublin:20270815T090000
+DTEND;TZID=Europe/Dublin:20270815T180000
+DTSTAMP:20270101T065112Z
+UID:0000000-20270815-cobh-new-build-thearchcobh
+DESCRIPTION:👥 1\n🛳 Viking Astrea\, New Build\n🔗 https://www.marin
+ etraffic.com/en/ais/details/ships/imo:0000000\n\nCreated by The Arch\, Cob
+ h\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 $ Spirit of Discovery — 999 pax
+DTSTART;TZID=Europe/Dublin:20270817T080000
+DTEND;TZID=Europe/Dublin:20270817T170000
+DTSTAMP:20270101T065112Z
+UID:9802683-20270817-cobh-saga-thearchcobh
+DESCRIPTION:👥 999\n🛳 Spirit of Discovery\, Saga\n🔗 https://www.ma
+ rinetraffic.com/en/ais/details/ships/imo:9802683\n\nCreated by The Arch\, 
+ Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🔴 $$ Nieuw Statendam — 3391 pax
+DTSTART;TZID=Europe/Dublin:20270818T090000
+DTEND;TZID=Europe/Dublin:20270818T180000
+DTSTAMP:20270101T065112Z
+UID:9767106-20270818-cobh-holland-america-line-thearchcobh
+DESCRIPTION:👥 3391\n🛳 Nieuw Statendam\, Holland America Line\n🔗 h
+ ttps://www.marinetraffic.com/en/ais/details/ships/imo:9767106\n\nCreated b
+ y The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🔴 $$ Majestic Princess — 3560 pax
+DTSTART;TZID=Europe/Dublin:20270819T090000
+DTEND;TZID=Europe/Dublin:20270819T190000
+DTSTAMP:20270101T065112Z
+UID:9614141-20270819-cobh-princess-cruises-thearchcobh
+DESCRIPTION:👥 3560\n🛳 Majestic Princess\, Princess Cruises\n🔗 htt
+ ps://www.marinetraffic.com/en/ais/details/ships/imo:9614141\n\nCreated by 
+ The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 ? Viking Vela — 998 pax
+DTSTART;TZID=Europe/Dublin:20270823T090000
+DTEND;TZID=Europe/Dublin:20270823T170000
+DTSTAMP:20270101T065112Z
+UID:9852432-20270823-cobh-viking-thearchcobh
+DESCRIPTION:👥 998\n🛳 Viking Vela\, Viking\n🔗 https://www.marinetr
+ affic.com/en/ais/details/ships/imo:9852432\n\nCreated by The Arch\, Cobh\n
+ Data from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟠 ? Carnival Miracle — 2680 pax
+DTSTART;TZID=Europe/Dublin:20270828T080000
+DTEND;TZID=Europe/Dublin:20270828T190000
+DTSTAMP:20270101T065112Z
+UID:9237357-20270828-cobh-carnival-cruise-line-thearchcobh
+DESCRIPTION:👥 2680\n🛳 Carnival Miracle\, Carnival Cruise Line\n🔗 
+ https://www.marinetraffic.com/en/ais/details/ships/imo:9237357\n\nCreated 
+ by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🔴 ? Csota Favolosa — 3780 pax
+DTSTART;TZID=Europe/Dublin:20270829T090000
+DTEND;TZID=Europe/Dublin:20270829T190000
+DTSTAMP:20270101T065112Z
+UID:9479852-20270829-cobh-costa-thearchcobh
+DESCRIPTION:👥 3780\n🛳 Csota Favolosa\, Costa\n🔗 https://www.marin
+ etraffic.com/en/ais/details/ships/imo:9479852\n\nCreated by The Arch\, Cob
+ h\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🔴 $$ Majestic Princess — 3560 pax
+DTSTART;TZID=Europe/Dublin:20270831T080000
+DTEND;TZID=Europe/Dublin:20270831T190000
+DTSTAMP:20270101T065112Z
+UID:9614141-20270831-cobh-princess-cruises-thearchcobh
+DESCRIPTION:👥 3560\n🛳 Majestic Princess\, Princess Cruises\n🔗 htt
+ ps://www.marinetraffic.com/en/ais/details/ships/imo:9614141\n\nCreated by 
+ The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 ? Viking Vesta — 998 pax
+DTSTART;TZID=Europe/Dublin:20270905T080000
+DTEND;TZID=Europe/Dublin:20270905T180000
+DTSTAMP:20270101T065112Z
+UID:9852444-20270905-cobh-viking-thearchcobh
+DESCRIPTION:👥 998\n🛳 Viking Vesta\, Viking\n🔗 https://www.marinet
+ raffic.com/en/ais/details/ships/imo:9852444\n\nCreated by The Arch\, Cobh\
+ nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 ? seadream I — 112 pax
+DTSTART;TZID=Europe/Dublin:20270906T210000
+DTEND;TZID=Europe/Dublin:20270907T190000
+DTSTAMP:20270101T065112Z
+UID:8203438-20270906-cobh-sea-dream-thearchcobh
+DESCRIPTION:👥 112\n🛳 seadream I\, Sea Dream\n🔗 https://www.marine
+ traffic.com/en/ais/details/ships/imo:8203438\n\nCreated by The Arch\, Cobh
+ \nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 ? Viking Vela — 998 pax
+DTSTART;TZID=Europe/Dublin:20270910T093000
+DTEND;TZID=Europe/Dublin:20270910T180000
+DTSTAMP:20270101T065112Z
+UID:9852432-20270910-cobh-viking-thearchcobh
+DESCRIPTION:👥 998\n🛳 Viking Vela\, Viking\n🔗 https://www.marinetr
+ affic.com/en/ais/details/ships/imo:9852432\n\nCreated by The Arch\, Cobh\n
+ Data from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 $$ Insignia — 824 pax
+DTSTART;TZID=Europe/Dublin:20270911T070000
+DTEND;TZID=Europe/Dublin:20270911T170000
+DTSTAMP:20270101T065112Z
+UID:9156462-20270911-cobh-oceania-cruises-thearchcobh
+DESCRIPTION:👥 824\n🛳 Insignia\, Oceania Cruises\n🔗 https://www.ma
+ rinetraffic.com/en/ais/details/ships/imo:9156462\n\nCreated by The Arch\, 
+ Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🔴 $$ Majestic Princess — 3560 pax
+DTSTART;TZID=Europe/Dublin:20270912T080000
+DTEND;TZID=Europe/Dublin:20270912T190000
+DTSTAMP:20270101T065112Z
+UID:9614141-20270912-cobh-princess-cruises-thearchcobh
+DESCRIPTION:👥 3560\n🛳 Majestic Princess\, Princess Cruises\n🔗 htt
+ ps://www.marinetraffic.com/en/ais/details/ships/imo:9614141\n\nCreated by 
+ The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟠 $ Ambience — 1400 pax
+DTSTART;TZID=Europe/Dublin:20270913T070000
+DTEND;TZID=Europe/Dublin:20270913T180000
+DTSTAMP:20270101T065112Z
+UID:8521232-20270913-cobh-ambassador-cruise-line-thearchcobh
+DESCRIPTION:👥 1400\n🛳 Ambience\, Ambassador Cruise Line\n🔗 https:
+ //www.marinetraffic.com/en/ais/home/shipid:192731/tracktype:6\n\nCreated b
+ y The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 ? Vasco Da Gama — 1 pax
+DTSTART;TZID=Europe/Dublin:20270914T063000
+DTEND;TZID=Europe/Dublin:20270914T170000
+DTSTAMP:20270101T065112Z
+UID:8919245-20270914-cobh-mystic-thearchcobh
+DESCRIPTION:👥 1\n🛳 Vasco Da Gama\, Mystic\n🔗 https://www.marinetr
+ affic.com/en/ais/details/ships/imo:8919245\n\nCreated by The Arch\, Cobh\n
+ Data from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🔴 $$ Nieuw Statendam — 3391 pax
+DTSTART;TZID=Europe/Dublin:20270915T080000
+DTEND;TZID=Europe/Dublin:20270915T170000
+DTSTAMP:20270101T065112Z
+UID:9767106-20270915-cobh-holland-america-line-thearchcobh
+DESCRIPTION:👥 3391\n🛳 Nieuw Statendam\, Holland America Line\n🔗 h
+ ttps://www.marinetraffic.com/en/ais/details/ships/imo:9767106\n\nCreated b
+ y The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟠 ? Carnival Miracle — 2680 pax
+DTSTART;TZID=Europe/Dublin:20270917T080000
+DTEND;TZID=Europe/Dublin:20270917T190000
+DTSTAMP:20270101T065112Z
+UID:9237357-20270917-cobh-carnival-cruise-line-thearchcobh
+DESCRIPTION:👥 2680\n🛳 Carnival Miracle\, Carnival Cruise Line\n🔗 
+ https://www.marinetraffic.com/en/ais/details/ships/imo:9237357\n\nCreated 
+ by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 ? Viking Vesta — 998 pax
+DTSTART;TZID=Europe/Dublin:20270923T070000
+DTEND;TZID=Europe/Dublin:20270923T180000
+DTSTAMP:20270101T065112Z
+UID:9852444-20270923-cobh-viking-thearchcobh
+DESCRIPTION:👥 998\n🛳 Viking Vesta\, Viking\n🔗 https://www.marinet
+ raffic.com/en/ais/details/ships/imo:9852444\n\nCreated by The Arch\, Cobh\
+ nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 ? Amera — 835 pax
+DTSTART;TZID=Europe/Dublin:20270923T130000
+DTEND;TZID=Europe/Dublin:20270924T140000
+DTSTAMP:20270101T065112Z
+UID:8700280-20270923-cobh-phoenix-reisen-thearchcobh
+DESCRIPTION:👥 835\n🛳 Amera\, Phoenix Reisen\n🔗 https://www.marine
+ traffic.com/en/ais/details/ships/imo:8700280\n\nCreated by The Arch\, Cobh
+ \nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟠 $ Ambience — 1400 pax
+DTSTART;TZID=Europe/Dublin:20270926T080000
+DTEND;TZID=Europe/Dublin:20270926T180000
+DTSTAMP:20270101T065112Z
+UID:8521232-20270926-cobh-ambassador-cruise-line-thearchcobh
+DESCRIPTION:👥 1400\n🛳 Ambience\, Ambassador Cruise Line\n🔗 https:
+ //www.marinetraffic.com/en/ais/home/shipid:192731/tracktype:6\n\nCreated b
+ y The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 ? Europa 2 — 516 pax
+DTSTART;TZID=Europe/Dublin:20270928T080000
+DTEND;TZID=Europe/Dublin:20270928T170000
+DTSTAMP:20270101T065112Z
+UID:9616230-20270928-cobh-hapag-lloyd-cruises-thearchcobh
+DESCRIPTION:👥 516\n🛳 Europa 2\, Hapag-Lloyd Cruises\n🔗 https://ww
+ w.marinetraffic.com/en/ais/details/ships/imo:9616230\n\nCreated by The Arc
+ h\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟢 ? Le Champlain — 100 pax
+DTSTART;TZID=Europe/Dublin:20271004T083000
+DTEND;TZID=Europe/Dublin:20271004T133000
+DTSTAMP:20270101T065112Z
+UID:9814038-20271004-cobh-ponant-thearchcobh
+DESCRIPTION:👥 100\n🛳 Le Champlain\, Ponant\n🔗 https://www.marinet
+ raffic.com/en/ais/details/ships/imo:9814038\n\nCreated by The Arch\, Cobh\
+ nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟠 $$ Coral Princess — 2000 pax
+DTSTART;TZID=Europe/Dublin:20271024T053000
+DTEND;TZID=Europe/Dublin:20271024T180000
+DTSTAMP:20270101T065112Z
+UID:9229659-20271024-cobh-princess-cruises-thearchcobh
+DESCRIPTION:👥 2000\n🛳 Coral Princess\, Princess Cruises\n🔗 https:
+ //www.marinetraffic.com/en/ais/details/ships/imo:9229659\n\nCreated by The
+  Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🔴 $ Norwegian Prima — 3950 pax
+DTSTART;TZID=Europe/Dublin:20271026T070000
+DTEND;TZID=Europe/Dublin:20271026T163000
+DTSTAMP:20270101T065112Z
+UID:9823986-20271026-cobh-norwegian-cruise-line-thearchcobh
+DESCRIPTION:👥 3950\n🛳 Norwegian Prima\, Norwegian Cruise Line\n🔗 
+ https://www.marinetraffic.com/en/ais/details/ships/imo:9823986\n\nCreated 
+ by The Arch\, Cobh\nData from PortofCork.ie
+LOCATION:Cobh
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🟠 $ AIDAluna — 2050 pax
 DTSTART;TZID=Europe/Dublin:20260413T090000
 DTEND;TZID=Europe/Dublin:20260413T183000
