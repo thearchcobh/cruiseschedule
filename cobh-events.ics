@@ -13,36 +13,6 @@ DESCRIPTION:\nCreated by The Arch\, Cobh\nData from The Arch
 LOCATION:Cobh
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 Diarmuid
-DTSTART;TZID=Europe/Dublin:20261231T213000
-DTEND;TZID=Europe/Dublin:20261231T233000
-DTSTAMP:20261231T171006Z
-UID:cobh-events-diarmuid-20261231T2130-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/diarmuid-5/?gde=2026-12-31\n\nC
- reated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:Connie Doolans
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Micky O’Mahony
-DTSTART;TZID=Europe/Dublin:20261231T220000
-DTEND;TZID=Europe/Dublin:20270101T000000
-DTSTAMP:20261217T002752Z
-UID:cobh-events-micky-o-mahony-20261231T2200-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/micky-omahony-2/?gde=2026-12-31
- \n\nCreated by The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Crow’s Nest
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 DJ
-DTSTART;TZID=Europe/Dublin:20261231T223000
-DTEND;TZID=Europe/Dublin:20270101T003000
-DTSTAMP:20261226T095553Z
-UID:cobh-events-dj-20261231T2230-thearchcobh
-DESCRIPTION:🔗 https://incobh.com/events/dj/?gde=2026-12-31\n\nCreated b
- y The Arch\, Cobh\nData from InCobh.com
-LOCATION:The Last Drop
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎵 Ringing in the New Year
 DTSTART;TZID=Europe/Dublin:20261231T235000
 DTEND;TZID=Europe/Dublin:20270101T001500
@@ -3165,6 +3135,16 @@ DTSTAMP:20261225T102847Z
 UID:cobh-events-traditional-irish-music-20280216T2100-thearchcobh
 DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
  28-02-16\n\nCreated by The Arch\, Cobh\nData from InCobh.com
+LOCATION:The Roaring Donkey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Traditional Irish Music
+DTSTART;TZID=Europe/Dublin:20280223T210000
+DTEND;TZID=Europe/Dublin:20280223T233000
+DTSTAMP:20270101T172234Z
+UID:cobh-events-traditional-irish-music-20280223T2100-thearchcobh
+DESCRIPTION:🔗 https://incobh.com/events/traditional-irish-music/?gde=20
+ 28-02-23\n\nCreated by The Arch\, Cobh\nData from InCobh.com
 LOCATION:The Roaring Donkey
 END:VEVENT
 END:VCALENDAR
