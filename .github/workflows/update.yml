@@ -33,21 +33,30 @@ jobs:
       - name: Checkout repo
         uses: actions/checkout@v5
 
+      - name: Check for successful local publication
+        id: local
+        if: github.event_name == 'schedule'
+        run: python3 .github/local_receipt.py calendar
+
       - name: Set up Python
+        if: steps.local.outputs.run != 'false'
         uses: actions/setup-python@v6
         with:
           python-version: "3.11"
           cache: pip
 
       - name: Install dependencies
+        if: steps.local.outputs.run != 'false'
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
       - name: Test calendar safeguards
+        if: steps.local.outputs.run != 'false'
         run: python -m unittest discover -s tests
 
       - name: Generate and validate calendars
+        if: steps.local.outputs.run != 'false'
         run: |
           for attempt in 1 2 3; do
             status=0
@@ -64,6 +73,7 @@ jobs:
           done
 
       - name: Commit and push changes
+        if: steps.local.outputs.run != 'false'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
